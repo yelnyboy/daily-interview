@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-11-29
+
+- [算法] [高级] [受限的好友请求（Process Restricted Friend Requests）](13-算法/受限的好友请求（Process-Restricted-Friend-Requests）.md)
+- [理论] [中级] [探索主流 Agentic 框架（Explore Agentic Frameworks）](08-Agent框架与生态系统/探索主流-Agentic-框架（Explore-Agentic-Frameworks）.md)
+- [理论] [初级] [Python 的函数参数传递](14-编程基础/Python-的函数参数传递.md)
+
 ## 2026-11-28
 
 - [算法] [中级] [促销商品最大获取数量 II](13-算法/促销商品最大获取数量-II.md)
