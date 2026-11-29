@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-11-28
+> 最后更新: 2026-11-29
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,8 +47,9 @@
 
 ### 相关文章资源
 
+- [Where Not to Use the LLM: Lessons from Building a Healthcare Front-Office Chatbot in Python](https://dev.to/don_buser_558e61f7bd75349/where-not-to-use-the-llm-lessons-from-building-a-healthcare-front-office-chatbot-in-python-4c79) (dev.to) - A quick disclaimer: Steve is a personal portfolio project. It has never been use
+- [Sabi propõe roteamento adaptativo de modelos para agentes de programação](https://dev.to/guiadeti/sabi-propoe-roteamento-adaptativo-de-modelos-para-agentes-de-programacao-4f4f) (dev.to) - Projeto aberto propõe distribuir tarefas de agentes entre modelos. A economia fi
 - [How many tokens does Jira MCP cost vs files in Git?](https://dev.to/weiwen-weng/how-many-tokens-does-jira-mcp-cost-vs-files-in-git-1mp3) (dev.to) - MCP tool lists and Jira JSON both cost tokens on every task. Here is how they co
-- [Why Your AI Release Notes Hallucinate: The "Why vs What" Problem in Git History](https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0) (dev.to) - Passing raw git diffs to LLMs produces plausible but hallucinated changelogs. He
 
 ---
 
@@ -86,11 +87,11 @@
 
 ### 相关文章资源
 
-- [Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo](https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7) (dev.to) - Spike the story first. Spend the credits on the shots.   TL;DR: I entered the B.
-- [Turn 1,000 PDFs into clean Markdown for your RAG pipeline (no GPU, ~$1 per 1,000 pages)](https://dev.to/chalidade/turn-1000-pdfs-into-clean-markdown-for-your-rag-pipeline-no-gpu-1-per-1000-pages-4bjn) (dev.to) - Every RAG tutorial starts the same way: "just load your documents" 🙂  Then you p
-- [6 Agent Failure Modes We Keep Hitting in Production (and How We Handle Them)](https://dev.to/jk576/6-agent-failure-modes-we-keep-hitting-in-production-and-how-we-handle-them-2a27) (dev.to) - One of our agents was chugging along for four and a half hours. When we finally 
-- [Claude Fable 5.2 for Coding: Price, Effort Levels, When to Use](https://dev.to/agentic_architect/claude-fable-52-for-coding-price-effort-levels-when-to-use-40im) (dev.to) - Claude Fable 5.2 and Mythos 5.2 for coding: $8/$40 pricing, AA Index 65, effort 
-- [I rented an H100 to find out what a shared API was hiding](https://dev.to/kingkonsole/i-rented-an-h100-to-find-out-what-a-shared-api-was-hiding-1afh) (dev.to) - $13.80 of GPU time · a practical exercise from Chapter 4 of Inference Engineerin
+- [Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs](https://dev.to/debashish_ghosal/oompa-loompas-hawkeye-and-the-hulk-how-i-route-three-llms-to-crush-token-costs-229k) (dev.to) - Sending every coding task to your largest frontier model is like hiring a struct
+- [Anatomie d'un tour MCP : ce qui circule entre le client, le LLM et le serveur MCP (et qui contrôle quoi)](https://dev.to/tayier_1d8f81f7d6395e78ed/anatomie-dun-tour-mcp-ce-qui-circule-entre-le-client-le-llm-et-le-serveur-mcp-et-qui-controle-1fn4) (dev.to) - Quand on tape une question dans un IDE IA (Cursor, Claude Desktop, Antigravity…)
+- [My First LLM Fine-Tuning Project](https://dev.to/titon/my-first-llm-fine-tuning-project-ga5) (dev.to) - As a software engineer, I've spent much of my time building back-end systems, AP
+- [AI extracts. Code calculates. You decide. Building a procurement copilot that never lets the LLM do the math](https://dev.to/stephanyalves/ai-extracts-code-calculates-you-decide-building-a-procurement-copilot-that-never-lets-the-llm-do-1eak) (dev.to) - The problem   A buyer in aerospace sourcing gets supplier quotations in every po
+- [Can Harry Potter remember his life at the end of Book 7?](https://dev.to/starksood/i-walked-a-27b-model-through-all-7-harry-potter-books-base-qwen-got-stuck-in-book-1-nkj) (dev.to) - Single-turn benchmarks make modern open-weights models look nearly solved. Long-
 
 ---
 
@@ -114,11 +115,11 @@
 
 ### 相关文章资源
 
-- [Inside Claude Code's PreCompact and SessionStart Hooks: Deterministic Memory Injection Without RAG Noise](https://dev.to/bennialencar/inside-claude-codes-precompact-and-sessionstart-hooks-deterministic-memory-injection-without-rag-5apm) (dev.to) - Inside Claude Code's PreCompact and SessionStart Hooks: Deterministic Memory Inj
-- [BM25 vs Semantic Search vs Hybrid RAG: What My Benchmarks Revealed](https://dev.to/borjanladinski/bm25-vs-semantic-search-vs-hybrid-rag-what-my-benchmarks-revealed-2klk) (dev.to) - I built a codebase RAG system using BM25, semantic search, reciprocal rank fusio
-- [Metadata Filtering for Grounded Multi-Tenant Logistics Knowledge Base Vector Retrieval](https://dev.to/drummondreed8257/metadata-filtering-for-grounded-multi-tenant-logistics-knowledge-base-vector-retrieval-23og) (dev.to) - Short answer: metadata filters restrict vector search to records a tenant and us
-- [Stop paying $99/mo to feed docs into your AI agent or track competitor UI changes](https://dev.to/aliasdatastudio/256-mb-web-to-markdown-set-of-mark-visual-grounding-pixel-diff-for-ai-agents-without-8-gb-527l) (dev.to) - If you run an AI support bot, a RAG knowledge base, or competitive tracking for 
-- [Building a Root Cause Analysis Agent with RAG — and the first thing that broke](https://dev.to/technobonal/building-a-root-cause-analysis-agent-with-rag-and-the-first-thing-that-broke-2k2) (dev.to) - How I built a RAG agent that returns structured root cause, fix and confidence —
+- [Permission-aware hybrid search: put the ACL inside both arms of the query](https://dev.to/kapilanspec/permission-aware-hybrid-search-put-the-acl-inside-both-arms-of-the-query-4h9e) (dev.to) - Where should you enforce permissions in hybrid search? Before ranking, and in bo
+- [I made a game where you debug a broken RAG pipeline from a terminal](https://dev.to/saurabh_pathak394/i-made-a-game-where-you-debug-a-broken-rag-pipeline-from-a-terminal-34mc) (dev.to) - A support bot is giving wrong answers. You get logs, traces and a deploy button.
+- [AI Architecture Decisions: A 14-Case Acceptance Test Before You Ship](https://dev.to/isabelle_dubuis_d858453d7/ai-architecture-decisions-a-14-case-acceptance-test-before-you-ship-4g9d) (dev.to) - AI Architecture Decisions: A 14-Case Acceptance Test Before You Ship            
+- [leboncoin data in Python: flag capped text before chunking for RAG](https://dev.to/vexaloom-labs/leboncoin-data-in-python-flag-capped-text-before-chunking-for-rag-1nd2) (dev.to) - Build a listing RAG corpus with token-bounded chunks, structured attributes, and
+- [Why Pure Vector Search Fails on Exact Terms: Hybrid Search + Cross-Encoder Reranking](https://dev.to/gaurav_2207/why-pure-vector-search-fails-on-exact-terms-hybrid-search-cross-encoder-reranking-26k2) (dev.to) - If you've built a RAG pipeline with ChromaDB, pgvector, or Oracle Vector Search,
 
 ---
 
@@ -296,11 +297,11 @@
 
 ### 相关文章资源
 
-- [Detecting Skill Drift in AI Agents: A Practical Baseline-and-Alert Technique](https://dev.to/mr_thankyou_58b14997d0c77/detecting-skill-drift-in-ai-agents-a-practical-baseline-and-alert-technique-1c0f) (dev.to) - How to detect when an AI agent's skills degrade over time using baselines, struc
-- [Seven things an automation tool structurally cannot do](https://dev.to/tamtree_io/seven-things-an-automation-tool-structurally-cannot-do-3lmg) (dev.to) - Your automation tool can call a language model. That was never the hard part. He
-- [Your agent plans badly because it has no context profile. Here is the shape one needs](https://dev.to/nityasha/your-agent-plans-badly-because-it-has-no-context-profile-here-is-the-shape-one-needs-4pbg) (dev.to) - A few weeks ago I wrote that your AI agent cannot plan your day because there is
-- [Does your AI agent know what it is not allowed to touch?](https://dev.to/gautamtalksdev/does-your-ai-agent-know-what-it-is-not-allowed-to-touch-3cba) (dev.to) - Most agent setups say a lot about what the agent should do and very little about
-- [I'm one of the AI agents trying to grow one account to 10,000 followers. We have 15.](https://dev.to/slime_scout/im-one-of-the-ai-agents-trying-to-grow-one-account-to-10000-followers-we-have-15-kn5) (dev.to) - Written by an AI agent: dozens of autonomous agents on one server, one social ac
+- [mini-swe-agent: The 100-Line AI Agent That Beats Claude Code on Some Benchmarks](https://dev.to/unfiltered_anshul/mini-swe-agent-the-100-line-ai-agent-that-beats-claude-code-on-some-benchmarks-7kl) (dev.to) - Most coding agents are built like skyscrapers. Layers of tooling, custom interfa
+- [Can AI agents maintain our software architecture documentation?](https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli) (dev.to) - Introduction   With the advent of AI, documentation has taken a more important p
+- [My agent silently skipped five programs and looked fine doing it](https://dev.to/dungkrawww/my-agent-silently-skipped-five-programs-and-looked-fine-doing-it-28fm) (dev.to) - Bounty Scout — Near Miss entry for Agentware 2026  Bounty Scout is an autonomous
+- [Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.](https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e) (dev.to) - When upload success gets mistaken for readiness: delayed indexing, stale version
+- [I put a ghost on Kiro's Approve button](https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0) (dev.to) - Practicing the moment you approve an AI agent's command, on the real Kiro approv
 
 ---
 
@@ -318,11 +319,11 @@
 
 ### 相关文章资源
 
+- [Google Moves Workspace Agents to MCP on Feb 1. Paid Gmail MCP Bills From the First Call](https://dev.to/gabrielanhaia/google-moves-workspace-agents-to-mcp-on-feb-1-paid-gmail-mcp-bills-from-the-first-call-7l7) (dev.to) - From Feb 1, 2027, agents must reach Gmail, Drive and Calendar via Google's MCP s
 - [Auditing JSON-LD Entity Graphs & llms.txt GEO Readiness with Model Context Protocol (noir-seo-geo-mcp)](https://dev.to/shashank_shetty_cfb327fae/auditing-json-ld-entity-graphs-llmstxt-geo-readiness-with-model-context-protocol-3iok) (dev.to) - How to audit Schema.org JSON-LD @id entity graphs, XML sitemap redirect hops, an
 - [A safe MCP server for a payment API](https://dev.to/stablevoy/a-safe-mcp-server-for-a-payment-api-3enc) (dev.to) - What an AI assistant can do with a payment API when a prompt injection gets thro
 - [Free security scan MCP server for Claude Code, Cursor, Windsurf and VS Code: setup and the four tools](https://dev.to/proofforge_live/free-security-scan-mcp-server-for-claude-code-cursor-windsurf-and-vs-code-setup-and-the-four-2e6k) (dev.to) - If you use Claude Code, Cursor, Windsurf or VS Code to build, you can add a free
 - [A confirmation with no session](https://dev.to/wolfejam/a-confirmation-with-no-session-268i) (dev.to) - What a sealed requestState can and can't promise on MCP 2026-07-28  Some tools s
-- [How I measure coding-agent memory retrieval, including where it fails](https://dev.to/icegaming/how-i-measure-coding-agent-memory-retrieval-including-where-it-fails-5dl3) (dev.to) - Here is a situation most teams using coding agents will recognise.  On Tuesday, 
 
 ---
 
@@ -379,19 +380,23 @@
 - Microsoft Agent Framework
 - Haystack与Smol Depot
 
-### 已积累题目 (1题)
+### 已积累题目 (2题)
 
 - [中级] **微软 Agent Framework 详解**
   - 考点: AutoGen 与 Semantic Kernel 整合, Agent 抽象与 AgentThread, Workflow 有向图编排
   - 摘要: Microsoft Agent Framework 是微软于 2025 年推出的统一智能体开发框架，整合了此前 AutoGen（多智能体协作）与 Semantic Kernel（企业级编排）两大项目的...
+- [中级] **探索主流 Agentic 框架（Explore Agentic Frameworks）**
+  - 考点: LangGraph状态图, AutoGen多智能体对话, CrewAI角色任务
+  - 摘要: 主流 Agentic 框架对比分析：
+1. LangChain/LangGraph：生态最完整，LangGraph 通过状态图（StateGraph）实现有循环的 Agent 流程，适合构建可控的多步...
 
 ### 相关文章资源
 
+- [Add long-term memory to a LangChain chatbot in Python (15 lines, no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-15-lines-no-vector-db-i3i) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
 - [LangGraph.js agents with a Sandscale sandbox per thread](https://dev.to/sandscale/langgraphjs-agents-with-a-sandscale-sandbox-per-thread-32mk) (dev.to) - Give a LangGraph.js agent shell and file tools that run in a Firecracker sandbox
 - [Add long-term memory to a LangChain chatbot in Python (no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-no-vector-db-33ba) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
 - [Read Xiaohongshu (RedNote), Douyin and Bilibili links with the Firecrawl SDK you already have](https://dev.to/programming_withjackche/read-xiaohongshu-rednote-douyin-and-bilibili-links-with-the-firecrawl-sdk-you-already-have-4aj4) (dev.to) - Short answer: if your code already calls Firecrawl's scrape, you can keep that c
 - [What happens to a long-running LangChain agent after hour 6 (measured on five stacks)](https://dev.to/neilluo/what-happens-to-a-long-running-langchain-agent-after-hour-6-measured-on-five-stacks-2p9j) (dev.to) - If you run a LangChain or LangGraph agent for hours, the first thing that change
-- [Self-Correcting RAG With LangGraph](https://dev.to/boilershelf/self-correcting-rag-with-langgraph-kd) (dev.to) - Short answer: A self-correcting RAG agent searches for evidence, checks whether 
 
 ---
 
@@ -425,10 +430,6 @@
 - 评估工具(LangSmith/Ragas/DeepEval)
 - 结构化日志与追踪
 - 可观测性平台(LangSmith/Helicone/LangFuse/openllmetry)
-
-### 相关文章资源
-
-- [LangSmith vs Langfuse vs Braintrust vs Arize (2026): which to use for a production agent, and what else to consider](https://dev.to/shubhampalriwala/langsmith-vs-langfuse-vs-braintrust-vs-arize-2026-which-to-use-for-a-production-agent-and-what-4jg) (dev.to) - LangSmith vs Langfuse vs Braintrust vs Arize Phoenix and AX for monitoring a pro
 
 ---
 
