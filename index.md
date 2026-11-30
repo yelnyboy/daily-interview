@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-11-30
+
+- [算法] [中级] [每 n 笔订单打折（Apply Discount Every n Orders）](13-算法/每-n-笔订单打折（Apply-Discount-Every-n-Orders）.md)
+- [理论] [中级] [Agent 的 12-Factor 原则之第二条](04-Agent基础与架构原则/Agent-的-12-Factor-原则之第二条.md)
+- [理论] [初级] [Python 中 is 运算符的原理与使用](14-编程基础/Python-中-is-运算符的原理与使用.md)
+
 ## 2026-11-29
 
 - [算法] [高级] [受限的好友请求（Process Restricted Friend Requests）](13-算法/受限的好友请求（Process-Restricted-Friend-Requests）.md)
