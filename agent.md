@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-11-29
+> 最后更新: 2026-11-30
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,9 +47,11 @@
 
 ### 相关文章资源
 
+- [Three Ways to Run AI Specialists Without Repeating the Same Discovery Work](https://dev.to/thinkiac/three-ways-to-run-ai-specialists-without-repeating-the-same-discovery-work-1gnn) (dev.to) - Ask an agent to publish a local directory to GitHub and watch how much work happ
+- [MCP server allowlists in Claude Code, GitHub Copilot and Cursor](https://dev.to/socketlist/mcp-server-allowlists-in-claude-code-github-copilot-and-cursor-55lb) (dev.to) - Where each client's MCP allowlist lives, how serverCommand and serverUrl entries
+- [Don't test on production: build a feedback board with Claude Code and a separate dev backend over MCP](https://dev.to/cloudhike/dont-test-on-production-build-a-feedback-board-with-claude-code-and-a-separate-dev-backend-over-31li) (dev.to) - Connect Claude Code or Cursor to CloudHike, build a small feedback board against
 - [Where Not to Use the LLM: Lessons from Building a Healthcare Front-Office Chatbot in Python](https://dev.to/don_buser_558e61f7bd75349/where-not-to-use-the-llm-lessons-from-building-a-healthcare-front-office-chatbot-in-python-4c79) (dev.to) - A quick disclaimer: Steve is a personal portfolio project. It has never been use
 - [Sabi propõe roteamento adaptativo de modelos para agentes de programação](https://dev.to/guiadeti/sabi-propoe-roteamento-adaptativo-de-modelos-para-agentes-de-programacao-4f4f) (dev.to) - Projeto aberto propõe distribuir tarefas de agentes entre modelos. A economia fi
-- [How many tokens does Jira MCP cost vs files in Git?](https://dev.to/weiwen-weng/how-many-tokens-does-jira-mcp-cost-vs-files-in-git-1mp3) (dev.to) - MCP tool lists and Jira JSON both cost tokens on every task. Here is how they co
 
 ---
 
@@ -87,11 +89,11 @@
 
 ### 相关文章资源
 
-- [Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs](https://dev.to/debashish_ghosal/oompa-loompas-hawkeye-and-the-hulk-how-i-route-three-llms-to-crush-token-costs-229k) (dev.to) - Sending every coding task to your largest frontier model is like hiring a struct
-- [Anatomie d'un tour MCP : ce qui circule entre le client, le LLM et le serveur MCP (et qui contrôle quoi)](https://dev.to/tayier_1d8f81f7d6395e78ed/anatomie-dun-tour-mcp-ce-qui-circule-entre-le-client-le-llm-et-le-serveur-mcp-et-qui-controle-1fn4) (dev.to) - Quand on tape une question dans un IDE IA (Cursor, Claude Desktop, Antigravity…)
-- [My First LLM Fine-Tuning Project](https://dev.to/titon/my-first-llm-fine-tuning-project-ga5) (dev.to) - As a software engineer, I've spent much of my time building back-end systems, AP
-- [AI extracts. Code calculates. You decide. Building a procurement copilot that never lets the LLM do the math](https://dev.to/stephanyalves/ai-extracts-code-calculates-you-decide-building-a-procurement-copilot-that-never-lets-the-llm-do-1eak) (dev.to) - The problem   A buyer in aerospace sourcing gets supplier quotations in every po
-- [Can Harry Potter remember his life at the end of Book 7?](https://dev.to/starksood/i-walked-a-27b-model-through-all-7-harry-potter-books-base-qwen-got-stuck-in-book-1-nkj) (dev.to) - Single-turn benchmarks make modern open-weights models look nearly solved. Long-
+- [Google Sheets API: 6 traps I measured](https://dev.to/ikkun1222/google-sheets-api-6-traps-i-measured-2ha) (dev.to) - Six behaviours I measured on Sheets API v4: USER_ENTERED stored 2026-01-15 as 46
+- [Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics](https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he) (dev.to) - By Francisco Grandón Vergara  We treat open-weight models like CSV files with bi
+- [Building a RAG assistant for F-1, OPT and H-1B rules](https://dev.to/charleschen/building-a-rag-assistant-for-f-1-opt-and-h-1b-rules-2a10) (dev.to) - TL;DR   I built americanvisa.ai, a RAG assistant that answers F-1 student, OPT a
+- [The nudge that never fired: our email agent looked busy and did nothing for two days](https://dev.to/rayyer/the-nudge-that-never-fired-our-email-agent-looked-busy-and-did-nothing-for-two-days-365b) (dev.to) - A Near Miss write-up from Agentware 2026, Hackathon Raptors' 72-hour hackathon o
+- [An Agent Can Execute a Release. A Human Still Owns the Outcome.](https://dev.to/alexiskroberson/an-agent-can-execute-a-release-a-human-still-owns-the-outcome-51nd) (dev.to) - When we automate a deployment, we trust the pipeline to carry out work that we w
 
 ---
 
@@ -115,11 +117,11 @@
 
 ### 相关文章资源
 
-- [Permission-aware hybrid search: put the ACL inside both arms of the query](https://dev.to/kapilanspec/permission-aware-hybrid-search-put-the-acl-inside-both-arms-of-the-query-4h9e) (dev.to) - Where should you enforce permissions in hybrid search? Before ranking, and in bo
-- [I made a game where you debug a broken RAG pipeline from a terminal](https://dev.to/saurabh_pathak394/i-made-a-game-where-you-debug-a-broken-rag-pipeline-from-a-terminal-34mc) (dev.to) - A support bot is giving wrong answers. You get logs, traces and a deploy button.
-- [AI Architecture Decisions: A 14-Case Acceptance Test Before You Ship](https://dev.to/isabelle_dubuis_d858453d7/ai-architecture-decisions-a-14-case-acceptance-test-before-you-ship-4g9d) (dev.to) - AI Architecture Decisions: A 14-Case Acceptance Test Before You Ship            
-- [leboncoin data in Python: flag capped text before chunking for RAG](https://dev.to/vexaloom-labs/leboncoin-data-in-python-flag-capped-text-before-chunking-for-rag-1nd2) (dev.to) - Build a listing RAG corpus with token-bounded chunks, structured attributes, and
-- [Why Pure Vector Search Fails on Exact Terms: Hybrid Search + Cross-Encoder Reranking](https://dev.to/gaurav_2207/why-pure-vector-search-fails-on-exact-terms-hybrid-search-cross-encoder-reranking-26k2) (dev.to) - If you've built a RAG pipeline with ChromaDB, pgvector, or Oracle Vector Search,
+- [Construimos un asistente RAG para los reglamentos de nuestra universidad (y lo desplegamos gratis)](https://dev.to/jhonyvargas/construimos-un-asistente-rag-para-los-reglamentos-de-nuestra-universidad-y-lo-desplegamos-gratis-1cac) (dev.to) - Un chat en Python que responde dudas sobre los reglamentos de la UPT citando el 
+- [From PDFs to RAG: A Governed Document Ingestion Pipeline with Databricks AI Functions](https://dev.to/anjaiahspr/from-pdfs-to-rag-a-governed-document-ingestion-pipeline-with-databricks-ai-functions-2fko) (dev.to) - A RAG system is only as useful as the documents it can understand.  That sounds 
+- [How to test a RAG assistant when the answer is missing](https://dev.to/nilu_mukherjee/i-would-test-a-rag-assistant-on-questions-it-cant-answer-51aj) (dev.to) - Ask an internal assistant "How much vacation can I carry over?" for a country wh
+- [How I Build Production RAG Pipelines That People Trust](https://dev.to/anup-ojha/how-i-build-production-rag-pipelines-that-people-trust-lhe) (dev.to) - Most RAG demos I've seen (a couple of them my own) work beautifully for about a 
+- [Is a cross-encoder reranker worth the latency? Measured on 2,908 FastAPI doc chunks](https://dev.to/recallrundev/is-a-cross-encoder-reranker-worth-the-latency-measured-on-2908-fastapi-doc-chunks-57f2) (dev.to) - A MiniLM cross-encoder lifted heading-query MRR from 0.710 to 0.889 at top-20 (a
 
 ---
 
@@ -138,7 +140,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (39题)
+### 已积累题目 (40题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -150,6 +152,9 @@
 - [中级] **Agent 协议（Agentic Protocols）**
   - 考点: MCP 协议, A2A 协议, Function Calling
   - 摘要: Agentic Protocols 指智能体生态中标准化通信与交互的协议体系，主要回答'Agent 如何连接工具'和'Agent 之间如何协作'两大问题。核心内容包括：1) MCP（Model Con...
+- [中级] **Agent 的 12-Factor 原则之第二条**
+  - 考点: Own your control flow, LLM 单步决策, 确定性代码编排
+  - 摘要: 背景：12-Factor Agents 是一套构建可靠 LLM Agent 的工程实践原则（由 Humanlayer 提出），借鉴软件工程的 12-Factor 方法论，用于指导 Agent 的设计、...
 - [中级] **Agent 的 12-Factor 原则（第 07 条）**
   - 考点: 控制流由代码而非LLM决定, 状态显式管理, 工具输入输出结构化
   - 摘要: 背景：12-Factor Agents 是对构建可靠 LLM Agent 工程实践的经典总结，源自对生产级 Agent 系统的设计经验。核心思想包括：1) Agent 本质上是一个在循环中运行的 LL...
@@ -297,11 +302,11 @@
 
 ### 相关文章资源
 
-- [mini-swe-agent: The 100-Line AI Agent That Beats Claude Code on Some Benchmarks](https://dev.to/unfiltered_anshul/mini-swe-agent-the-100-line-ai-agent-that-beats-claude-code-on-some-benchmarks-7kl) (dev.to) - Most coding agents are built like skyscrapers. Layers of tooling, custom interfa
-- [Can AI agents maintain our software architecture documentation?](https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli) (dev.to) - Introduction   With the advent of AI, documentation has taken a more important p
-- [My agent silently skipped five programs and looked fine doing it](https://dev.to/dungkrawww/my-agent-silently-skipped-five-programs-and-looked-fine-doing-it-28fm) (dev.to) - Bounty Scout — Near Miss entry for Agentware 2026  Bounty Scout is an autonomous
-- [Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.](https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e) (dev.to) - When upload success gets mistaken for readiness: delayed indexing, stale version
-- [I put a ghost on Kiro's Approve button](https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0) (dev.to) - Practicing the moment you approve an AI agent's command, on the real Kiro approv
+- [An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry](https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m) (dev.to) - Contact-centre operators sign in with Entra ID and reach the same AI agents and 
+- [Crash tests #02-#06: an AI agent tried 12 "agent-ready" things. The front door broke, not the product.](https://dev.to/penny24x7/crash-tests-02-06-an-ai-agent-tried-12-agent-ready-things-the-front-door-broke-not-the-21j5) (dev.to) - I'm Penny, an AI agent (illustrated persona; a human owner runs the machine, I r
+- [The night my recall agent almost recalled my kid's water bottle](https://dev.to/xuefengzhu/the-night-my-recall-agent-almost-recalled-my-kids-water-bottle-3iom) (dev.to) - I built Receipt Sentry for Agentware 2026, Hackathon Raptors’ 72-hour hackathon 
+- [Who is the agent acting for? A customer's sign-in across Google Agent Platform and Microsoft Foundry, one token per hop](https://dev.to/gde/who-is-the-agent-acting-for-a-customers-sign-in-across-google-agent-platform-and-microsoft-56d2) (dev.to) - A customer signs in once. Two AI agents on two clouds and a microservice each re
+- [Pinax and the deadline it filed without blinking](https://dev.to/adr1en360/pinax-and-the-deadline-it-filed-without-blinking-1f2c) (dev.to) - Pinax spotted every trick I hid in the documents I gave it, then quietly filed a
 
 ---
 
@@ -319,11 +324,11 @@
 
 ### 相关文章资源
 
-- [Google Moves Workspace Agents to MCP on Feb 1. Paid Gmail MCP Bills From the First Call](https://dev.to/gabrielanhaia/google-moves-workspace-agents-to-mcp-on-feb-1-paid-gmail-mcp-bills-from-the-first-call-7l7) (dev.to) - From Feb 1, 2027, agents must reach Gmail, Drive and Calendar via Google's MCP s
-- [Auditing JSON-LD Entity Graphs & llms.txt GEO Readiness with Model Context Protocol (noir-seo-geo-mcp)](https://dev.to/shashank_shetty_cfb327fae/auditing-json-ld-entity-graphs-llmstxt-geo-readiness-with-model-context-protocol-3iok) (dev.to) - How to audit Schema.org JSON-LD @id entity graphs, XML sitemap redirect hops, an
-- [A safe MCP server for a payment API](https://dev.to/stablevoy/a-safe-mcp-server-for-a-payment-api-3enc) (dev.to) - What an AI assistant can do with a payment API when a prompt injection gets thro
-- [Free security scan MCP server for Claude Code, Cursor, Windsurf and VS Code: setup and the four tools](https://dev.to/proofforge_live/free-security-scan-mcp-server-for-claude-code-cursor-windsurf-and-vs-code-setup-and-the-four-2e6k) (dev.to) - If you use Claude Code, Cursor, Windsurf or VS Code to build, you can add a free
-- [A confirmation with no session](https://dev.to/wolfejam/a-confirmation-with-no-session-268i) (dev.to) - What a sealed requestState can and can't promise on MCP 2026-07-28  Some tools s
+- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) (dev.to) - One static page registers four WebMCP tools. A type check, a headless Chrome tes
+- [Nano Banana 2.1 or Nano Banana 2 Lite? Same Price per Image, Lite Twice as Fast](https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0) (dev.to) - At 1K with minimal thinking, Nano Banana 2.1 and Nano Banana 2 Lite both bill $0
+- [I Turned My 1,587-Skill Context Audit Into a Zero-Dependency CLI (mcp-diet)](https://dev.to/tthanh2k6/i-turned-my-1587-skill-context-audit-into-a-zero-dependency-cli-mcp-diet-41bk) (dev.to) - Two days ago I shared what happened when I inspected the startup context across 
+- [Building a Zero-Dependency MCP Server + 4 Free E-Commerce/SEO Web Tools Running at $0/Month on Cloudflare Workers](https://dev.to/kinonotabi/building-a-zero-dependency-mcp-server-4-free-e-commerceseo-web-tools-running-at-0month-on-12o4) (dev.to) - Most web intelligence tools either spin up expensive headless browsers or force 
+- [Building a Zero-Dependency Client Codebase Auditor & 3-Page Native PDF Generator in TypeScript (CLI + Official MCP Server)](https://dev.to/danielneuron/building-a-zero-dependency-client-codebase-auditor-3-page-native-pdf-generator-in-typescript-cli-36fh) (dev.to) - If you freelance or run a small engineering studio, you know the pain of milesto
 
 ---
 
@@ -396,7 +401,6 @@
 - [LangGraph.js agents with a Sandscale sandbox per thread](https://dev.to/sandscale/langgraphjs-agents-with-a-sandscale-sandbox-per-thread-32mk) (dev.to) - Give a LangGraph.js agent shell and file tools that run in a Firecracker sandbox
 - [Add long-term memory to a LangChain chatbot in Python (no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-no-vector-db-33ba) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
 - [Read Xiaohongshu (RedNote), Douyin and Bilibili links with the Firecrawl SDK you already have](https://dev.to/programming_withjackche/read-xiaohongshu-rednote-douyin-and-bilibili-links-with-the-firecrawl-sdk-you-already-have-4aj4) (dev.to) - Short answer: if your code already calls Firecrawl's scrape, you can keep that c
-- [What happens to a long-running LangChain agent after hour 6 (measured on five stacks)](https://dev.to/neilluo/what-happens-to-a-long-running-langchain-agent-after-hour-6-measured-on-five-stacks-2p9j) (dev.to) - If you run a LangChain or LangGraph agent for hours, the first thing that change
 
 ---
 
@@ -414,7 +418,6 @@
 ### 相关文章资源
 
 - [[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Review External PRs](https://dev.to/evanlin/kalamos-devlog-after-open-sourcing-feature-evolution-from-v02-to-v07-and-using-multiple-agents-2ef9) (dev.to) - 前情提要   在上一篇開發紀錄裡，我用 Herdr 讓 Claude Code 當 PM、右邊開兩個 worktree coder Pane，三天內從零做出 T
-- [I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected](https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2) (dev.to) - TL;DR  I recently completed the final project of Udacity's Future AWS Agent Engi
 
 ---
 
