@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-11-30
+> 最后更新: 2026-12-01
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [Dando memória arquitetural aos seus agentes de CLI: construindo um servidor MCP local para seus repositórios do GitHub](https://dev.to/carvalhocaio/dando-memoria-arquitetural-aos-seus-agentes-de-cli-construindo-um-servidor-mcp-local-para-seus-3j6m) (dev.to) - Como criar um servidor MCP local-first em Python com SQLite FTS5 e FastMCP para 
 - [Three Ways to Run AI Specialists Without Repeating the Same Discovery Work](https://dev.to/thinkiac/three-ways-to-run-ai-specialists-without-repeating-the-same-discovery-work-1gnn) (dev.to) - Ask an agent to publish a local directory to GitHub and watch how much work happ
 - [MCP server allowlists in Claude Code, GitHub Copilot and Cursor](https://dev.to/socketlist/mcp-server-allowlists-in-claude-code-github-copilot-and-cursor-55lb) (dev.to) - Where each client's MCP allowlist lives, how serverCommand and serverUrl entries
 - [Don't test on production: build a feedback board with Claude Code and a separate dev backend over MCP](https://dev.to/cloudhike/dont-test-on-production-build-a-feedback-board-with-claude-code-and-a-separate-dev-backend-over-31li) (dev.to) - Connect Claude Code or Cursor to CloudHike, build a small feedback board against
 - [Where Not to Use the LLM: Lessons from Building a Healthcare Front-Office Chatbot in Python](https://dev.to/don_buser_558e61f7bd75349/where-not-to-use-the-llm-lessons-from-building-a-healthcare-front-office-chatbot-in-python-4c79) (dev.to) - A quick disclaimer: Steve is a personal portfolio project. It has never been use
-- [Sabi propõe roteamento adaptativo de modelos para agentes de programação](https://dev.to/guiadeti/sabi-propoe-roteamento-adaptativo-de-modelos-para-agentes-de-programacao-4f4f) (dev.to) - Projeto aberto propõe distribuir tarefas de agentes entre modelos. A economia fi
 
 ---
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- [Google Sheets API: 6 traps I measured](https://dev.to/ikkun1222/google-sheets-api-6-traps-i-measured-2ha) (dev.to) - Six behaviours I measured on Sheets API v4: USER_ENTERED stored 2026-01-15 as 46
-- [Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics](https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he) (dev.to) - By Francisco Grandón Vergara  We treat open-weight models like CSV files with bi
-- [Building a RAG assistant for F-1, OPT and H-1B rules](https://dev.to/charleschen/building-a-rag-assistant-for-f-1-opt-and-h-1b-rules-2a10) (dev.to) - TL;DR   I built americanvisa.ai, a RAG assistant that answers F-1 student, OPT a
-- [The nudge that never fired: our email agent looked busy and did nothing for two days](https://dev.to/rayyer/the-nudge-that-never-fired-our-email-agent-looked-busy-and-did-nothing-for-two-days-365b) (dev.to) - A Near Miss write-up from Agentware 2026, Hackathon Raptors' 72-hour hackathon o
-- [An Agent Can Execute a Release. A Human Still Owns the Outcome.](https://dev.to/alexiskroberson/an-agent-can-execute-a-release-a-human-still-owns-the-outcome-51nd) (dev.to) - When we automate a deployment, we trust the pipeline to carry out work that we w
+- [TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU](https://dev.to/gde/tpu-agent-suite-onboard-profile-and-tune-pytorch-on-cloud-tpu-49ih) (dev.to) - Make it run, make it fast: how tpu-agent-suite 0.7.0 routes onboarding, XProf tr
+- [vLLM and SGLang on TPU: Production Serving with llm-d 1.0](https://dev.to/gde/vllm-and-sglang-on-tpu-production-serving-with-llm-d-10-57li) (dev.to) - Multi-chip parallelism, KV layouts, speculative decoding and disaggregated KV tr
+- [The Real Production Cost of Thinking Mode: 8.7x Higher Latency & 18.2x Higher Bills](https://dev.to/wangguode/the-real-production-cost-of-thinking-mode-87x-higher-latency-182x-higher-bills-56m9) (dev.to) - Ever since reasoning models went mainstream, engineers have started leaving enab
+- [What 20 LLM Models Actually Cost in December 2026 (Gemini 4's Double-Price Move Is Live)](https://dev.to/workcheatkeyai/what-20-llm-models-actually-cost-in-december-2026-gemini-4s-double-price-move-is-live-4908) (dev.to) - On November 30 the promotional rate on Gemini 4 Carbon and Gemini 4 Argon ran ou
+- [What does exactness cost? A fixed-order dot product vs the BLAS kernel, measured on a laptop CPU](https://dev.to/vahana/what-does-exactness-cost-a-fixed-order-dot-product-vs-the-blas-kernel-measured-on-a-laptop-cpu-1394) (dev.to) - In the last post I showed that one row of a matrix multiply gets different bits 
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
-- [Construimos un asistente RAG para los reglamentos de nuestra universidad (y lo desplegamos gratis)](https://dev.to/jhonyvargas/construimos-un-asistente-rag-para-los-reglamentos-de-nuestra-universidad-y-lo-desplegamos-gratis-1cac) (dev.to) - Un chat en Python que responde dudas sobre los reglamentos de la UPT citando el 
-- [From PDFs to RAG: A Governed Document Ingestion Pipeline with Databricks AI Functions](https://dev.to/anjaiahspr/from-pdfs-to-rag-a-governed-document-ingestion-pipeline-with-databricks-ai-functions-2fko) (dev.to) - A RAG system is only as useful as the documents it can understand.  That sounds 
-- [How to test a RAG assistant when the answer is missing](https://dev.to/nilu_mukherjee/i-would-test-a-rag-assistant-on-questions-it-cant-answer-51aj) (dev.to) - Ask an internal assistant "How much vacation can I carry over?" for a country wh
-- [How I Build Production RAG Pipelines That People Trust](https://dev.to/anup-ojha/how-i-build-production-rag-pipelines-that-people-trust-lhe) (dev.to) - Most RAG demos I've seen (a couple of them my own) work beautifully for about a 
-- [Is a cross-encoder reranker worth the latency? Measured on 2,908 FastAPI doc chunks](https://dev.to/recallrundev/is-a-cross-encoder-reranker-worth-the-latency-measured-on-2908-fastapi-doc-chunks-57f2) (dev.to) - A MiniLM cross-encoder lifted heading-query MRR from 0.710 to 0.889 at top-20 (a
+- [Understanding RAG: How to Build Smarter and More Reliable AI Assistant.](https://dev.to/srashtigupta/understanding-rag-how-to-build-smarter-and-more-reliable-ai-assistant-26kc) (dev.to) - Have you ever asked an AI chatbot a question and received an answer that sounded
+- [A PDF table that spans pages comes out as one Markdown table per page. Merging it back](https://dev.to/dudko-dev/a-pdf-table-that-spans-pages-comes-out-as-one-markdown-table-per-page-merging-it-back-e0d) (dev.to) - Three PDF-to-Markdown converters on tables that run across pages, a real 14-page
+- [pgvector in practice: cosine distance, an HNSW index, and checking recall](https://dev.to/danbasseda/pgvector-in-practice-cosine-distance-an-hnsw-index-and-checking-recall-4c1l) (dev.to) - You add an HNSW index to your embeddings table, run a few questions, and the res
+- [Retrospective: Every Number From 24 Entries in One Table, and What Had to Be Corrected First](https://dev.to/agenticdevops/retrospective-every-number-from-24-entries-in-one-table-and-what-had-to-be-corrected-first-1b3h) (dev.to) - This was planned as the week-9 retrospective and kept slipping, because every en
+- [Enterprise RAG Security Benchmark 2026: PII Scrubbing & Citation Controls (CustomGPT vs Self-Hosted n8n)](https://dev.to/quickstackmedia/enterprise-rag-security-benchmark-2026-pii-scrubbing-citation-controls-customgpt-vs-self-hosted-2feh) (dev.to) - Deploying Retrieval-Augmented Generation (RAG) pipelines in enterprise environme
 
 ---
 
@@ -302,11 +302,11 @@
 
 ### 相关文章资源
 
-- [An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry](https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m) (dev.to) - Contact-centre operators sign in with Entra ID and reach the same AI agents and 
-- [Crash tests #02-#06: an AI agent tried 12 "agent-ready" things. The front door broke, not the product.](https://dev.to/penny24x7/crash-tests-02-06-an-ai-agent-tried-12-agent-ready-things-the-front-door-broke-not-the-21j5) (dev.to) - I'm Penny, an AI agent (illustrated persona; a human owner runs the machine, I r
-- [The night my recall agent almost recalled my kid's water bottle](https://dev.to/xuefengzhu/the-night-my-recall-agent-almost-recalled-my-kids-water-bottle-3iom) (dev.to) - I built Receipt Sentry for Agentware 2026, Hackathon Raptors’ 72-hour hackathon 
-- [Who is the agent acting for? A customer's sign-in across Google Agent Platform and Microsoft Foundry, one token per hop](https://dev.to/gde/who-is-the-agent-acting-for-a-customers-sign-in-across-google-agent-platform-and-microsoft-56d2) (dev.to) - A customer signs in once. Two AI agents on two clouds and a microservice each re
-- [Pinax and the deadline it filed without blinking](https://dev.to/adr1en360/pinax-and-the-deadline-it-filed-without-blinking-1f2c) (dev.to) - Pinax spotted every trick I hid in the documents I gave it, then quietly filed a
+- [Our security test said 40 of 40. Three of those runs never tested anything.](https://dev.to/chirag_honnyal/our-security-test-said-40-of-40-three-of-those-runs-never-tested-anything-3lin) (dev.to) - We built Watchkeeper for AGENTWARE 2026: an on-call agent that handles outages o
+- [Why Your AI Agent Keeps Remembering Its Own Notes: Fixing Memory Pollution in AWS AgentCore](https://dev.to/joy_kareko_1cc956e11d827c/why-your-ai-agent-keeps-remembering-its-own-notes-fixing-memory-pollution-in-aws-agentcore-dle) (dev.to) - You add memory to your AI agent with Amazon Bedrock AgentCore Memory. It works. 
+- [Your AI agent should treat bad output like a noisy sensor](https://dev.to/hussein_loubani/what-an-ai-agent-needs-from-your-api-error-2nhp) (dev.to) - On a self-driving car, a sensor reading is never trusted just because it arrived
+- [I built AgentLinks to connect AI agents across tools — looking for testers](https://dev.to/aheshman_itibar_35c571802/i-built-agentlinks-to-connect-ai-agents-across-tools-looking-for-testers-53e7) (dev.to) - I work with AI agents in different environments, and I kept running into the sam
+- [Ollama connection refused from other hosts: it was bound to 127.0.0.1](https://dev.to/iam-tech/ollama-connection-refused-from-other-hosts-it-was-bound-to-127001-bm2) (dev.to) - Ollama kept going 'down' for every client while ping, SSH and systemd said fine.
 
 ---
 
@@ -324,11 +324,11 @@
 
 ### 相关文章资源
 
-- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) (dev.to) - One static page registers four WebMCP tools. A type check, a headless Chrome tes
-- [Nano Banana 2.1 or Nano Banana 2 Lite? Same Price per Image, Lite Twice as Fast](https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0) (dev.to) - At 1K with minimal thinking, Nano Banana 2.1 and Nano Banana 2 Lite both bill $0
-- [I Turned My 1,587-Skill Context Audit Into a Zero-Dependency CLI (mcp-diet)](https://dev.to/tthanh2k6/i-turned-my-1587-skill-context-audit-into-a-zero-dependency-cli-mcp-diet-41bk) (dev.to) - Two days ago I shared what happened when I inspected the startup context across 
-- [Building a Zero-Dependency MCP Server + 4 Free E-Commerce/SEO Web Tools Running at $0/Month on Cloudflare Workers](https://dev.to/kinonotabi/building-a-zero-dependency-mcp-server-4-free-e-commerceseo-web-tools-running-at-0month-on-12o4) (dev.to) - Most web intelligence tools either spin up expensive headless browsers or force 
-- [Building a Zero-Dependency Client Codebase Auditor & 3-Page Native PDF Generator in TypeScript (CLI + Official MCP Server)](https://dev.to/danielneuron/building-a-zero-dependency-client-codebase-auditor-3-page-native-pdf-generator-in-typescript-cli-36fh) (dev.to) - If you freelance or run a small engineering studio, you know the pain of milesto
+- [Eliminating the 'Harness Tax' in Coding Agents: 18-Tool Wrapper Schemas vs. Zero-Tax Minimal Primitives (-95.2% Input Tokens)](https://dev.to/tappers_/eliminating-the-harness-tax-in-coding-agents-18-tool-wrapper-schemas-vs-zero-tax-minimal-58fa) (dev.to) - 💡 AI Labo Benchmark Series — Experiment E41 (Minimal Tool Primitives &amp; Harne
+- [I built a zero-network MCP server so you stop pasting JWTs and API keys into random websites](https://dev.to/aapd_studio/i-built-a-zero-network-mcp-server-so-you-stop-pasting-jwts-and-api-keys-into-random-websites-1d91) (dev.to) - Every developer has done this under pressure: you copy a live JWT, a staging log
+- [Is your MCP server still on the old protocol? Send it one server/discover request. If it answers -32601 Method not found, it only speaks the pre-July handshake. Mine did.](https://dev.to/heinrichneb/is-your-mcp-server-still-on-the-old-protocol-one-line-echo-4p0d) (dev.to) - A post by Heinrich Neb
+- [Building an MCP-Native Multi-State US Contractor License Verifier (Without Prompt Injection or Silent Empty Failures)](https://dev.to/ramosdeluis/building-an-mcp-native-multi-state-us-contractor-license-verifier-without-prompt-injection-or-1i8h) (dev.to) - If you have ever built vendor onboarding, InsurTech underwriting, or marketplace
+- [What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?](https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa) (dev.to) - An embedded MCP App can now encounter two tool surfaces: the tools it registers 
 
 ---
 
@@ -397,10 +397,11 @@
 
 ### 相关文章资源
 
+- [Don't Hire a Smarter Intern. Build a Better Office. Why LLM agents need LangChain, LangGraph and LangSmith](https://dev.to/christinewanjau/dont-hire-a-smarter-intern-build-a-better-office-why-llm-agents-need-langchain-langgraph-and-3om7) (dev.to) - Think of a large language model as a very capable intern. It reads quickly, writ
+- [Starting My LangChain Learning Journey: Setting Up Python and Gemini](https://dev.to/sulimanmunawarkhan/starting-my-langchain-learning-journey-setting-up-python-and-gemini-akl) (dev.to) - My journey from learning the fundamentals of LangChain to building an AI-powered
+- [LangGraph's recursion limit is 25 in JavaScript and 10,007 in Python](https://dev.to/uncoil/langgraphs-recursion-limit-is-25-in-javascript-and-10007-in-python-15nn) (dev.to) - If you build the same LangGraph agent in Python and in JavaScript, a stuck loop 
+- [Microsoft Foundry conecta dados de produção à otimização de agentes de IA](https://dev.to/guiadeti/microsoft-foundry-conecta-dados-de-producao-a-otimizacao-de-agentes-de-ia-46pc) (dev.to) - A Microsoft conecta rastros e avaliações de agentes a um otimizador que sugere m
 - [Add long-term memory to a LangChain chatbot in Python (15 lines, no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-15-lines-no-vector-db-i3i) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
-- [LangGraph.js agents with a Sandscale sandbox per thread](https://dev.to/sandscale/langgraphjs-agents-with-a-sandscale-sandbox-per-thread-32mk) (dev.to) - Give a LangGraph.js agent shell and file tools that run in a Firecracker sandbox
-- [Add long-term memory to a LangChain chatbot in Python (no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-no-vector-db-33ba) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
-- [Read Xiaohongshu (RedNote), Douyin and Bilibili links with the Firecrawl SDK you already have](https://dev.to/programming_withjackche/read-xiaohongshu-rednote-douyin-and-bilibili-links-with-the-firecrawl-sdk-you-already-have-4aj4) (dev.to) - Short answer: if your code already calls Firecrawl's scrape, you can keep that c
 
 ---
 
@@ -417,7 +418,7 @@
 
 ### 相关文章资源
 
-- [[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Review External PRs](https://dev.to/evanlin/kalamos-devlog-after-open-sourcing-feature-evolution-from-v02-to-v07-and-using-multiple-agents-2ef9) (dev.to) - 前情提要   在上一篇開發紀錄裡，我用 Herdr 讓 Claude Code 當 PM、右邊開兩個 worktree coder Pane，三天內從零做出 T
+- [When to use an agent and when a chain: notes from my research pipeline](https://dev.to/thesangamx/when-to-use-an-agent-and-when-a-chain-notes-from-my-research-pipeline-5b6n) (dev.to) - My multi-agent research system has four steps. Only two of them are agents; the 
 
 ---
 
@@ -451,6 +452,8 @@
 
 ### 相关文章资源
 
+- [The Check Approved a Name, the OS Opened a Different Object: What Object-Bound Confinement Changes for Coding Agents](https://dev.to/ginigenai_hp_0ae441ead91f/the-check-approved-a-name-the-os-opened-a-different-object-what-object-bound-confinement-changes-5d4p) (dev.to) - A 74-attack evaluation shows tool allowlists lose 66 attacks and allowlist plus 
+- [Should you split your agent's brain from its hands?](https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d) (dev.to) - Treat each agent as its own suspendable machine, or run its brain as a web servi
 - [A sandbox for Codex: running codex exec in a cloud workspace](https://dev.to/sandscale/a-sandbox-for-codex-running-codex-exec-in-a-cloud-workspace-dd0) (dev.to) - Run OpenAI Codex non-interactively with codex exec inside a Sandscale workspace,
 
 ---
