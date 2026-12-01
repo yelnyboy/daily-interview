@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-01
+
+- [算法] [中级] [丑数 III](13-算法/丑数-III.md)
+- [理论] [高级] [Agent 的元认知（Metacognition）](04-Agent基础与架构原则/Agent-的元认知（Metacognition）.md)
+- [理论] [初级] [Python 中单下划线和双下划线的区别](14-编程基础/Python-中单下划线和双下划线的区别.md)
+
 ## 2026-11-30
 
 - [算法] [中级] [每 n 笔订单打折（Apply Discount Every n Orders）](13-算法/每-n-笔订单打折（Apply-Discount-Every-n-Orders）.md)
