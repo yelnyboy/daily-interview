@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-02
+
+- [算法] [中级] [交换后字典序最小的字符串](13-算法/交换后字典序最小的字符串.md)
+- [理论] [中级] [探索主流 Agentic 框架（Explore Agentic Frameworks）](08-Agent框架与生态系统/探索主流-Agentic-框架（Explore-Agentic-Frameworks）.md)
+- [理论] [中级] [Python垃圾回收机制](14-编程基础/Python垃圾回收机制.md)
+
 ## 2026-12-01
 
 - [算法] [中级] [丑数 III](13-算法/丑数-III.md)
