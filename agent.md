@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-01
+> 最后更新: 2026-12-02
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [Your Agent Retried and Booked Twice: Idempotency for Tool Calls](https://dev.to/binateai/your-agent-retried-and-booked-twice-idempotency-for-tool-calls-2a48) (dev.to) - Here's a failure that doesn't show up in demos. An agent calls a booking tool. T
+- [I didn't know what a "git forge" was until last month](https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k) (dev.to) - We recently announced a partnership with Entire, the Git forge for agent-human c
+- [[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook & 26-Minute End-to-End Run](https://dev.to/gde/antigravity-in-action-building-a-fully-automated-dev-team-with-google-antigravity-swarm-playbook-3hcd) (dev.to) - (Reference: agy-swarm-playbook)           Background   A few days ago, I added a
 - [Dando memória arquitetural aos seus agentes de CLI: construindo um servidor MCP local para seus repositórios do GitHub](https://dev.to/carvalhocaio/dando-memoria-arquitetural-aos-seus-agentes-de-cli-construindo-um-servidor-mcp-local-para-seus-3j6m) (dev.to) - Como criar um servidor MCP local-first em Python com SQLite FTS5 e FastMCP para 
 - [Three Ways to Run AI Specialists Without Repeating the Same Discovery Work](https://dev.to/thinkiac/three-ways-to-run-ai-specialists-without-repeating-the-same-discovery-work-1gnn) (dev.to) - Ask an agent to publish a local directory to GitHub and watch how much work happ
-- [MCP server allowlists in Claude Code, GitHub Copilot and Cursor](https://dev.to/socketlist/mcp-server-allowlists-in-claude-code-github-copilot-and-cursor-55lb) (dev.to) - Where each client's MCP allowlist lives, how serverCommand and serverUrl entries
-- [Don't test on production: build a feedback board with Claude Code and a separate dev backend over MCP](https://dev.to/cloudhike/dont-test-on-production-build-a-feedback-board-with-claude-code-and-a-separate-dev-backend-over-31li) (dev.to) - Connect Claude Code or Cursor to CloudHike, build a small feedback board against
-- [Where Not to Use the LLM: Lessons from Building a Healthcare Front-Office Chatbot in Python](https://dev.to/don_buser_558e61f7bd75349/where-not-to-use-the-llm-lessons-from-building-a-healthcare-front-office-chatbot-in-python-4c79) (dev.to) - A quick disclaimer: Steve is a personal portfolio project. It has never been use
 
 ---
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- [TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU](https://dev.to/gde/tpu-agent-suite-onboard-profile-and-tune-pytorch-on-cloud-tpu-49ih) (dev.to) - Make it run, make it fast: how tpu-agent-suite 0.7.0 routes onboarding, XProf tr
-- [vLLM and SGLang on TPU: Production Serving with llm-d 1.0](https://dev.to/gde/vllm-and-sglang-on-tpu-production-serving-with-llm-d-10-57li) (dev.to) - Multi-chip parallelism, KV layouts, speculative decoding and disaggregated KV tr
-- [The Real Production Cost of Thinking Mode: 8.7x Higher Latency & 18.2x Higher Bills](https://dev.to/wangguode/the-real-production-cost-of-thinking-mode-87x-higher-latency-182x-higher-bills-56m9) (dev.to) - Ever since reasoning models went mainstream, engineers have started leaving enab
-- [What 20 LLM Models Actually Cost in December 2026 (Gemini 4's Double-Price Move Is Live)](https://dev.to/workcheatkeyai/what-20-llm-models-actually-cost-in-december-2026-gemini-4s-double-price-move-is-live-4908) (dev.to) - On November 30 the promotional rate on Gemini 4 Carbon and Gemini 4 Argon ran ou
-- [What does exactness cost? A fixed-order dot product vs the BLAS kernel, measured on a laptop CPU](https://dev.to/vahana/what-does-exactness-cost-a-fixed-order-dot-product-vs-the-blas-kernel-measured-on-a-laptop-cpu-1394) (dev.to) - In the last post I showed that one row of a matrix multiply gets different bits 
+- [Give Claude Code, Cursor & AI Agents Live AI Video Pricing via Free Remote MCP Server (Zero Auth)](https://dev.to/watchingyourback1/give-claude-code-cursor-ai-agents-live-ai-video-pricing-via-free-remote-mcp-server-zero-auth-14e0) (dev.to) - Ask Claude Code, Cursor, or any LLM coding agent what a 1080p clip on Kling 4.0,
+- [The gate was wrong and the model knew](https://dev.to/rlmlabs_founder/the-gate-was-wrong-and-the-model-knew-4fdc) (dev.to) - A refusal names the exit: the specific thing wrong with this input and the next 
+- [One tool, not hundreds: MCP for large apps](https://dev.to/andriyviyatyk/one-tool-not-hundreds-mcp-for-large-apps-32n) (dev.to) - Why a flat list of MCP tools stops working in a large app, and how one call tool
+- [I Moved my Claude Code Workflow Scripts Into Skills Any Agent Harness Can Run](https://dev.to/nodge/i-moved-my-claude-code-workflow-scripts-into-skills-any-agent-harness-can-run-3m1f) (dev.to) - Claude Code workflows can't ask you a question mid-run and are tied to one vendo
+- [🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖](https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3) (dev.to) - Picture this: I open my own portfolio and it greets me with a giant yellow sunse
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
-- [Understanding RAG: How to Build Smarter and More Reliable AI Assistant.](https://dev.to/srashtigupta/understanding-rag-how-to-build-smarter-and-more-reliable-ai-assistant-26kc) (dev.to) - Have you ever asked an AI chatbot a question and received an answer that sounded
-- [A PDF table that spans pages comes out as one Markdown table per page. Merging it back](https://dev.to/dudko-dev/a-pdf-table-that-spans-pages-comes-out-as-one-markdown-table-per-page-merging-it-back-e0d) (dev.to) - Three PDF-to-Markdown converters on tables that run across pages, a real 14-page
-- [pgvector in practice: cosine distance, an HNSW index, and checking recall](https://dev.to/danbasseda/pgvector-in-practice-cosine-distance-an-hnsw-index-and-checking-recall-4c1l) (dev.to) - You add an HNSW index to your embeddings table, run a few questions, and the res
-- [Retrospective: Every Number From 24 Entries in One Table, and What Had to Be Corrected First](https://dev.to/agenticdevops/retrospective-every-number-from-24-entries-in-one-table-and-what-had-to-be-corrected-first-1b3h) (dev.to) - This was planned as the week-9 retrospective and kept slipping, because every en
-- [Enterprise RAG Security Benchmark 2026: PII Scrubbing & Citation Controls (CustomGPT vs Self-Hosted n8n)](https://dev.to/quickstackmedia/enterprise-rag-security-benchmark-2026-pii-scrubbing-citation-controls-customgpt-vs-self-hosted-2feh) (dev.to) - Deploying Retrieval-Augmented Generation (RAG) pipelines in enterprise environme
+- [How to Feed Clean YouTube Transcripts & Live B2B Data into AI Agents (MCP + n8n + Apify)](https://dev.to/viktornovakuae/how-to-feed-clean-youtube-transcripts-live-b2b-data-into-ai-agents-mcp-n8n-apify-5662) (dev.to) - If you build AI agents, RAG pipelines, or n8n workflows, you've probably hit the
+- [When vector search needs a graph metadata filter](https://dev.to/conorbronsdon/when-vector-search-needs-a-graph-metadata-filter-3de9) (dev.to) - Use vector search for nearby text, then a graph of metadata when the hit must re
+- [Hybrid search for AI agent memory in SQLite: FTS5 + sqlite-vec + Reciprocal Rank Fusion](https://dev.to/kapilanspec/hybrid-search-for-ai-agent-memory-in-sqlite-fts5-sqlite-vec-reciprocal-rank-fusion-jfm) (dev.to) - What's the simplest way to give an AI agent's memory hybrid search? Store memori
+- [Your RAG Bot Just Told the Intern Everyone's Salary](https://dev.to/synapcores/your-rag-bot-just-told-the-intern-everyones-salary-3hl3) (dev.to) - Plain vector search leaks documents users were never allowed to read. Here's per
+- [Hybrid retrieval in PostgreSQL: vector, full-text and trigram search in one weighted score](https://dev.to/danbasseda/hybrid-retrieval-in-postgresql-vector-full-text-and-trigram-search-in-one-weighted-score-328j) (dev.to) - Ask a document Q&amp;A system "What does error code E-17 mean?" and you want the
 
 ---
 
@@ -302,11 +302,11 @@
 
 ### 相关文章资源
 
-- [Our security test said 40 of 40. Three of those runs never tested anything.](https://dev.to/chirag_honnyal/our-security-test-said-40-of-40-three-of-those-runs-never-tested-anything-3lin) (dev.to) - We built Watchkeeper for AGENTWARE 2026: an on-call agent that handles outages o
-- [Why Your AI Agent Keeps Remembering Its Own Notes: Fixing Memory Pollution in AWS AgentCore](https://dev.to/joy_kareko_1cc956e11d827c/why-your-ai-agent-keeps-remembering-its-own-notes-fixing-memory-pollution-in-aws-agentcore-dle) (dev.to) - You add memory to your AI agent with Amazon Bedrock AgentCore Memory. It works. 
-- [Your AI agent should treat bad output like a noisy sensor](https://dev.to/hussein_loubani/what-an-ai-agent-needs-from-your-api-error-2nhp) (dev.to) - On a self-driving car, a sensor reading is never trusted just because it arrived
-- [I built AgentLinks to connect AI agents across tools — looking for testers](https://dev.to/aheshman_itibar_35c571802/i-built-agentlinks-to-connect-ai-agents-across-tools-looking-for-testers-53e7) (dev.to) - I work with AI agents in different environments, and I kept running into the sam
-- [Ollama connection refused from other hosts: it was bound to 127.0.0.1](https://dev.to/iam-tech/ollama-connection-refused-from-other-hosts-it-was-bound-to-127001-bm2) (dev.to) - Ollama kept going 'down' for every client while ping, SSH and systemd said fine.
+- [MCP Tool Poisoning Attacks Explained: Detecting Hidden Prompt Injections in AI Agent Tools](https://dev.to/vishalmysore/mcp-tool-poisoning-attacks-explained-detecting-hidden-prompt-injections-in-ai-agent-tools-1ee) (dev.to) - MCP tool poisoning attacks hide prompt injections inside tool descriptions that 
+- [Adding Real-Time Email Verification to AI Agents with MCP](https://dev.to/verifly_team/adding-real-time-email-verification-to-ai-agents-with-mcp-2gl9) (dev.to) - Disclosure: I work on the Verifly team (verifly.email). New accounts start with 
+- [I Built a 200-Line Canary Test to Audit My AI Agent Setup. My Dev Box Scored 1/4](https://dev.to/supermnr/i-built-a-200-line-canary-test-to-audit-my-ai-agent-setup-my-dev-box-scored-14-2j2) (dev.to) - Two things happened in the last two weeks of November 2026 that made me stop tru
+- [What to Believe, What to Record, What to Forget: An Agent Memory Architecture for the Long Run](https://dev.to/jk576/what-to-believe-what-to-record-what-to-forget-an-agent-memory-architecture-for-the-long-run-2n5) (dev.to) - After we published 6 Agent Failure Modes We Keep Hitting in Production, an argum
+- [How We Tested Prompt-Injected Payment Attacks on AI Agents (And Cut Unwanted Spend by 92%)](https://dev.to/suseendaran_nair_88f71da1/how-we-tested-prompt-injected-payment-attacks-on-ai-agents-and-cut-unwanted-spend-by-92-1ll6) (dev.to) - I'm building PurseString, an open-source MCP server that gives AI agents spendin
 
 ---
 
@@ -324,11 +324,11 @@
 
 ### 相关文章资源
 
-- [Eliminating the 'Harness Tax' in Coding Agents: 18-Tool Wrapper Schemas vs. Zero-Tax Minimal Primitives (-95.2% Input Tokens)](https://dev.to/tappers_/eliminating-the-harness-tax-in-coding-agents-18-tool-wrapper-schemas-vs-zero-tax-minimal-58fa) (dev.to) - 💡 AI Labo Benchmark Series — Experiment E41 (Minimal Tool Primitives &amp; Harne
-- [I built a zero-network MCP server so you stop pasting JWTs and API keys into random websites](https://dev.to/aapd_studio/i-built-a-zero-network-mcp-server-so-you-stop-pasting-jwts-and-api-keys-into-random-websites-1d91) (dev.to) - Every developer has done this under pressure: you copy a live JWT, a staging log
-- [Is your MCP server still on the old protocol? Send it one server/discover request. If it answers -32601 Method not found, it only speaks the pre-July handshake. Mine did.](https://dev.to/heinrichneb/is-your-mcp-server-still-on-the-old-protocol-one-line-echo-4p0d) (dev.to) - A post by Heinrich Neb
-- [Building an MCP-Native Multi-State US Contractor License Verifier (Without Prompt Injection or Silent Empty Failures)](https://dev.to/ramosdeluis/building-an-mcp-native-multi-state-us-contractor-license-verifier-without-prompt-injection-or-1i8h) (dev.to) - If you have ever built vendor onboarding, InsurTech underwriting, or marketplace
-- [What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?](https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa) (dev.to) - An embedded MCP App can now encounter two tool surfaces: the tools it registers 
+- [A free, read-only MCP server for bilingual finance intelligence](https://dev.to/wangdada8208/a-free-read-only-mcp-server-for-bilingual-finance-intelligence-534e) (dev.to) - FinHot is a free, anonymous, read-only remote Model Context Protocol server for 
+- [Can Claude or ChatGPT publish a game for you? I tried it. Here's what actually happens.](https://dev.to/sherlock_chu_10a348ccc569/can-claude-or-chatgpt-publish-a-game-for-you-i-tried-it-heres-what-actually-happens-1cn5) (dev.to) - Yes, an AI assistant can now upload and publish the game it just wrote. A walkth
+- [Your search tool should say no: building an MCP server for an unreliable caller](https://dev.to/gorancv/your-search-tool-should-say-no-building-an-mcp-server-for-an-unreliable-caller-1co9) (dev.to) - An agent with a search tool makes typos. It writes platfrom:hn instead of platfo
+- [What it took to get an MCP server into the ChatGPT and Claude directories](https://dev.to/klosk/what-it-took-to-get-an-mcp-server-into-the-chatgpt-and-claude-directories-24lg) (dev.to) - I build AdLoop, an MCP server that connects Google Ads, Google Analytics, Micros
+- [Auditing local ~/.claude, ~/.codex, and MCP configs for leaked keys with an offline Rust CLI](https://dev.to/vssinghh/auditing-local-claude-codex-and-mcp-configs-for-leaked-keys-with-an-offline-rust-cli-4hed) (dev.to) - Old .env keys I pasted into Claude Code and Codex while debugging were still sit
 
 ---
 
@@ -397,11 +397,11 @@
 
 ### 相关文章资源
 
+- [Understanding LangChain Fundamentals: Messages, Chat Models, and My First Chatbot](https://dev.to/sulimanmunawarkhan/understanding-langchain-fundamentals-messages-chat-models-and-my-first-chatbot-mof) (dev.to) - My LangChain learning journey continues. After setting up Python and connecting 
+- [How We Built an AI Chess Coach Using Five LangGraph Agents and Stockfish](https://dev.to/curiousbytestudios/how-we-built-an-ai-chess-coach-using-five-langgraph-agents-and-stockfish-1jm3) (dev.to) - Most chess analysis tools focus on individual games. They identify blunders, mis
+- [What LangSmith BYOC Changes for Enterprise AI](https://dev.to/focused_dot_io/what-langsmith-byoc-changes-for-enterprise-ai-30jk) (dev.to) - LangSmith BYOC runs the data plane in your cloud while LangChain manages the pla
+- [The Google search tool in your LangChain agent stops on January 1](https://dev.to/serpbit/the-google-search-tool-in-your-langchain-agent-stops-on-january-1-d7g) (dev.to) - LangChain's and LlamaIndex's Google search tools run on Google's Custom Search J
 - [Don't Hire a Smarter Intern. Build a Better Office. Why LLM agents need LangChain, LangGraph and LangSmith](https://dev.to/christinewanjau/dont-hire-a-smarter-intern-build-a-better-office-why-llm-agents-need-langchain-langgraph-and-3om7) (dev.to) - Think of a large language model as a very capable intern. It reads quickly, writ
-- [Starting My LangChain Learning Journey: Setting Up Python and Gemini](https://dev.to/sulimanmunawarkhan/starting-my-langchain-learning-journey-setting-up-python-and-gemini-akl) (dev.to) - My journey from learning the fundamentals of LangChain to building an AI-powered
-- [LangGraph's recursion limit is 25 in JavaScript and 10,007 in Python](https://dev.to/uncoil/langgraphs-recursion-limit-is-25-in-javascript-and-10007-in-python-15nn) (dev.to) - If you build the same LangGraph agent in Python and in JavaScript, a stuck loop 
-- [Microsoft Foundry conecta dados de produção à otimização de agentes de IA](https://dev.to/guiadeti/microsoft-foundry-conecta-dados-de-producao-a-otimizacao-de-agentes-de-ia-46pc) (dev.to) - A Microsoft conecta rastros e avaliações de agentes a um otimizador que sugere m
-- [Add long-term memory to a LangChain chatbot in Python (15 lines, no vector DB)](https://dev.to/belcore/add-long-term-memory-to-a-langchain-chatbot-in-python-15-lines-no-vector-db-i3i) (dev.to) - Most chat apps already store the conversation in their own database. The hard pa
 
 ---
 
@@ -452,9 +452,9 @@
 
 ### 相关文章资源
 
+- [I built a ~14MB Rust UI for Claude Code, Codex, and 20 other coding CLIs (no Electron, no prompt injection)](https://dev.to/eveningstudy/i-built-a-14mb-rust-ui-for-claude-code-codex-and-20-other-coding-clis-no-electron-no-prompt-bil) (dev.to) - Lately I've ended up with more and more coding agents on my machine (Devin, Kiro
 - [The Check Approved a Name, the OS Opened a Different Object: What Object-Bound Confinement Changes for Coding Agents](https://dev.to/ginigenai_hp_0ae441ead91f/the-check-approved-a-name-the-os-opened-a-different-object-what-object-bound-confinement-changes-5d4p) (dev.to) - A 74-attack evaluation shows tool allowlists lose 66 attacks and allowlist plus 
 - [Should you split your agent's brain from its hands?](https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d) (dev.to) - Treat each agent as its own suspendable machine, or run its brain as a web servi
-- [A sandbox for Codex: running codex exec in a cloud workspace](https://dev.to/sandscale/a-sandbox-for-codex-running-codex-exec-in-a-cloud-workspace-dd0) (dev.to) - Run OpenAI Codex non-interactively with codex exec inside a Sandscale workspace,
 
 ---
 
