@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-02
+> 最后更新: 2026-12-03
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- [Give Claude Code, Cursor & AI Agents Live AI Video Pricing via Free Remote MCP Server (Zero Auth)](https://dev.to/watchingyourback1/give-claude-code-cursor-ai-agents-live-ai-video-pricing-via-free-remote-mcp-server-zero-auth-14e0) (dev.to) - Ask Claude Code, Cursor, or any LLM coding agent what a 1080p clip on Kling 4.0,
-- [The gate was wrong and the model knew](https://dev.to/rlmlabs_founder/the-gate-was-wrong-and-the-model-knew-4fdc) (dev.to) - A refusal names the exit: the specific thing wrong with this input and the next 
-- [One tool, not hundreds: MCP for large apps](https://dev.to/andriyviyatyk/one-tool-not-hundreds-mcp-for-large-apps-32n) (dev.to) - Why a flat list of MCP tools stops working in a large app, and how one call tool
-- [I Moved my Claude Code Workflow Scripts Into Skills Any Agent Harness Can Run](https://dev.to/nodge/i-moved-my-claude-code-workflow-scripts-into-skills-any-agent-harness-can-run-3m1f) (dev.to) - Claude Code workflows can't ask you a question mid-run and are tied to one vendo
-- [🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖](https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3) (dev.to) - Picture this: I open my own portfolio and it greets me with a giant yellow sunse
+- [Give Claude, Cursor or any MCP client six web-data tools in one config block](https://dev.to/cybermax/give-claude-cursor-or-any-mcp-client-six-web-data-tools-in-one-config-block-e73) (dev.to) - Connect Apify Actors to an MCP client in one config block: company domains, cont
+- [Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter](https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif) (dev.to) - The GPU in an ordinary laptop can run a current language model. The integrated V
+- [Why We Built 6 Purpose-Sized Open-Weight LLMs (0.8B to 24B) for English, Bangla, and Romanized Banglish Software](https://dev.to/softsasi/why-we-built-6-purpose-sized-open-weight-llms-08b-to-24b-for-english-bangla-and-romanized-3h96) (dev.to) - TL;DR: Monolithic APIs break down on cost, latency, and South Asian code-switchi
+- [Your coding agent may refuse a prompt injection and never tell you](https://dev.to/mousap_ali_5fbb6ff0019df2/your-coding-agent-may-refuse-a-prompt-injection-and-never-tell-you-md1) (dev.to) - A planted instruction in a README, a test helper or a web page asks your coding 
+- [Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?](https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f) (dev.to) - llama.cpp has three ways onto an Intel integrated GPU: Vulkan, SYCL and OpenVINO
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
+- [Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory](https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp) (dev.to) - Once upon a time, a little robot forgot everything   Once upon a time, in a cozy
+- [How I Tune Vector Search So My RAG App Retrieves the Right Chunks - By Gopi Gugan](https://dev.to/gopigugan/how-i-tune-vector-search-so-my-rag-app-retrieves-the-right-chunks-by-gopi-gugan-12jm) (dev.to) - I'm Gopi Gugan, a software engineer who builds AI features with FastAPI, Postgre
 - [How to Feed Clean YouTube Transcripts & Live B2B Data into AI Agents (MCP + n8n + Apify)](https://dev.to/viktornovakuae/how-to-feed-clean-youtube-transcripts-live-b2b-data-into-ai-agents-mcp-n8n-apify-5662) (dev.to) - If you build AI agents, RAG pipelines, or n8n workflows, you've probably hit the
 - [When vector search needs a graph metadata filter](https://dev.to/conorbronsdon/when-vector-search-needs-a-graph-metadata-filter-3de9) (dev.to) - Use vector search for nearby text, then a graph of metadata when the hit must re
 - [Hybrid search for AI agent memory in SQLite: FTS5 + sqlite-vec + Reciprocal Rank Fusion](https://dev.to/kapilanspec/hybrid-search-for-ai-agent-memory-in-sqlite-fts5-sqlite-vec-reciprocal-rank-fusion-jfm) (dev.to) - What's the simplest way to give an AI agent's memory hybrid search? Store memori
-- [Your RAG Bot Just Told the Intern Everyone's Salary](https://dev.to/synapcores/your-rag-bot-just-told-the-intern-everyones-salary-3hl3) (dev.to) - Plain vector search leaks documents users were never allowed to read. Here's per
-- [Hybrid retrieval in PostgreSQL: vector, full-text and trigram search in one weighted score](https://dev.to/danbasseda/hybrid-retrieval-in-postgresql-vector-full-text-and-trigram-search-in-one-weighted-score-328j) (dev.to) - Ask a document Q&amp;A system "What does error code E-17 mean?" and you want the
 
 ---
 
@@ -302,11 +302,11 @@
 
 ### 相关文章资源
 
-- [MCP Tool Poisoning Attacks Explained: Detecting Hidden Prompt Injections in AI Agent Tools](https://dev.to/vishalmysore/mcp-tool-poisoning-attacks-explained-detecting-hidden-prompt-injections-in-ai-agent-tools-1ee) (dev.to) - MCP tool poisoning attacks hide prompt injections inside tool descriptions that 
-- [Adding Real-Time Email Verification to AI Agents with MCP](https://dev.to/verifly_team/adding-real-time-email-verification-to-ai-agents-with-mcp-2gl9) (dev.to) - Disclosure: I work on the Verifly team (verifly.email). New accounts start with 
-- [I Built a 200-Line Canary Test to Audit My AI Agent Setup. My Dev Box Scored 1/4](https://dev.to/supermnr/i-built-a-200-line-canary-test-to-audit-my-ai-agent-setup-my-dev-box-scored-14-2j2) (dev.to) - Two things happened in the last two weeks of November 2026 that made me stop tru
-- [What to Believe, What to Record, What to Forget: An Agent Memory Architecture for the Long Run](https://dev.to/jk576/what-to-believe-what-to-record-what-to-forget-an-agent-memory-architecture-for-the-long-run-2n5) (dev.to) - After we published 6 Agent Failure Modes We Keep Hitting in Production, an argum
-- [How We Tested Prompt-Injected Payment Attacks on AI Agents (And Cut Unwanted Spend by 92%)](https://dev.to/suseendaran_nair_88f71da1/how-we-tested-prompt-injected-payment-attacks-on-ai-agents-and-cut-unwanted-spend-by-92-1ll6) (dev.to) - I'm building PurseString, an open-source MCP server that gives AI agents spendin
+- [Your Website Has Visitors That Can't See It: How to Make Your Site Agent-Ready](https://dev.to/devin_daymore/your-website-has-visitors-that-cant-see-it-how-to-make-your-site-agent-ready-233k) (dev.to) - Somewhere right now, a coding agent is reading your docs. It can't see your hero
+- [Is That an Agent in Your Pocket?](https://dev.to/muaidmughrabi/is-that-an-agent-in-your-pocket-16ap) (dev.to) - I turned my phone into a Linux PC that runs a full desktop and Claude Code, with
+- [Why we built scoped overnight approvals and an on-device AI agent browser](https://dev.to/nemoryoliver/why-we-built-scoped-overnight-approvals-and-an-on-device-ai-agent-browser-3hc6) (dev.to) - Two failure modes break real-world AI agents: asking for permission on every sin
+- [AI Agent Risk in Banking: Why Old Fraud Rules Fail Fast](https://dev.to/claudecraftai/ai-agent-risk-in-banking-why-old-fraud-rules-fail-fast-ddj) (dev.to) - Fraud Rules vs Agent Traffic   Here's a bold claim: a fraud stack built for huma
+- [Build a Basic AI Agent From Scratch: Skills](https://dev.to/rogiia/build-a-basic-ai-agent-from-scratch-skills-597m) (dev.to) - Previous parts of Build a Basic AI Agent From Scratch:   Basic Agent Tools Long 
 
 ---
 
@@ -324,11 +324,11 @@
 
 ### 相关文章资源
 
-- [A free, read-only MCP server for bilingual finance intelligence](https://dev.to/wangdada8208/a-free-read-only-mcp-server-for-bilingual-finance-intelligence-534e) (dev.to) - FinHot is a free, anonymous, read-only remote Model Context Protocol server for 
-- [Can Claude or ChatGPT publish a game for you? I tried it. Here's what actually happens.](https://dev.to/sherlock_chu_10a348ccc569/can-claude-or-chatgpt-publish-a-game-for-you-i-tried-it-heres-what-actually-happens-1cn5) (dev.to) - Yes, an AI assistant can now upload and publish the game it just wrote. A walkth
-- [Your search tool should say no: building an MCP server for an unreliable caller](https://dev.to/gorancv/your-search-tool-should-say-no-building-an-mcp-server-for-an-unreliable-caller-1co9) (dev.to) - An agent with a search tool makes typos. It writes platfrom:hn instead of platfo
-- [What it took to get an MCP server into the ChatGPT and Claude directories](https://dev.to/klosk/what-it-took-to-get-an-mcp-server-into-the-chatgpt-and-claude-directories-24lg) (dev.to) - I build AdLoop, an MCP server that connects Google Ads, Google Analytics, Micros
-- [Auditing local ~/.claude, ~/.codex, and MCP configs for leaked keys with an offline Rust CLI](https://dev.to/vssinghh/auditing-local-claude-codex-and-mcp-configs-for-leaked-keys-with-an-offline-rust-cli-4hed) (dev.to) - Old .env keys I pasted into Claude Code and Codex while debugging were still sit
+- [From a Headless Linux Server to a Browser Room: A Terminal CLI and MCP Server Bundled from My Web App's Code](https://dev.to/kangchanghwan/from-a-headless-linux-server-to-a-browser-room-a-terminal-cli-and-mcp-server-bundled-from-my-web-39ep) (dev.to) - The goal was narrow: send and receive files from a headless Linux server, the ki
+- [Auditing Cross-Account S3 + KMS + AssumeRole Effective Access in <15ms via MCP](https://dev.to/corenovalabs/auditing-cross-account-s3-kms-assumerole-effective-access-in-15ms-via-mcp-7n3) (dev.to) - In a multi-account AWS Organization, "who can actually read this S3 bucket?" is 
+- [MCP Connectors: Letting AI Reach Your Systems Without Losing Control](https://dev.to/pqc182/mcp-comcpnnectors-letting-ai-reach-your-systems-without-losing-control-358o) (dev.to) - Most people still use AI through copy and paste. Pull a number out of your ERP, 
+- [One production line, four PLC brands: where AI integration actually stops](https://dev.to/tiaforge/one-production-line-four-plc-brands-where-ai-integration-actually-stops-hgh) (dev.to) - Six engineering interfaces compared — Openness, L5X, TwinCAT Automation Interfac
+- [AI Weekly: Amazon Ergo, Trainium3SR, MCP OAuth Flaws](https://dev.to/alexmercedcoder/ai-weekly-amazon-ergo-trainium3sr-mcp-oauth-flaws-122) (dev.to) - Want the short version? Last week we launched a new, condensed newsletter that c
 
 ---
 
