@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-03
+
+- [算法] [高级] [按组排序项目并满足依赖关系（Sort Items by Groups Respecting Dependencies）](13-算法/按组排序项目并满足依赖关系（Sort-Items-by-Groups-Respecting-Dependencies）.md)
+- [理论] [中级] [端到端测试Agent设计模式](04-Agent基础与架构原则/端到端测试Agent设计模式.md)
+- [理论] [初级] [计算机网络基础知识](14-编程基础/计算机网络基础知识.md)
+
 ## 2026-12-02
 
 - [算法] [中级] [交换后字典序最小的字符串](13-算法/交换后字典序最小的字符串.md)
