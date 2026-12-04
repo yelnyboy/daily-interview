@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-04
+
+- [算法] [初级] [首尾首个匹配字符](13-算法/首尾首个匹配字符.md)
+- [理论] [中级] [使用LangGraph构建新闻摘要Agent](04-Agent基础与架构原则/使用LangGraph构建新闻摘要Agent.md)
+- [理论] [中级] [HTTP 1.0 与 HTTP 1.1 的区别](14-编程基础/HTTP-1.0-与-HTTP-1.1-的区别.md)
+
 ## 2026-12-03
 
 - [算法] [高级] [按组排序项目并满足依赖关系（Sort Items by Groups Respecting Dependencies）](13-算法/按组排序项目并满足依赖关系（Sort-Items-by-Groups-Respecting-Dependencies）.md)
