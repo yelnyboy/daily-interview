@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-03
+> 最后更新: 2026-12-04
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [EDINET code list: every ticker ends in 0](https://dev.to/ikkun1222/edinet-code-list-every-ticker-ends-in-0-3an9) (dev.to) - EDINET's code list is one 2.3 MB CSV with 11,469 rows, and all 3,811 stock codes
 - [Your Agent Retried and Booked Twice: Idempotency for Tool Calls](https://dev.to/binateai/your-agent-retried-and-booked-twice-idempotency-for-tool-calls-2a48) (dev.to) - Here's a failure that doesn't show up in demos. An agent calls a booking tool. T
 - [I didn't know what a "git forge" was until last month](https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k) (dev.to) - We recently announced a partnership with Entire, the Git forge for agent-human c
 - [[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook & 26-Minute End-to-End Run](https://dev.to/gde/antigravity-in-action-building-a-fully-automated-dev-team-with-google-antigravity-swarm-playbook-3hcd) (dev.to) - (Reference: agy-swarm-playbook)           Background   A few days ago, I added a
 - [Dando memória arquitetural aos seus agentes de CLI: construindo um servidor MCP local para seus repositórios do GitHub](https://dev.to/carvalhocaio/dando-memoria-arquitetural-aos-seus-agentes-de-cli-construindo-um-servidor-mcp-local-para-seus-3j6m) (dev.to) - Como criar um servidor MCP local-first em Python com SQLite FTS5 e FastMCP para 
-- [Three Ways to Run AI Specialists Without Repeating the Same Discovery Work](https://dev.to/thinkiac/three-ways-to-run-ai-specialists-without-repeating-the-same-discovery-work-1gnn) (dev.to) - Ask an agent to publish a local directory to GitHub and watch how much work happ
 
 ---
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- [Give Claude, Cursor or any MCP client six web-data tools in one config block](https://dev.to/cybermax/give-claude-cursor-or-any-mcp-client-six-web-data-tools-in-one-config-block-e73) (dev.to) - Connect Apify Actors to an MCP client in one config block: company domains, cont
-- [Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter](https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif) (dev.to) - The GPU in an ordinary laptop can run a current language model. The integrated V
-- [Why We Built 6 Purpose-Sized Open-Weight LLMs (0.8B to 24B) for English, Bangla, and Romanized Banglish Software](https://dev.to/softsasi/why-we-built-6-purpose-sized-open-weight-llms-08b-to-24b-for-english-bangla-and-romanized-3h96) (dev.to) - TL;DR: Monolithic APIs break down on cost, latency, and South Asian code-switchi
-- [Your coding agent may refuse a prompt injection and never tell you](https://dev.to/mousap_ali_5fbb6ff0019df2/your-coding-agent-may-refuse-a-prompt-injection-and-never-tell-you-md1) (dev.to) - A planted instruction in a README, a test helper or a web page asks your coding 
-- [Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?](https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f) (dev.to) - llama.cpp has three ways onto an Intel integrated GPU: Vulkan, SYCL and OpenVINO
+- [Muse Took 86 Days to Reach Brazil. Open Source Takes Zero.](https://dev.to/marlonferreira1800hue/muse-took-86-days-to-reach-brazil-open-source-takes-zero-1dgn) (dev.to) - Muse Took 86 Days to Reach Brazil. Open Source Takes Zero.   On September 8, 202
+- [Web Search API Pricing for AI Agents in 2026: The Reader Token Cost Per 1,000 Searches](https://dev.to/specstream/web-search-api-pricing-for-ai-agents-in-2026-the-reader-token-cost-per-1000-searches-3ij) (dev.to) - When an AI agent searches the web, you pay twice. Once to the search API, and ag
+- [After the OpenAI Evals shutdown, can saved results recreate an evaluation?](https://dev.to/uulab/after-the-openai-evals-shutdown-can-saved-results-recreate-an-evaluation-2f06) (dev.to) - Your export contains an answer and a score of 0.8. It has no pass flag, and you 
+- [Why Naive Enterprise RAG Hallucinates—and the Four-Layer Defense That Stops It](https://dev.to/gongqiao_tech/why-naive-enterprise-rag-hallucinates-and-the-four-layer-defense-that-stops-it-3b2f) (dev.to) - Chunking PDFs into a vector store and wiring a chat prompt can look impressive i
+- [OpenAI Foundation Commits $100M to Frontier for All to Build Nonprofit AI Capacity](https://dev.to/alifar/openai-foundation-commits-100m-to-frontier-for-all-to-build-nonprofit-ai-capacity-4cka) (dev.to) - The OpenAI Foundation has committed $100 million to Frontier for All, a new init
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
-- [Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory](https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp) (dev.to) - Once upon a time, a little robot forgot everything   Once upon a time, in a cozy
-- [How I Tune Vector Search So My RAG App Retrieves the Right Chunks - By Gopi Gugan](https://dev.to/gopigugan/how-i-tune-vector-search-so-my-rag-app-retrieves-the-right-chunks-by-gopi-gugan-12jm) (dev.to) - I'm Gopi Gugan, a software engineer who builds AI features with FastAPI, Postgre
-- [How to Feed Clean YouTube Transcripts & Live B2B Data into AI Agents (MCP + n8n + Apify)](https://dev.to/viktornovakuae/how-to-feed-clean-youtube-transcripts-live-b2b-data-into-ai-agents-mcp-n8n-apify-5662) (dev.to) - If you build AI agents, RAG pipelines, or n8n workflows, you've probably hit the
-- [When vector search needs a graph metadata filter](https://dev.to/conorbronsdon/when-vector-search-needs-a-graph-metadata-filter-3de9) (dev.to) - Use vector search for nearby text, then a graph of metadata when the hit must re
-- [Hybrid search for AI agent memory in SQLite: FTS5 + sqlite-vec + Reciprocal Rank Fusion](https://dev.to/kapilanspec/hybrid-search-for-ai-agent-memory-in-sqlite-fts5-sqlite-vec-reciprocal-rank-fusion-jfm) (dev.to) - What's the simplest way to give an AI agent's memory hybrid search? Store memori
+- [RAG Pipeline Utils v4.0.0: A Smaller Install, Stricter Audit Logs](https://dev.to/devildev/rag-pipeline-utils-v400-a-smaller-install-stricter-audit-logs-5a5j) (dev.to) - 4.0.0 removes what 3.x deprecated and changes nothing else.
+- [My reranker's +2 was noise. Four lines of aliases weren't.](https://dev.to/ahmed_manai/my-rerankers-2-was-noise-four-lines-of-aliases-werent-46lf) (dev.to) - Two posts ago, I reported that a reranker added 2 right answers on 30 real devel
+- [Gemini Embedding 001 MRL Truncation: Why Unnormalized 768d Vectors Lose 0.54 Dot Product](https://dev.to/jcorners68/gemini-embedding-001-mrl-truncation-why-unnormalized-768d-vectors-lose-054-dot-product-586) (dev.to) - Empirical vector telemetry showing why truncating gemini-embedding-001 from 3072
+- [Fixing ERROR: column cannot have more than 2000 dimensions in pgvector HNSW](https://dev.to/jcorners68/fixing-error-column-cannot-have-more-than-2000-dimensions-in-pgvector-hnsw-3dj5) (dev.to) - Why pgvector caps fp32 vector HNSW indexes at 2,000 dimensions and how halfvec, 
+- [RAG Pipeline Utils v3.10.0: Getting Ready for 4.0](https://dev.to/devildev/rag-pipeline-utils-v3100-getting-ready-for-40-4p07) (dev.to) - A minor release that gives notice of the one 4.0 change most installs can see: j
 
 ---
 
@@ -302,11 +302,11 @@
 
 ### 相关文章资源
 
+- [Agent-Readiness Report: compare.ac — 55/100 (C)](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-compareac-55100-c-4ab7) (dev.to) - Every week thousands of products claim to be "agent-ready". Almost nobody checks
+- [OpenAI dots at work: governing proactive agents with CRM access](https://dev.to/arslan578/openai-dots-at-work-governing-proactive-agents-with-crm-access-5af9) (dev.to) - OpenAI dots are on ChatGPT Plus worldwide and can now run Salesforce workflows. 
+- [Posting after 2 years, things changed – not writing code by hand, not opening VS Code, everything with AI agents, even clearing the space from the machine – manual testing also with Claude in Chrome – just grilling before implementation, that's it](https://dev.to/soniarpit/posting-after-2-years-things-changed-not-writing-code-by-hand-not-opening-vs-code-everything-5b16) (dev.to) - A post by Arpit
 - [Your Website Has Visitors That Can't See It: How to Make Your Site Agent-Ready](https://dev.to/devin_daymore/your-website-has-visitors-that-cant-see-it-how-to-make-your-site-agent-ready-233k) (dev.to) - Somewhere right now, a coding agent is reading your docs. It can't see your hero
 - [Is That an Agent in Your Pocket?](https://dev.to/muaidmughrabi/is-that-an-agent-in-your-pocket-16ap) (dev.to) - I turned my phone into a Linux PC that runs a full desktop and Claude Code, with
-- [Why we built scoped overnight approvals and an on-device AI agent browser](https://dev.to/nemoryoliver/why-we-built-scoped-overnight-approvals-and-an-on-device-ai-agent-browser-3hc6) (dev.to) - Two failure modes break real-world AI agents: asking for permission on every sin
-- [AI Agent Risk in Banking: Why Old Fraud Rules Fail Fast](https://dev.to/claudecraftai/ai-agent-risk-in-banking-why-old-fraud-rules-fail-fast-ddj) (dev.to) - Fraud Rules vs Agent Traffic   Here's a bold claim: a fraud stack built for huma
-- [Build a Basic AI Agent From Scratch: Skills](https://dev.to/rogiia/build-a-basic-ai-agent-from-scratch-skills-597m) (dev.to) - Previous parts of Build a Basic AI Agent From Scratch:   Basic Agent Tools Long 
 
 ---
 
@@ -324,11 +324,11 @@
 
 ### 相关文章资源
 
-- [From a Headless Linux Server to a Browser Room: A Terminal CLI and MCP Server Bundled from My Web App's Code](https://dev.to/kangchanghwan/from-a-headless-linux-server-to-a-browser-room-a-terminal-cli-and-mcp-server-bundled-from-my-web-39ep) (dev.to) - The goal was narrow: send and receive files from a headless Linux server, the ki
-- [Auditing Cross-Account S3 + KMS + AssumeRole Effective Access in <15ms via MCP](https://dev.to/corenovalabs/auditing-cross-account-s3-kms-assumerole-effective-access-in-15ms-via-mcp-7n3) (dev.to) - In a multi-account AWS Organization, "who can actually read this S3 bucket?" is 
-- [MCP Connectors: Letting AI Reach Your Systems Without Losing Control](https://dev.to/pqc182/mcp-comcpnnectors-letting-ai-reach-your-systems-without-losing-control-358o) (dev.to) - Most people still use AI through copy and paste. Pull a number out of your ERP, 
-- [One production line, four PLC brands: where AI integration actually stops](https://dev.to/tiaforge/one-production-line-four-plc-brands-where-ai-integration-actually-stops-hgh) (dev.to) - Six engineering interfaces compared — Openness, L5X, TwinCAT Automation Interfac
-- [AI Weekly: Amazon Ergo, Trainium3SR, MCP OAuth Flaws](https://dev.to/alexmercedcoder/ai-weekly-amazon-ergo-trainium3sr-mcp-oauth-flaws-122) (dev.to) - Want the short version? Last week we launched a new, condensed newsletter that c
+- [How We Serve 100,000+ OpenAPI-to-MCP Pages Under 10ms on Cloudflare Pages Functions](https://dev.to/alex_myers_50a6cc0a151295/how-we-serve-100000-openapi-to-mcp-pages-under-10ms-on-cloudflare-pages-functions-4943) (dev.to) - How Universal MCP serves 100,000+ dynamic OpenAPI-to-MCP pages and Markdown twin
+- [Packaging a remote MCP server so agents can actually install it](https://dev.to/wangdada8208/packaging-a-remote-mcp-server-so-agents-can-actually-install-it-1jkd) (dev.to) - A remote MCP server is not installed like an npm package. There is no binary to 
+- [We put a paperwork guide library for Türkiye behind a public MCP server](https://dev.to/rostu/we-put-a-paperwork-guide-library-for-turkiye-behind-a-public-mcp-server-5913) (dev.to) - ROSTU is a small business services company in Istanbul. We prepare paperwork for
+- [My Kiro agent refused to write the file, and the refusal was the point](https://dev.to/youssefbushra/my-kiro-agent-refused-to-write-the-file-and-the-refusal-was-the-point-3gbe) (dev.to) - Open a Canadian immigration form on a phone and it does not work. The file is an
+- [A read-only MCP server for 310,000 public domain artworks, with no API key](https://dev.to/artnap/a-read-only-mcp-server-for-310000-public-domain-artworks-with-no-api-key-1h4c) (dev.to) - Artnap is an archive of public domain art. Most of it is paintings and works on 
 
 ---
 
