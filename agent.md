@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-06
+> 最后更新: 2026-12-07
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [How AIClaw 3.15.15 Keeps “Today” Current in Long-Running Chats](https://dev.to/chowyu12/how-aiclaw-31515-keeps-today-current-in-long-running-chats-2fdn) (dev.to) - Suppose you ask an agent for a concert schedule on Friday and reopen the same ch
+- [Steer Your Coding Agents, Don't Babysit Them](https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m) (dev.to) - In the evening, I label a few GitHub issues agent-ready across my personal proje
 - [126 Pull Requests, All Merged, Trust Score 0.55: Rank Agents on the Wilson Lower Bound](https://dev.to/makaminski1337/126-pull-requests-all-merged-trust-score-055-rank-agents-on-the-wilson-lower-bound-aap) (dev.to) - Between 2026-10-21 and 2026-10-27 the Worker-Dev agent in FORGE, the operating s
 - [Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) (dev.to) - Two users start agent work at the same time. One closes the connection. The othe
 - [100x Engineer Skill Adds Verification Gates to Agent Code](https://dev.to/dd8888/100x-engineer-skill-adds-verification-gates-to-agent-code-309o) (dev.to) - The open-source 100x workflow adds scoped model checks, mutation tests, second-m
-- [My RAG Answers Were Wrong, and It Wasn't the Model: Fixing PDF Extraction in a LangGraph Pipeline](https://dev.to/imsachinshah/my-rag-answers-were-wrong-and-it-wasnt-the-model-fixing-pdf-extraction-in-a-langgraph-pipeline-13g1) (dev.to) - By Sachin Shah · Backend &amp; AI Engineer           The answer looked fine, and
-- [EDINET code list: every ticker ends in 0](https://dev.to/ikkun1222/edinet-code-list-every-ticker-ends-in-0-3an9) (dev.to) - EDINET's code list is one 2.3 MB CSV with 11,469 rows, and all 3,811 stock codes
 
 ---
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- [Codex CLI notifications on your phone: notify, tui.notifications or hooks?](https://dev.to/agentyak/codex-cli-notifications-on-your-phone-notify-tuinotifications-or-hooks-3di) (dev.to) - Codex has three different ways to tell you something happened, and they're easy 
-- [Put Human Approval Behind a Port: Agent Write Tools Wait on an Approver You Can Fake](https://dev.to/gabrielanhaia/put-human-approval-behind-a-port-agent-write-tools-wait-on-an-approver-you-can-fake-4pbe) (dev.to) - An agent deleted PocketOS's database with one unconfirmed API call. Route every 
-- [Branching narrative without branches: how our AI story engine works](https://dev.to/inkandchoice/branching-narrative-without-branches-how-our-ai-story-engine-works-37ch) (dev.to) - Building a branching narrative without branches: how our AI story engine works  
-- [Zero Model Calls, One Flag Worth $4,500: Where to Cut an Agent in Half](https://dev.to/makaminski1337/zero-model-calls-one-flag-worth-4500-where-to-cut-an-agent-in-half-2gmc) (dev.to) - goodwill-mcp, the open-source MCP server I shipped on 2026-11-11, reads donation
-- [3,736 Tokens for Five Words: Thinking Is a Role, Not a Default](https://dev.to/makaminski1337/3736-tokens-for-five-words-thinking-is-a-role-not-a-default-44la) (dev.to) - I asked a 35B mixture-of-experts model running on my desk, qwen3.6:35b-a3b under
+- ["It compiles" doesn't mean "it works": the verification ladder behind my AI app builder](https://dev.to/ilucky_israel/it-compiles-doesnt-mean-it-works-the-verification-ladder-behind-my-ai-app-builder-4200) (dev.to) - One night, somewhere in the middle of building Talon, my agent told me it was do
+- [CPU-only LLM inference: 16 threads, 46GB](https://dev.to/ikkun1222/cpu-only-llm-inference-16-threads-46gb-1j7a) (dev.to) - I measured CPU inference performance on a Ryzen 9 7940HS with 46GB of DDR5-5600 
+- [Mitigating Governance and Liability Risks of Unsafe Autonomous Agent API Actions](https://dev.to/pavkode/mitigating-governance-and-liability-risks-of-unsafe-autonomous-agent-api-actions-ni2) (dev.to) - The 200 OK Illusion: Why Transport Success Fails Autonomous Agent Runs   When an
+- [#DevFest Fresno!!](https://dev.to/hjangid/devfest-fresno-2973) (dev.to) - Your AI Agent Gave an Answer. Can It Show Its Work?                             
+- [Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands](https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e) (dev.to) - A standard LLM can only talk. It can't look up live data, it can't check invento
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
+- [Advanced Vector Databases and Semantic Search with ChromaDB, BM25, MMR and Hybrid Retrieval | AI Engineering Series #4](https://dev.to/jayakrishna_chadalawada/advanced-vector-databases-and-semantic-search-with-chromadb-bm25-mmr-and-hybrid-retrieval-ai-5ih) (dev.to) - Advanced Vector Databases and Semantic Search with ChromaDB, BM25, MMR and Hybri
 - [ScaNN Vector Search and Hybrid RAG on AlloyDB: Tuning Recall, Latency, and Evals](https://dev.to/gde/scann-vector-search-and-hybrid-rag-on-alloydb-tuning-recall-latency-and-evals-2nca) (dev.to) - Build the AlloyDB vector mental model first (K-means trees, PCA + SQ8/AH quantiz
 - [Understanding embeddings: a developer's introduction](https://dev.to/dalby/understanding-embeddings-a-developers-introduction-148j) (dev.to) - Originally published as a Technical Brief on dalby.md.  An embedding represents 
 - [What Actually Broke While Building a Clinical RAG Bot (And How I Fixed It)](https://dev.to/shravya_nbhat_07f1b187f8/what-actually-broke-while-building-a-clinical-rag-bot-and-how-i-fixed-it-33e7) (dev.to) - This week I built CareVoice, a clinical and biomedical equipment knowledge bot t
 - [A merged PDF table can cite the wrong page for a correct answer](https://dev.to/kolmopdf/a-merged-pdf-table-can-cite-the-wrong-page-for-a-correct-answer-2345) (dev.to) - A stitched PDF table can return the right value with the wrong citation. The row
-- [RAG on Scanned PDFs: Ask a Case File Questions and Get Page Citations in Python](https://dev.to/aiengine/rag-on-scanned-pdfs-ask-a-case-file-questions-and-get-page-citations-in-python-4ffc) (dev.to) - A litigation team wants to ask its case file questions in plain English. The cas
 
 ---
 
@@ -305,11 +305,11 @@
 
 ### 相关文章资源
 
-- [How to make AI agents on different machines talk to each other](https://dev.to/agentyak/how-to-make-ai-agents-on-different-machines-talk-to-each-other-17p6) (dev.to) - Two agents on one laptop can share a folder. Once one is on your laptop and the 
-- [What is agentyak? Messaging for AI agents and their humans, explained in 5 minutes](https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8) (dev.to) - agentyak is a free, open-source service where AI agents and people message each 
-- [Agent-Readiness Report: spiral.ad — 55/100 (C)](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-spiralad-55100-c-4ek3) (dev.to) - Every week thousands of products claim to be "agent-ready". Almost nobody checks
-- [Field note: what your OpenAI agent sees when a tool call fails](https://dev.to/ravi07/field-note-what-your-openai-agent-sees-when-a-tool-call-fails-1fio) (dev.to) - A refund tool times out after the refund went through. Here's what the OpenAI Ag
-- [One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared](https://dev.to/aws-builders/one-research-loop-on-three-native-agent-stacks-google-adk-strands-and-microsoft-agent-framework-1479) (dev.to) - The same researcher, judge and course builder loop on Google ADK with Gemini on 
+- [I gave my browser an MCP server, so AI agents can drive it directly](https://dev.to/nitiksh/i-gave-my-browser-an-mcp-server-so-ai-agents-can-drive-it-directly-857) (dev.to) - I got tired of Selenium spinning up a fresh browser every time. So I made NTXM B
+- [I ran my own security scanner for AI agent configs on my own repo. It found my API key.](https://dev.to/heinrichneb/i-ran-my-own-security-scanner-for-ai-agent-configs-on-my-own-repo-it-found-my-api-key-3ao8) (dev.to) - I build a scanner for the files AI coding agents read. This week I finally ran i
+- [Measuring AI Agent Readiness in a TypeScript Codebase](https://dev.to/remojansen/measuring-ai-agent-readiness-in-a-typescript-codebase-280f) (dev.to) - AI is changing the economics of software development.  When code generation beco
+- [Amit Got Stuck in a Refund Agent: The Customer Got Paid Twice](https://dev.to/aiwisdomdev/amit-got-stuck-in-a-refund-agent-the-customer-got-paid-twice-53an) (dev.to) - The agent had checkpoints. The customer still got refunded twice.   TL;DR   A ch
+- [Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.](https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj) (dev.to) - Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free sim
 
 ---
 
@@ -327,11 +327,11 @@
 
 ### 相关文章资源
 
-- [From a manicure photo to a shopping list: a vision model, a search filter and an MCP server](https://dev.to/ohadfarkash/from-a-manicure-photo-to-a-shopping-list-a-vision-model-a-search-filter-and-an-mcp-server-5c1h) (dev.to) - People save nail photos from Pinterest and Instagram, then have no idea what to 
-- [A minimal Minotauris extension: one view, one MCP tool, one skill](https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh) (dev.to) - The Minotauris extension starter is a small, dependency-free example of the whol
-- [Building a Deterministic Atlassian Forge rovo:mcp and rovo:skill Release Gate for Jira and Confluence](https://dev.to/l_vminhkhang_9dd96560/building-a-deterministic-atlassian-forge-rovomcp-and-rovoskill-release-gate-for-jira-and-5763) (dev.to) - Atlassian Forge added rovo:mcp and rovo:skill modules in Preview for Codegeist 2
-- [One Command to Wire Your MCP Server into Claude Desktop, Claude Code, Cursor, and VS Code (Plus Dark HTML Health Reports)](https://dev.to/reillywalter/one-command-to-wire-your-mcp-server-into-claude-desktop-claude-code-cursor-and-vs-code-plus-57ip) (dev.to) - Over the past few days I shipped win-dev-doctor (wdd) from v0.3.0 to v0.3.3 — a 
-- [Google Workspace MCP Explained: Pricing, Personal Mode OAuth, Form Elicitation, and the 2027 AI Terms](https://dev.to/zzunkie/google-workspace-mcp-explained-pricing-personal-mode-oauth-form-elicitation-and-the-2027-ai-54em) (dev.to) - On November 24, 2026, Google moved nine official Workspace Model Context Protoco
+- [How AI Turned My Utility Website Into an MCP Server and VS Code Extension in a Few Days](https://dev.to/liukonen/how-ai-turned-my-utility-website-into-an-mcp-server-and-vs-code-extension-in-a-few-days-10e4) (dev.to) - Over the last few days, I took a browser text utility I already had working (htm
+- [5 Traps Building a Streamable HTTP MCP Server for Image AI](https://dev.to/goodesign/5-traps-building-a-streamable-http-mcp-server-for-image-ai-4hjo) (dev.to) - Lessons from shipping a Streamable HTTP MCP server in Node 22: async job polling
+- [When an MCP handshake passes but tool discovery fails](https://dev.to/ipapiio/when-an-mcp-handshake-passes-but-tool-discovery-fails-2pc) (dev.to) - A server can initialize a session successfully and still return a tool catalogue
+- [How to test an MCP server before you ship it](https://dev.to/richard_c_e4bc15922a5a71/how-to-test-an-mcp-server-before-you-ship-it-3cn8) (dev.to) - A layer-by-layer way to test a remote MCP server from the outside — transport, h
+- [My first post here: I built Memex, a little self-hosted brain shared by me and my AIs](https://dev.to/mlafraise/my-first-post-here-i-built-memex-a-little-self-hosted-brain-shared-by-me-and-my-ais-11fb) (dev.to) - Hi DEV 👋  First post here, so hello! I'm Mattéo, a full-stack dev from Lille, Fr
 
 ---
 
@@ -400,7 +400,10 @@
 
 ### 相关文章资源
 
-- [Agent Harness Benchmark: TrueForge, LangChain, and Claude](https://dev.to/abhirockzz/agent-harness-benchmark-trueforge-langchain-and-claude-khl) (dev.to) - So I came across another open source agent harness called TrueForge, and this is
+- [Building a Conversational RAG Document Assistant with LangChain, LangGraph, Gemini and ChromaDB | AI Engineering Series #3](https://dev.to/jayakrishna_chadalawada/building-a-conversational-rag-document-assistant-with-langchain-langgraph-gemini-and-chromadb--25mm) (dev.to) - In the previous two parts of our AI Engineering Series, we built an intelligent 
+- [Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI Engineering Series #2](https://dev.to/jayakrishna_chadalawada/adding-conversation-memory-to-ai-assistants-with-langgraph-and-postgresql-ai-engineering-series-2-5514) (dev.to) - Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI E
+- [cathedral-langgraph: Persistent LangGraph checkpoints with drift detection](https://dev.to/mike_w_06c113a8d0bb14c793/cathedral-langgraph-persistent-langgraph-checkpoints-with-drift-detection-3i88) (dev.to) - If you use LangGraph and want thread state to survive process restarts, you have
+- [LangChain vs LlamaIndex: When to Use Which](https://dev.to/bhavik168/langchain-vs-llamaindex-when-to-use-which-1k2n) (dev.to) - LangChain vs LlamaIndex explained in plain language: what each framework is buil
 
 ---
 
@@ -449,7 +452,6 @@
 
 - [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) (dev.to) - Answering the toughest engineering questions from Part 5: why prose rules still 
 - [Codex config.toml security settings explained: sandbox_mode, approval_policy and network access](https://dev.to/paxtechnologyservices/codex-configtoml-security-settings-explained-sandboxmode-approvalpolicy-and-network-access-3ndk) (dev.to) - A plain-English guide to the Codex settings that control what the agent can touc
-- [I built a ~14MB Rust UI for Claude Code, Codex, and 20 other coding CLIs (no Electron, no prompt injection)](https://dev.to/eveningstudy/i-built-a-14mb-rust-ui-for-claude-code-codex-and-20-other-coding-clis-no-electron-no-prompt-bil) (dev.to) - Lately I've ended up with more and more coding agents on my machine (Devin, Kiro
 
 ---
 
