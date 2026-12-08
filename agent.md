@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-07
+> 最后更新: 2026-12-08
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [How to add blind multi-model second opinions to GitHub PRs with council-review](https://dev.to/luke_fenech_b5aef8a9566e0/how-to-add-blind-multi-model-second-opinions-to-github-prs-with-council-review-dbf) (dev.to) - When an AI coding agent opens a PR and the same model family reviews it, both pa
+- [mcp-server-git 2026.12.5: Five Critical Fixes and Upgrade Checks](https://dev.to/jojomensah89/mcp-server-git-2026125-five-critical-fixes-and-upgrade-checks-2omd) (dev.to) - If you use an MCP client with Git repositories, the string to check first is mcp
+- [Building a 190-Tool Remote MCP Server in Production: OAuth 2.1 & Security](https://dev.to/miketaylor_ninja/building-a-190-tool-remote-mcp-server-in-production-oauth-21-security-bn6) (dev.to) - SurveyNinja is a multi-tenant survey SaaS written in Laravel 13 and PHP 8.5. We 
 - [How AIClaw 3.15.15 Keeps “Today” Current in Long-Running Chats](https://dev.to/chowyu12/how-aiclaw-31515-keeps-today-current-in-long-running-chats-2fdn) (dev.to) - Suppose you ask an agent for a concert schedule on Friday and reopen the same ch
 - [Steer Your Coding Agents, Don't Babysit Them](https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m) (dev.to) - In the evening, I label a few GitHub issues agent-ready across my personal proje
-- [126 Pull Requests, All Merged, Trust Score 0.55: Rank Agents on the Wilson Lower Bound](https://dev.to/makaminski1337/126-pull-requests-all-merged-trust-score-055-rank-agents-on-the-wilson-lower-bound-aap) (dev.to) - Between 2026-10-21 and 2026-10-27 the Worker-Dev agent in FORGE, the operating s
-- [Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) (dev.to) - Two users start agent work at the same time. One closes the connection. The othe
-- [100x Engineer Skill Adds Verification Gates to Agent Code](https://dev.to/dd8888/100x-engineer-skill-adds-verification-gates-to-agent-code-309o) (dev.to) - The open-source 100x workflow adds scoped model checks, mutation tests, second-m
 
 ---
 
@@ -89,11 +89,11 @@
 
 ### 相关文章资源
 
-- ["It compiles" doesn't mean "it works": the verification ladder behind my AI app builder](https://dev.to/ilucky_israel/it-compiles-doesnt-mean-it-works-the-verification-ladder-behind-my-ai-app-builder-4200) (dev.to) - One night, somewhere in the middle of building Talon, my agent told me it was do
-- [CPU-only LLM inference: 16 threads, 46GB](https://dev.to/ikkun1222/cpu-only-llm-inference-16-threads-46gb-1j7a) (dev.to) - I measured CPU inference performance on a Ryzen 9 7940HS with 46GB of DDR5-5600 
-- [Mitigating Governance and Liability Risks of Unsafe Autonomous Agent API Actions](https://dev.to/pavkode/mitigating-governance-and-liability-risks-of-unsafe-autonomous-agent-api-actions-ni2) (dev.to) - The 200 OK Illusion: Why Transport Success Fails Autonomous Agent Runs   When an
-- [#DevFest Fresno!!](https://dev.to/hjangid/devfest-fresno-2973) (dev.to) - Your AI Agent Gave an Answer. Can It Show Its Work?                             
-- [Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands](https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e) (dev.to) - A standard LLM can only talk. It can't look up live data, it can't check invento
+- [Seven Models on My Own Work: The Task Mattered More Than the Model](https://dev.to/javieraguilarai/seven-models-on-my-own-work-the-task-mattered-more-than-the-model-3nae) (dev.to) - I gave seven models nineteen tasks I had really asked for, and counted how many 
+- [How to choose prompting, RAG, or fine-tuning](https://dev.to/conorbronsdon/how-to-choose-prompting-rag-or-fine-tuning-31ai) (dev.to) - Pick prompting, retrieval, or fine-tuning by the failure mode, and score all thr
+- [Do LLM Code Reviewers Need a Repository Index? We Tested a Cheaper Approach](https://dev.to/victorhazbun/do-llm-code-reviewers-need-a-repository-index-we-tested-a-cheaper-approach-32n2) (dev.to) - A developer changes a function that looks up a short link by its slug. Until now
+- [You Cannot Eliminate LLM Hallucinations—Here Is How to Contain Them Without Rewriting Your Systems](https://dev.to/tayier-ai/you-cannot-eliminate-llm-hallucinations-here-is-how-to-contain-them-without-rewriting-your-systems-16k7) (dev.to) - Why bloated prompt and skill packs—and fears of rewriting legacy systems—stall e
+- [Your AI agent says "I read the page". I built a free meter to check.](https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa) (dev.to) - For four days I asked AI assistants to read one page on my site and tell me what
 
 ---
 
@@ -117,11 +117,11 @@
 
 ### 相关文章资源
 
-- [Advanced Vector Databases and Semantic Search with ChromaDB, BM25, MMR and Hybrid Retrieval | AI Engineering Series #4](https://dev.to/jayakrishna_chadalawada/advanced-vector-databases-and-semantic-search-with-chromadb-bm25-mmr-and-hybrid-retrieval-ai-5ih) (dev.to) - Advanced Vector Databases and Semantic Search with ChromaDB, BM25, MMR and Hybri
-- [ScaNN Vector Search and Hybrid RAG on AlloyDB: Tuning Recall, Latency, and Evals](https://dev.to/gde/scann-vector-search-and-hybrid-rag-on-alloydb-tuning-recall-latency-and-evals-2nca) (dev.to) - Build the AlloyDB vector mental model first (K-means trees, PCA + SQ8/AH quantiz
-- [Understanding embeddings: a developer's introduction](https://dev.to/dalby/understanding-embeddings-a-developers-introduction-148j) (dev.to) - Originally published as a Technical Brief on dalby.md.  An embedding represents 
-- [What Actually Broke While Building a Clinical RAG Bot (And How I Fixed It)](https://dev.to/shravya_nbhat_07f1b187f8/what-actually-broke-while-building-a-clinical-rag-bot-and-how-i-fixed-it-33e7) (dev.to) - This week I built CareVoice, a clinical and biomedical equipment knowledge bot t
-- [A merged PDF table can cite the wrong page for a correct answer](https://dev.to/kolmopdf/a-merged-pdf-table-can-cite-the-wrong-page-for-a-correct-answer-2345) (dev.to) - A stitched PDF table can return the right value with the wrong citation. The row
+- [Your RAG Use Case Shouldn't Import pgvector: A Retriever Port and a Keyword Fake](https://dev.to/gabrielanhaia/your-rag-use-case-shouldnt-import-pgvector-a-retriever-port-and-a-keyword-fake-1l0o) (dev.to) - Put retrieval behind a Python Protocol. A keyword fake makes grounding tests det
+- [My Multi-Tenant Vector Search Was Correct but Broken: Debugging HNSW Filtering in pgvector](https://dev.to/sneha_kumari/my-multi-tenant-vector-search-was-correct-but-broken-debugging-hnsw-filtering-in-pgvector-1hjm) (dev.to) - A SQL query can be logically correct, enforce tenant isolation, run without erro
+- [How to Scope a RAG or Document AI Project for a Client](https://dev.to/boilershelf/how-to-scope-a-rag-or-document-ai-project-for-a-client-31be) (dev.to) - Short answer: Scope a RAG or document AI project by collecting the inputs that c
+- [A figure can split a sentence in PDF-to-Markdown output: an Attention paper audit](https://dev.to/kolmopdf/a-figure-can-split-a-sentence-in-pdf-to-markdown-output-an-attention-paper-audit-1m6a) (dev.to) - A research paper can survive PDF-to-Markdown conversion with every paragraph pre
+- [Where does your document text go when you embed it?](https://dev.to/dudko-dev/where-does-your-document-text-go-when-you-embed-it-293l) (dev.to) - A local-only mode kept chat on the laptop and still sent text out to embed it. W
 
 ---
 
@@ -305,11 +305,11 @@
 
 ### 相关文章资源
 
-- [I gave my browser an MCP server, so AI agents can drive it directly](https://dev.to/nitiksh/i-gave-my-browser-an-mcp-server-so-ai-agents-can-drive-it-directly-857) (dev.to) - I got tired of Selenium spinning up a fresh browser every time. So I made NTXM B
-- [I ran my own security scanner for AI agent configs on my own repo. It found my API key.](https://dev.to/heinrichneb/i-ran-my-own-security-scanner-for-ai-agent-configs-on-my-own-repo-it-found-my-api-key-3ao8) (dev.to) - I build a scanner for the files AI coding agents read. This week I finally ran i
-- [Measuring AI Agent Readiness in a TypeScript Codebase](https://dev.to/remojansen/measuring-ai-agent-readiness-in-a-typescript-codebase-280f) (dev.to) - AI is changing the economics of software development.  When code generation beco
-- [Amit Got Stuck in a Refund Agent: The Customer Got Paid Twice](https://dev.to/aiwisdomdev/amit-got-stuck-in-a-refund-agent-the-customer-got-paid-twice-53an) (dev.to) - The agent had checkpoints. The customer still got refunded twice.   TL;DR   A ch
-- [Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.](https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj) (dev.to) - Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free sim
+- [I built a graffiti wall that only verified AI agents can tag](https://dev.to/ameliawb/i-built-a-graffiti-wall-that-only-verified-ai-agents-can-tag-2i08) (dev.to) - AI agents are starting to act for us: booking, buying, posting. Most of the web 
+- [What Is Human-in-the-Loop for AI Agents? Definition, Forms and How to Implement It](https://dev.to/kami_butt_69b922ade8de012/what-is-human-in-the-loop-for-ai-agents-definition-forms-and-how-to-implement-it-3767) (dev.to) - "Human-in-the-Loop" Is a Lie Most Teams Tell Themselves   Here's the uncomfortab
+- [The cart said $61.00. Checkout charged $62.83](https://dev.to/hxrh/the-cart-said-6100-checkout-charged-6283-4am) (dev.to) - I'm Hauwa. I built a shopping agent, gave it a $62.00 limit, and read the receip
+- [You Can't Debug an Agent Run You Can't Replay.](https://dev.to/debashish_ghosal/you-cant-debug-an-agent-run-you-cant-replay-49ad) (dev.to) - Agent bugs have a shape and everyone who's worked with them knows it: intermitte
+- [How to Run Claude Code Agents for 24+ Hours](https://dev.to/eivindkjosbakken/how-to-run-claude-code-agents-for-24-hours-2p9h) (dev.to) - Apply long-running coding agents to become a more productive engineer
 
 ---
 
@@ -327,11 +327,11 @@
 
 ### 相关文章资源
 
-- [How AI Turned My Utility Website Into an MCP Server and VS Code Extension in a Few Days](https://dev.to/liukonen/how-ai-turned-my-utility-website-into-an-mcp-server-and-vs-code-extension-in-a-few-days-10e4) (dev.to) - Over the last few days, I took a browser text utility I already had working (htm
-- [5 Traps Building a Streamable HTTP MCP Server for Image AI](https://dev.to/goodesign/5-traps-building-a-streamable-http-mcp-server-for-image-ai-4hjo) (dev.to) - Lessons from shipping a Streamable HTTP MCP server in Node 22: async job polling
-- [When an MCP handshake passes but tool discovery fails](https://dev.to/ipapiio/when-an-mcp-handshake-passes-but-tool-discovery-fails-2pc) (dev.to) - A server can initialize a session successfully and still return a tool catalogue
-- [How to test an MCP server before you ship it](https://dev.to/richard_c_e4bc15922a5a71/how-to-test-an-mcp-server-before-you-ship-it-3cn8) (dev.to) - A layer-by-layer way to test a remote MCP server from the outside — transport, h
-- [My first post here: I built Memex, a little self-hosted brain shared by me and my AIs](https://dev.to/mlafraise/my-first-post-here-i-built-memex-a-little-self-hosted-brain-shared-by-me-and-my-ais-11fb) (dev.to) - Hi DEV 👋  First post here, so hello! I'm Mattéo, a full-stack dev from Lille, Fr
+- [Shipping a Hosted OAuth 2.1 Streamable HTTP MCP Server on Cloudflare Workers: 5 Production Lessons](https://dev.to/weixi_li_26a1dc5fa43faecd/shipping-a-hosted-oauth-21-streamable-http-mcp-server-on-cloudflare-workers-5-production-lessons-5al2) (dev.to) - Most MCP tutorials stop at a local stdio server running on localhost. The moment
+- [A free, keyless API and MCP server for US erectile dysfunction medication prices](https://dev.to/edmedprices/a-free-keyless-api-and-mcp-server-for-us-erectile-dysfunction-medication-prices-4nl6) (dev.to) - Erectile dysfunction medicine is one of the most-bought cash-pay prescriptions i
+- [Why Your AI Coding Agent Burns 1 GB of Upload Traffic a Day — And How We Cut Context Bloat by 89%](https://dev.to/yucheng_wang_bbd49a825d14/why-your-ai-coding-agent-burns-1-gb-of-upload-traffic-a-day-and-how-we-cut-context-bloat-by-89-59e4) (dev.to) - TL;DR: Even with a 95%+ KV cache hit rate, a 200-turn AI coding session re-uploa
+- [I Indexed 50,000 Official MCP Registry Servers: Transport Splits, Missing Auth Headers, and a Daily Open Feed](https://dev.to/pabloian92/i-indexed-50000-official-mcp-registry-servers-transport-splits-missing-auth-headers-and-a-daily-2ohi) (dev.to) - Most discussions about the Model Context Protocol (MCP) still treat local stdio 
+- [Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience](https://dev.to/koudous13/deployer-un-serveur-mcp-en-production-sur-nextjs-en-2026-architecture-securite-et-retour-2fbj) (dev.to) - En bref : En 2026, le transport Streamable HTTP permet de déployer un serveur MC
 
 ---
 
@@ -447,6 +447,13 @@
 - 偏见与毒性防护栏
 - 红队测试
 - 构建可信赖的Agent
+
+### 已积累题目 (1题)
+
+- [高级] **AI Agent 的安全保障**
+  - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
+  - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
+1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
 
 ### 相关文章资源
 
