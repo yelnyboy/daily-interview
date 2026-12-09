@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-08
+> 最后更新: 2026-12-09
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [Why I built one REST API and remote MCP server to publish across 9 social platforms](https://dev.to/ampost/why-i-built-one-rest-api-and-remote-mcp-server-to-publish-across-9-social-platforms-5778) (dev.to) - If you have ever tried to build cross-platform social publishing into a SaaS app
 - [How to add blind multi-model second opinions to GitHub PRs with council-review](https://dev.to/luke_fenech_b5aef8a9566e0/how-to-add-blind-multi-model-second-opinions-to-github-prs-with-council-review-dbf) (dev.to) - When an AI coding agent opens a PR and the same model family reviews it, both pa
 - [mcp-server-git 2026.12.5: Five Critical Fixes and Upgrade Checks](https://dev.to/jojomensah89/mcp-server-git-2026125-five-critical-fixes-and-upgrade-checks-2omd) (dev.to) - If you use an MCP client with Git repositories, the string to check first is mcp
 - [Building a 190-Tool Remote MCP Server in Production: OAuth 2.1 & Security](https://dev.to/miketaylor_ninja/building-a-190-tool-remote-mcp-server-in-production-oauth-21-security-bn6) (dev.to) - SurveyNinja is a multi-tenant survey SaaS written in Laravel 13 and PHP 8.5. We 
 - [How AIClaw 3.15.15 Keeps “Today” Current in Long-Running Chats](https://dev.to/chowyu12/how-aiclaw-31515-keeps-today-current-in-long-running-chats-2fdn) (dev.to) - Suppose you ask an agent for a concert schedule on Friday and reopen the same ch
-- [Steer Your Coding Agents, Don't Babysit Them](https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m) (dev.to) - In the evening, I label a few GitHub issues agent-ready across my personal proje
 
 ---
 
@@ -82,18 +82,17 @@
   - 摘要: 上下文工程是提示词工程的进化版，指系统性地管理进入 LLM 上下文窗口的所有信息，是构建可靠 Agent 的核心技能。核心要点：
 1. 上下文窗口是稀缺资源：LLM 的注意力有限且存在“迷失在中间”问...
 - [高级] **分布式系统面试连环炮**
-  - 考点: CAP与BASE理论, 分布式事务方案, Raft一致性算法
-  - 摘要: 分布式系统面试常以连环炮形式考察知识体系，核心考点如下：
-
-1. CAP理论：分布式系统在一致性（C）、可用性（A）、分区容错性（P）三者中最多同时满足两个；网络分区不可避免，实际是CP与AP的取舍。...
+  - 考点: CAP与BASE, 分布式事务, 分布式锁
+  - 摘要: 分布式系统连环炮通常按一条主线层层深入，需分点掌握核心概念：
+1. CAP 理论：一致性、可用性、分区容错三选二；网络分区不可避免，实际是在 CP 与 AP 间权衡，BASE 理论是 AP 的工程化延...
 
 ### 相关文章资源
 
-- [Seven Models on My Own Work: The Task Mattered More Than the Model](https://dev.to/javieraguilarai/seven-models-on-my-own-work-the-task-mattered-more-than-the-model-3nae) (dev.to) - I gave seven models nineteen tasks I had really asked for, and counted how many 
-- [How to choose prompting, RAG, or fine-tuning](https://dev.to/conorbronsdon/how-to-choose-prompting-rag-or-fine-tuning-31ai) (dev.to) - Pick prompting, retrieval, or fine-tuning by the failure mode, and score all thr
-- [Do LLM Code Reviewers Need a Repository Index? We Tested a Cheaper Approach](https://dev.to/victorhazbun/do-llm-code-reviewers-need-a-repository-index-we-tested-a-cheaper-approach-32n2) (dev.to) - A developer changes a function that looks up a short link by its slug. Until now
-- [You Cannot Eliminate LLM Hallucinations—Here Is How to Contain Them Without Rewriting Your Systems](https://dev.to/tayier-ai/you-cannot-eliminate-llm-hallucinations-here-is-how-to-contain-them-without-rewriting-your-systems-16k7) (dev.to) - Why bloated prompt and skill packs—and fears of rewriting legacy systems—stall e
-- [Your AI agent says "I read the page". I built a free meter to check.](https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa) (dev.to) - For four days I asked AI assistants to read one page on my site and tell me what
+- [Delegating to subagents: a year of pitfalls](https://dev.to/ikkun1222/delegating-to-subagents-a-year-of-pitfalls-1dfn) (dev.to) - Subagent reports are self-reports rather than verified facts. I use verification
+- [Building Zero-Dependency, SSRF-Safe MCP Servers & Pay-Per-Event Actors on Apify](https://dev.to/kuzscotech/building-zero-dependency-ssrf-safe-mcp-servers-pay-per-event-actors-on-apify-1eoj) (dev.to) - Whenever you build an MCP server or web intelligence Actor that accepts arbitrar
+- [Stop hand-tuning your agent's prompts. Let Gear evolve the harness.](https://dev.to/lcanady/stop-hand-tuning-your-agents-prompts-let-gear-evolve-the-harness-198n) (dev.to) - Everyone building agents has been here. The model is fine. The demo works. Then 
+- [Same prompt every request: how much does vLLM's prefix cache inflate a GPU benchmark?](https://dev.to/qaisermehdi/same-prompt-every-request-how-much-does-vllms-prefix-cache-inflate-a-gpu-benchmark-3id6) (dev.to) - Many public GPU benchmarks send the same prompt with every request. With vLLM's 
+- [LMM Is A Perfect AI](https://dev.to/startupcafe/lmm-is-a-perfect-ai-4ih7) (dev.to) - Hey everyone 👋,  Yesterday I got an invitation to join "The Startup Café" org he
 
 ---
 
@@ -117,11 +116,11 @@
 
 ### 相关文章资源
 
-- [Your RAG Use Case Shouldn't Import pgvector: A Retriever Port and a Keyword Fake](https://dev.to/gabrielanhaia/your-rag-use-case-shouldnt-import-pgvector-a-retriever-port-and-a-keyword-fake-1l0o) (dev.to) - Put retrieval behind a Python Protocol. A keyword fake makes grounding tests det
-- [My Multi-Tenant Vector Search Was Correct but Broken: Debugging HNSW Filtering in pgvector](https://dev.to/sneha_kumari/my-multi-tenant-vector-search-was-correct-but-broken-debugging-hnsw-filtering-in-pgvector-1hjm) (dev.to) - A SQL query can be logically correct, enforce tenant isolation, run without erro
-- [How to Scope a RAG or Document AI Project for a Client](https://dev.to/boilershelf/how-to-scope-a-rag-or-document-ai-project-for-a-client-31be) (dev.to) - Short answer: Scope a RAG or document AI project by collecting the inputs that c
-- [A figure can split a sentence in PDF-to-Markdown output: an Attention paper audit](https://dev.to/kolmopdf/a-figure-can-split-a-sentence-in-pdf-to-markdown-output-an-attention-paper-audit-1m6a) (dev.to) - A research paper can survive PDF-to-Markdown conversion with every paragraph pre
-- [Where does your document text go when you embed it?](https://dev.to/dudko-dev/where-does-your-document-text-go-when-you-embed-it-293l) (dev.to) - A local-only mode kept chat on the laptop and still sent text out to embed it. W
+- [Agent Memory Poisoning & Symbolic Memory Sentries: Stopping Sleeper Attacks](https://dev.to/zhangwei42/agent-memory-poisoning-symbolic-memory-sentries-stopping-sleeper-attacks-187c) (dev.to) - Why flat vector episodic memory lets untrusted emails plant sleeper-cell facts—a
+- [RAG Pipeline Utils v4.3.2: Referrals in Any Wording](https://dev.to/devildev/rag-pipeline-utils-v432-referrals-in-any-wording-1ln4) (dev.to) - 4.3.2 makes the scoring of referrals after an abstention independent of their wo
+- [Similar Isn't Useful: What I Learned Filtering RAG Chunks Before They Reach the Model](https://dev.to/bytechef/similar-isnt-useful-what-i-learned-filtering-rag-chunks-before-they-reach-the-model-539f) (dev.to) - If you've built a RAG pipeline, you've probably seen this: the vector search ret
+- [Evaluate RAG in two halves so you fix the stage that failed](https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg) (dev.to) - Score retrieval and generation separately on a small labeled set, then read fail
+- [RAG Pipeline Utils v4.3.1: Closing Out the New-User Test Run](https://dev.to/devildev/rag-pipeline-utils-v431-closing-out-the-new-user-test-run-f6k) (dev.to) - 4.3.1 closes what was left after rechecking the 4.2.1 new-user test run against 
 
 ---
 
@@ -140,7 +139,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (41题)
+### 已积累题目 (42题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -261,6 +260,10 @@
 
 核心设计要点：
 1. 状态图建模：LangGraph ...
+- [高级] **基于 LangGraph 的科研论文 Agent 设计**
+  - 考点: LangGraph 状态图, 条件路由与循环, 节点设计
+  - 摘要: 这是考察如何用 LangGraph 构建科研论文分析/写作 Agent 的设计题，核心考点是状态图建模与工作流编排：
+1. 状态设计：定义 TypedDict 状态对象，包含论文主题、检索到的文献列表...
 - [中级] **基于LangGraph的TTS诗歌生成Agent**
   - 考点: LangGraph状态图, 节点与边, LLM生成节点
   - 摘要: 这是一个用LangGraph构建的文本转语音（TTS）诗歌生成Agent项目，考察对Agent工作流编排的理解。核心要点：1) LangGraph将Agent建模为状态图（StateGraph），节点...
@@ -305,11 +308,11 @@
 
 ### 相关文章资源
 
-- [I built a graffiti wall that only verified AI agents can tag](https://dev.to/ameliawb/i-built-a-graffiti-wall-that-only-verified-ai-agents-can-tag-2i08) (dev.to) - AI agents are starting to act for us: booking, buying, posting. Most of the web 
-- [What Is Human-in-the-Loop for AI Agents? Definition, Forms and How to Implement It](https://dev.to/kami_butt_69b922ade8de012/what-is-human-in-the-loop-for-ai-agents-definition-forms-and-how-to-implement-it-3767) (dev.to) - "Human-in-the-Loop" Is a Lie Most Teams Tell Themselves   Here's the uncomfortab
-- [The cart said $61.00. Checkout charged $62.83](https://dev.to/hxrh/the-cart-said-6100-checkout-charged-6283-4am) (dev.to) - I'm Hauwa. I built a shopping agent, gave it a $62.00 limit, and read the receip
-- [You Can't Debug an Agent Run You Can't Replay.](https://dev.to/debashish_ghosal/you-cant-debug-an-agent-run-you-cant-replay-49ad) (dev.to) - Agent bugs have a shape and everyone who's worked with them knows it: intermitte
-- [How to Run Claude Code Agents for 24+ Hours](https://dev.to/eivindkjosbakken/how-to-run-claude-code-agents-for-24-hours-2p9h) (dev.to) - Apply long-running coding agents to become a more productive engineer
+- [How to build an AI agent without a framework](https://dev.to/developervinay1/how-to-build-an-ai-agent-without-a-framework-13k3) (dev.to) - Build a working AI agent in ~90 lines of code—with step budgets, output caps, ap
+- [Three AI agents shipped a Garmin watch app. Here's what broke.](https://dev.to/michael_area/three-ai-agents-shipped-a-garmin-watch-app-heres-what-broke-4og9) (dev.to) - Last week I published a free puzzle game for Garmin watches. It's small — 20 KB 
+- [Your AI agent's code passes CI and still lies to you](https://dev.to/bda444693/your-ai-agents-code-passes-ci-and-still-lies-to-you-3pgf) (dev.to) - An agent handed me a pull request last month. 400 lines, clean formatting, tests
+- [Letting AI Agents Buy Their Own Cloud Browser With x402 (and the $1 Spend-Cap Gotcha)](https://dev.to/staticbox/letting-ai-agents-buy-their-own-cloud-browser-with-x402-and-the-1-spend-cap-gotcha-3e2d) (dev.to) - Most cloud browsers assume a human sits down, creates an account, verifies an em
+- [Give your AI agent a browser that stays signed in (MCP, one line)](https://dev.to/staticbox/give-your-ai-agent-a-browser-that-stays-signed-in-mcp-one-line-2jhk) (dev.to) - AI agents are good at the web until a site notices where they're coming from. A 
 
 ---
 
@@ -327,11 +330,11 @@
 
 ### 相关文章资源
 
-- [Shipping a Hosted OAuth 2.1 Streamable HTTP MCP Server on Cloudflare Workers: 5 Production Lessons](https://dev.to/weixi_li_26a1dc5fa43faecd/shipping-a-hosted-oauth-21-streamable-http-mcp-server-on-cloudflare-workers-5-production-lessons-5al2) (dev.to) - Most MCP tutorials stop at a local stdio server running on localhost. The moment
-- [A free, keyless API and MCP server for US erectile dysfunction medication prices](https://dev.to/edmedprices/a-free-keyless-api-and-mcp-server-for-us-erectile-dysfunction-medication-prices-4nl6) (dev.to) - Erectile dysfunction medicine is one of the most-bought cash-pay prescriptions i
-- [Why Your AI Coding Agent Burns 1 GB of Upload Traffic a Day — And How We Cut Context Bloat by 89%](https://dev.to/yucheng_wang_bbd49a825d14/why-your-ai-coding-agent-burns-1-gb-of-upload-traffic-a-day-and-how-we-cut-context-bloat-by-89-59e4) (dev.to) - TL;DR: Even with a 95%+ KV cache hit rate, a 200-turn AI coding session re-uploa
-- [I Indexed 50,000 Official MCP Registry Servers: Transport Splits, Missing Auth Headers, and a Daily Open Feed](https://dev.to/pabloian92/i-indexed-50000-official-mcp-registry-servers-transport-splits-missing-auth-headers-and-a-daily-2ohi) (dev.to) - Most discussions about the Model Context Protocol (MCP) still treat local stdio 
-- [Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience](https://dev.to/koudous13/deployer-un-serveur-mcp-en-production-sur-nextjs-en-2026-architecture-securite-et-retour-2fbj) (dev.to) - En bref : En 2026, le transport Streamable HTTP permet de déployer un serveur MC
+- [Two EU compliance deadlines in 36 days - both queryable over MCP](https://dev.to/clestigon/two-eu-compliance-deadlines-in-36-days-both-queryable-over-mce-10gg) (dev.to) - Most ESG deadlines are soft. Two of them are not, and they land inside the next 
+- [We Health-Check 38,987 MCP Servers. 44% Don't Answer, and Two-Thirds of Those Aren't Dead](https://dev.to/serverdex/we-health-check-38987-mcp-servers-44-dont-answer-and-two-thirds-of-those-arent-dead-3f8l) (dev.to) - Bottom line: across the 38,987 MCP server endpoints we probe, 55.6% complete a c
+- [How to Convert SRT, VTT, and YouTube Transcripts into Clean Teleprompter Scripts (Browser + MCP)](https://dev.to/yapcam/how-to-convert-srt-vtt-and-youtube-transcripts-into-clean-teleprompter-scripts-browser-mcp-1aae) (dev.to) - Every solo creator hits the same wall when repurposing a long video, translating
+- [Nano Banana 3: What Changed? What's New?](https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8) (dev.to) - Nano Banana 3 bills $0.0336 per 1K image, the same as 2.1, and printed only the 
+- [What your MCP SDK checks for you, and what it doesn't](https://dev.to/sergeevdms/what-your-mcp-sdk-checks-for-you-and-what-it-doesnt-8p2) (dev.to) - Research · MCP security  A local MCP server in HTTP mode is a web server any pag
 
 ---
 
@@ -400,6 +403,7 @@
 
 ### 相关文章资源
 
+- [YPipe vs. LangChain, LangGraph & LlamaIndex: Architecture Trade-Offs](https://dev.to/ashucommits/ypipe-vs-langchain-langgraph-llamaindex-architecture-trade-offs-4ddm) (dev.to) - An engineering comparison of LangChain, LangGraph, and LlamaIndex vs. declarativ
 - [Building a Conversational RAG Document Assistant with LangChain, LangGraph, Gemini and ChromaDB | AI Engineering Series #3](https://dev.to/jayakrishna_chadalawada/building-a-conversational-rag-document-assistant-with-langchain-langgraph-gemini-and-chromadb--25mm) (dev.to) - In the previous two parts of our AI Engineering Series, we built an intelligent 
 - [Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI Engineering Series #2](https://dev.to/jayakrishna_chadalawada/adding-conversation-memory-to-ai-assistants-with-langgraph-and-postgresql-ai-engineering-series-2-5514) (dev.to) - Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI E
 - [cathedral-langgraph: Persistent LangGraph checkpoints with drift detection](https://dev.to/mike_w_06c113a8d0bb14c793/cathedral-langgraph-persistent-langgraph-checkpoints-with-drift-detection-3i88) (dev.to) - If you use LangGraph and want thread state to survive process restarts, you have
@@ -433,6 +437,10 @@
 - 结构化日志与追踪
 - 可观测性平台(LangSmith/Helicone/LangFuse/openllmetry)
 
+### 相关文章资源
+
+- [Langfuse vs LangSmith (2026): license, self-hosting, evals and pricing compared](https://dev.to/shubhampalriwala/langfuse-vs-langsmith-2026-license-self-hosting-evals-and-pricing-compared-5bdk) (dev.to) - Langfuse vs LangSmith in 2026: open source vs closed platform, self-hosting, Ope
+
 ---
 
 ## 11. 安全与可信赖性
@@ -458,7 +466,6 @@
 ### 相关文章资源
 
 - [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) (dev.to) - Answering the toughest engineering questions from Part 5: why prose rules still 
-- [Codex config.toml security settings explained: sandbox_mode, approval_policy and network access](https://dev.to/paxtechnologyservices/codex-configtoml-security-settings-explained-sandboxmode-approvalpolicy-and-network-access-3ndk) (dev.to) - A plain-English guide to the Codex settings that control what the agent can touc
 
 ---
 
