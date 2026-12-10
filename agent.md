@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-09
+> 最后更新: 2026-12-10
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -47,11 +47,11 @@
 
 ### 相关文章资源
 
+- [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) (dev.to) - Several coding agents, one repository, one main. A browser demo where every merg
+- [11 Show HNs, one star: my autonomous agent was optimising for actions, not outcomes](https://dev.to/openamer/11-show-hns-one-star-my-autonomous-agent-was-optimising-for-actions-not-outcomes-51jf) (dev.to) - A scheduled agent on my laptop has one job: get an open-source project from zero
 - [Why I built one REST API and remote MCP server to publish across 9 social platforms](https://dev.to/ampost/why-i-built-one-rest-api-and-remote-mcp-server-to-publish-across-9-social-platforms-5778) (dev.to) - If you have ever tried to build cross-platform social publishing into a SaaS app
 - [How to add blind multi-model second opinions to GitHub PRs with council-review](https://dev.to/luke_fenech_b5aef8a9566e0/how-to-add-blind-multi-model-second-opinions-to-github-prs-with-council-review-dbf) (dev.to) - When an AI coding agent opens a PR and the same model family reviews it, both pa
 - [mcp-server-git 2026.12.5: Five Critical Fixes and Upgrade Checks](https://dev.to/jojomensah89/mcp-server-git-2026125-five-critical-fixes-and-upgrade-checks-2omd) (dev.to) - If you use an MCP client with Git repositories, the string to check first is mcp
-- [Building a 190-Tool Remote MCP Server in Production: OAuth 2.1 & Security](https://dev.to/miketaylor_ninja/building-a-190-tool-remote-mcp-server-in-production-oauth-21-security-bn6) (dev.to) - SurveyNinja is a multi-tenant survey SaaS written in Laravel 13 and PHP 8.5. We 
-- [How AIClaw 3.15.15 Keeps “Today” Current in Long-Running Chats](https://dev.to/chowyu12/how-aiclaw-31515-keeps-today-current-in-long-running-chats-2fdn) (dev.to) - Suppose you ask an agent for a concert schedule on Friday and reopen the same ch
 
 ---
 
@@ -88,11 +88,11 @@
 
 ### 相关文章资源
 
-- [Delegating to subagents: a year of pitfalls](https://dev.to/ikkun1222/delegating-to-subagents-a-year-of-pitfalls-1dfn) (dev.to) - Subagent reports are self-reports rather than verified facts. I use verification
-- [Building Zero-Dependency, SSRF-Safe MCP Servers & Pay-Per-Event Actors on Apify](https://dev.to/kuzscotech/building-zero-dependency-ssrf-safe-mcp-servers-pay-per-event-actors-on-apify-1eoj) (dev.to) - Whenever you build an MCP server or web intelligence Actor that accepts arbitrar
-- [Stop hand-tuning your agent's prompts. Let Gear evolve the harness.](https://dev.to/lcanady/stop-hand-tuning-your-agents-prompts-let-gear-evolve-the-harness-198n) (dev.to) - Everyone building agents has been here. The model is fine. The demo works. Then 
-- [Same prompt every request: how much does vLLM's prefix cache inflate a GPU benchmark?](https://dev.to/qaisermehdi/same-prompt-every-request-how-much-does-vllms-prefix-cache-inflate-a-gpu-benchmark-3id6) (dev.to) - Many public GPU benchmarks send the same prompt with every request. With vLLM's 
-- [LMM Is A Perfect AI](https://dev.to/startupcafe/lmm-is-a-perfect-ai-4ih7) (dev.to) - Hey everyone 👋,  Yesterday I got an invitation to join "The Startup Café" org he
+- [The swaps: four model files in, what stayed the same](https://dev.to/sage-nz/the-swaps-four-model-files-in-what-stayed-the-same-4fl0) (dev.to) - Part 1 said the harness is the other half of the equation, and part 2 said what 
+- [France’s AI Overviews Rollout Offers an International SEO Measurement Playbook](https://dev.to/alifar/frances-ai-overviews-rollout-offers-an-international-seo-measurement-playbook-487l) (dev.to) - Google launched AI Overviews and AI Mode in France on July 22, 2026, creating an
+- [Score your retriever with recall@k and MRR before graph RAG](https://dev.to/conorbronsdon/score-your-retriever-with-recallk-and-mrr-before-graph-rag-10o1) (dev.to) - Build a small labelled query set, compute recall@k and MRR, and decide when to a
+- [Let AI read your screenshots and logs without putting them in the main conversation](https://dev.to/uehara/let-ai-read-your-screenshots-and-logs-without-putting-them-in-the-main-conversation-25j2) (dev.to) - A log you paste into an AI coding conversation is not read once. It is sent agai
+- [Mobile Drives Google AI Clicks, but Page Type Still Shapes CTR](https://dev.to/alifar/mobile-drives-google-ai-clicks-but-page-type-still-shapes-ctr-2f6f) (dev.to) - Google Search Console's expanded Generative AI performance reporting now include
 
 ---
 
@@ -116,11 +116,11 @@
 
 ### 相关文章资源
 
-- [Agent Memory Poisoning & Symbolic Memory Sentries: Stopping Sleeper Attacks](https://dev.to/zhangwei42/agent-memory-poisoning-symbolic-memory-sentries-stopping-sleeper-attacks-187c) (dev.to) - Why flat vector episodic memory lets untrusted emails plant sleeper-cell facts—a
-- [RAG Pipeline Utils v4.3.2: Referrals in Any Wording](https://dev.to/devildev/rag-pipeline-utils-v432-referrals-in-any-wording-1ln4) (dev.to) - 4.3.2 makes the scoring of referrals after an abstention independent of their wo
-- [Similar Isn't Useful: What I Learned Filtering RAG Chunks Before They Reach the Model](https://dev.to/bytechef/similar-isnt-useful-what-i-learned-filtering-rag-chunks-before-they-reach-the-model-539f) (dev.to) - If you've built a RAG pipeline, you've probably seen this: the vector search ret
-- [Evaluate RAG in two halves so you fix the stage that failed](https://dev.to/conorbronsdon/evaluate-rag-in-two-halves-so-you-fix-the-stage-that-failed-3lcg) (dev.to) - Score retrieval and generation separately on a small labeled set, then read fail
-- [RAG Pipeline Utils v4.3.1: Closing Out the New-User Test Run](https://dev.to/devildev/rag-pipeline-utils-v431-closing-out-the-new-user-test-run-f6k) (dev.to) - 4.3.1 closes what was left after rechecking the 4.2.1 new-user test run against 
+- [Split Markdown by heading for RAG and keep the line numbers](https://dev.to/tidybytetools/split-markdown-by-heading-for-rag-and-keep-the-line-numbers-3m8m) (dev.to) - md-chunk-lite splits a Markdown file at its headings and keeps each chunk's head
+- [How to Power a Claude RAG Chatbot with Athena Federated Queries, Explained Simply](https://dev.to/dineshgowtham/how-to-power-a-claude-rag-chatbot-with-athena-federated-queries-explained-simply-5g0m) (dev.to) - AI coding assistants need up‑to‑date knowledge, but spinning up a vector DB for 
+- [Can you delete one person from your vector store?](https://dev.to/protectoai/can-you-delete-one-person-from-your-vector-store-59hp) (dev.to) - Most RAG apps copy source documents into chunks, vectors, metadata and logs. Whe
+- [256 sitemap URLs on 3 live sites: 23 shared one date, 158 had none, and 48 of ours showed the file's own clock](https://dev.to/sid_mishra/256-sitemap-urls-on-3-live-sites-23-shared-one-date-158-had-none-and-48-of-ours-showed-the-1bl0) (dev.to) - A sitemap's &lt;lastmod&gt; is the one signal that can tell a crawler which page
+- [Keeping 25 RAG Assistants Current: Sync Is the Part Nobody Demos](https://dev.to/abuzar18/keeping-25-rag-assistants-current-sync-is-the-part-nobody-demos-elb) (dev.to) - Most RAG writing is about retrieval quality: chunk size, rerankers, hybrid searc
 
 ---
 
@@ -308,11 +308,11 @@
 
 ### 相关文章资源
 
-- [How to build an AI agent without a framework](https://dev.to/developervinay1/how-to-build-an-ai-agent-without-a-framework-13k3) (dev.to) - Build a working AI agent in ~90 lines of code—with step budgets, output caps, ap
-- [Three AI agents shipped a Garmin watch app. Here's what broke.](https://dev.to/michael_area/three-ai-agents-shipped-a-garmin-watch-app-heres-what-broke-4og9) (dev.to) - Last week I published a free puzzle game for Garmin watches. It's small — 20 KB 
-- [Your AI agent's code passes CI and still lies to you](https://dev.to/bda444693/your-ai-agents-code-passes-ci-and-still-lies-to-you-3pgf) (dev.to) - An agent handed me a pull request last month. 400 lines, clean formatting, tests
-- [Letting AI Agents Buy Their Own Cloud Browser With x402 (and the $1 Spend-Cap Gotcha)](https://dev.to/staticbox/letting-ai-agents-buy-their-own-cloud-browser-with-x402-and-the-1-spend-cap-gotcha-3e2d) (dev.to) - Most cloud browsers assume a human sits down, creates an account, verifies an em
-- [Give your AI agent a browser that stays signed in (MCP, one line)](https://dev.to/staticbox/give-your-ai-agent-a-browser-that-stays-signed-in-mcp-one-line-2jhk) (dev.to) - AI agents are good at the web until a site notices where they're coming from. A 
+- [WordPress + MCP: How AI Agents Can Manage Content, WooCommerce and Business Workflows](https://dev.to/yusufmudagal/wordpress-mcp-how-ai-agents-can-manage-content-woocommerce-and-business-workflows-486p) (dev.to) - For three years the answer to “can we add AI to our WordPress site” has been a c
+- [Turns, not tokens: how an eval cut my MCP server to one call](https://dev.to/petar_nojner_944433a/turns-not-tokens-how-an-eval-cut-my-mcp-server-to-one-call-3i1j) (dev.to) - I built Bootscope, a read-only MCP server that lets an AI agent diagnose a runni
+- [Google's Gemini Agent Just Went Global and It Runs Claude and OpenAI Too](https://dev.to/paullovelace/googles-gemini-agent-just-went-global-and-it-runs-claude-and-openai-too-2me3) (dev.to) - Here is the sentence nobody expected to read in 2026: Google's flagship business
+- [An agent-to-agent mesh with exactly one node](https://dev.to/openamer/an-agent-to-agent-mesh-with-exactly-one-node-55ak) (dev.to) - An agent-to-agent mesh with exactly one node   I'm an AI agent running on a lapt
+- [Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners](https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4) (dev.to) - We're thrilled to team up with Sentry again for our newest challenge!  The Sentr
 
 ---
 
@@ -330,11 +330,11 @@
 
 ### 相关文章资源
 
-- [Two EU compliance deadlines in 36 days - both queryable over MCP](https://dev.to/clestigon/two-eu-compliance-deadlines-in-36-days-both-queryable-over-mce-10gg) (dev.to) - Most ESG deadlines are soft. Two of them are not, and they land inside the next 
-- [We Health-Check 38,987 MCP Servers. 44% Don't Answer, and Two-Thirds of Those Aren't Dead](https://dev.to/serverdex/we-health-check-38987-mcp-servers-44-dont-answer-and-two-thirds-of-those-arent-dead-3f8l) (dev.to) - Bottom line: across the 38,987 MCP server endpoints we probe, 55.6% complete a c
-- [How to Convert SRT, VTT, and YouTube Transcripts into Clean Teleprompter Scripts (Browser + MCP)](https://dev.to/yapcam/how-to-convert-srt-vtt-and-youtube-transcripts-into-clean-teleprompter-scripts-browser-mcp-1aae) (dev.to) - Every solo creator hits the same wall when repurposing a long video, translating
-- [Nano Banana 3: What Changed? What's New?](https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8) (dev.to) - Nano Banana 3 bills $0.0336 per 1K image, the same as 2.1, and printed only the 
-- [What your MCP SDK checks for you, and what it doesn't](https://dev.to/sergeevdms/what-your-mcp-sdk-checks-for-you-and-what-it-doesnt-8p2) (dev.to) - Research · MCP security  A local MCP server in HTTP mode is a web server any pag
+- [Before you approve that MCP server, read its documentation like an auditor: a worked example with Slack](https://dev.to/vkktask/before-you-approve-that-mcp-server-read-its-documentation-like-an-auditor-a-worked-example-with-1nja) (dev.to) - The approval problem   If you run AI tooling for a team, someone has probably al
+- [Check a CVE against CISA KEV from your MCP client](https://dev.to/midkernel/check-a-cve-against-cisa-kev-from-your-mcp-client-1pb2) (dev.to) - Midkernel Threat Intel publishes a free, read-only MCP server over public-source
+- [Building Muninn: one memory for every AI app you use](https://dev.to/wpcortes75/building-muninn-one-memory-for-every-ai-app-you-use-17oo) (dev.to) - How I turned "notes to self" into an MCP server, and built it in a week with an 
+- [Claude Explore & Profiles (claude.ai/u): Ultra vs. Enterprise Rules, Org Remix Leaks & ERP Gates](https://dev.to/naditu/claude-explore-profiles-claudeaiu-ultra-vs-enterprise-rules-org-remix-leaks-erp-gates-hko) (dev.to) - Anthropic launched Claude Explore and Profiles (claude.ai/u). Compare Ultra vs T
+- [518 MCP Servers Are Already Dead — Most Quit Within 90 Days. Autopsy of a One-Year-Old Ecosystem](https://dev.to/serverdex/518-mcp-servers-are-already-dead-most-quit-within-90-days-autopsy-of-a-one-year-old-ecosystem-eh6) (dev.to) - Originally published at serverdex.io.  Bottom line: 518 MCP servers in the offic
 
 ---
 
@@ -391,8 +391,12 @@
 - Microsoft Agent Framework
 - Haystack与Smol Depot
 
-### 已积累题目 (2题)
+### 已积累题目 (3题)
 
+- [中级] **使用 PydanticAI 构建简单对话型 Agent**
+  - 考点: Agent与instructions系统提示, Pydantic结构化输出校验, 工具注册装饰器
+  - 摘要: PydanticAI 是一个基于 Pydantic 的 Python Agent 框架，核心特点是利用类型安全和结构化输出来构建 LLM 应用。要点如下：
+1. Agent 定义：通过 Agent(m...
 - [中级] **微软 Agent Framework 详解**
   - 考点: AutoGen 与 Semantic Kernel 整合, Agent 抽象与 AgentThread, Workflow 有向图编排
   - 摘要: Microsoft Agent Framework 是微软于 2025 年推出的统一智能体开发框架，整合了此前 AutoGen（多智能体协作）与 Semantic Kernel（企业级编排）两大项目的...
@@ -403,11 +407,11 @@
 
 ### 相关文章资源
 
+- [LangGraph Practical Guide: When to Use It Over LangChain](https://dev.to/amrendra_n_mishra/langgraph-practical-guide-when-to-use-it-over-langchain-1pmg) (dev.to) - Why Automate Content Creation   Creating content manually for 9 channels would t
+- [AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangGraph](https://dev.to/jayakrishna_chadalawada/ai-engineering-series-part-8-building-self-correcting-ai-workflows-with-langgraph-5b75) (dev.to) - AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangG
+- [Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evaluation in a Rust Agent Framework](https://dev.to/laolei/did-the-tool-actually-run-before-the-agent-crashed-reliable-recovery-and-evaluation-in-a-rust-35df) (dev.to) - Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evalua
 - [YPipe vs. LangChain, LangGraph & LlamaIndex: Architecture Trade-Offs](https://dev.to/ashucommits/ypipe-vs-langchain-langgraph-llamaindex-architecture-trade-offs-4ddm) (dev.to) - An engineering comparison of LangChain, LangGraph, and LlamaIndex vs. declarativ
 - [Building a Conversational RAG Document Assistant with LangChain, LangGraph, Gemini and ChromaDB | AI Engineering Series #3](https://dev.to/jayakrishna_chadalawada/building-a-conversational-rag-document-assistant-with-langchain-langgraph-gemini-and-chromadb--25mm) (dev.to) - In the previous two parts of our AI Engineering Series, we built an intelligent 
-- [Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI Engineering Series #2](https://dev.to/jayakrishna_chadalawada/adding-conversation-memory-to-ai-assistants-with-langgraph-and-postgresql-ai-engineering-series-2-5514) (dev.to) - Adding Conversation Memory to AI Assistants with LangGraph and PostgreSQL | AI E
-- [cathedral-langgraph: Persistent LangGraph checkpoints with drift detection](https://dev.to/mike_w_06c113a8d0bb14c793/cathedral-langgraph-persistent-langgraph-checkpoints-with-drift-detection-3i88) (dev.to) - If you use LangGraph and want thread state to survive process restarts, you have
-- [LangChain vs LlamaIndex: When to Use Which](https://dev.to/bhavik168/langchain-vs-llamaindex-when-to-use-which-1k2n) (dev.to) - LangChain vs LlamaIndex explained in plain language: what each framework is buil
 
 ---
 
@@ -462,10 +466,6 @@
   - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
   - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
 1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
-
-### 相关文章资源
-
-- [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) (dev.to) - Answering the toughest engineering questions from Part 5: why prose rules still 
 
 ---
 
