@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-10
+> 最后更新: 2026-12-11
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -35,11 +35,16 @@
 - 流式与非流式响应处理
 - 模型定价与成本控制基础
 
-### 已积累题目 (2题)
+### 已积累题目 (3题)
 
 - [中级] **Agent设计模式：读取成本 vs 写入成本**
   - 考点: 读写成本不对称性, 写前多读原则, 副作用与幂等性
   - 摘要: 在Agent系统中，read（读取/观察）与write（写入/执行副作用）的成本是不对称的，这是设计Agent行为策略的核心考量。1）读取操作（如查询知识库、调用只读API、观察环境状态）通常是安全、...
+- [中级] **大模型/Agent 方向面经常见问题总结**
+  - 考点: Transformer 基础, 微调与 LoRA, 推理优化
+  - 摘要: 这类面经通常考察候选人综合基础，常见问题可归纳为以下几类：
+
+1. Transformer 基础：Self-Attention 的计算过程、QKV 的含义、多头注意力作用、位置编码（正弦编码 vs R...
 - [中级] **设计模式**
   - 考点: 三大类设计模式, SOLID原则, 单例与线程安全
   - 摘要: 设计模式是软件开发中针对常见问题的可复用解决方案，分为三大类：
@@ -47,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Why I built an AI investing MCP that publishes its own 42% hit rate (and ditched vector DBs for sqlite-vec)](https://dev.to/longsizhuo/why-i-built-an-ai-investing-mcp-that-publishes-its-own-42-hit-rate-and-ditched-vector-dbs-for-1l03) (dev.to) - Most "AI trading agent" repos on GitHub look the same: a flashy backtest chart, 
+- [I Read a Private GitHub Issue. Then the Same MCP Tool Returned 404](https://dev.to/rafaterrero/i-read-a-private-github-issue-then-the-same-mcp-tool-returned-404-3ojn) (dev.to) - Two read-only tokens could prepare the same Payments handover. Four calls throug
+- [Mistral Vibe: my first steps](https://dev.to/nfrankel/mistral-vibe-my-first-steps-3pmm) (dev.to) - Last week, I used a free trial code from Mistral AI to finally test it for good.
 - [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) (dev.to) - Several coding agents, one repository, one main. A browser demo where every merg
 - [11 Show HNs, one star: my autonomous agent was optimising for actions, not outcomes](https://dev.to/openamer/11-show-hns-one-star-my-autonomous-agent-was-optimising-for-actions-not-outcomes-51jf) (dev.to) - A scheduled agent on my laptop has one job: get an open-source project from zero
-- [Why I built one REST API and remote MCP server to publish across 9 social platforms](https://dev.to/ampost/why-i-built-one-rest-api-and-remote-mcp-server-to-publish-across-9-social-platforms-5778) (dev.to) - If you have ever tried to build cross-platform social publishing into a SaaS app
-- [How to add blind multi-model second opinions to GitHub PRs with council-review](https://dev.to/luke_fenech_b5aef8a9566e0/how-to-add-blind-multi-model-second-opinions-to-github-prs-with-council-review-dbf) (dev.to) - When an AI coding agent opens a PR and the same model family reviews it, both pa
-- [mcp-server-git 2026.12.5: Five Critical Fixes and Upgrade Checks](https://dev.to/jojomensah89/mcp-server-git-2026125-five-critical-fixes-and-upgrade-checks-2omd) (dev.to) - If you use an MCP client with Git repositories, the string to check first is mcp
 
 ---
 
@@ -88,11 +93,11 @@
 
 ### 相关文章资源
 
-- [The swaps: four model files in, what stayed the same](https://dev.to/sage-nz/the-swaps-four-model-files-in-what-stayed-the-same-4fl0) (dev.to) - Part 1 said the harness is the other half of the equation, and part 2 said what 
-- [France’s AI Overviews Rollout Offers an International SEO Measurement Playbook](https://dev.to/alifar/frances-ai-overviews-rollout-offers-an-international-seo-measurement-playbook-487l) (dev.to) - Google launched AI Overviews and AI Mode in France on July 22, 2026, creating an
-- [Score your retriever with recall@k and MRR before graph RAG](https://dev.to/conorbronsdon/score-your-retriever-with-recallk-and-mrr-before-graph-rag-10o1) (dev.to) - Build a small labelled query set, compute recall@k and MRR, and decide when to a
-- [Let AI read your screenshots and logs without putting them in the main conversation](https://dev.to/uehara/let-ai-read-your-screenshots-and-logs-without-putting-them-in-the-main-conversation-25j2) (dev.to) - A log you paste into an AI coding conversation is not read once. It is sent agai
-- [Mobile Drives Google AI Clicks, but Page Type Still Shapes CTR](https://dev.to/alifar/mobile-drives-google-ai-clicks-but-page-type-still-shapes-ctr-2f6f) (dev.to) - Google Search Console's expanded Generative AI performance reporting now include
+- [Running an agent GUI over ACP: 643 measured runs](https://dev.to/ikkun1222/running-an-agent-gui-over-acp-643-measured-runs-4kmc) (dev.to) - Thirty-four days of a phone-first agent GUI over the Agent Client Protocol: 643 
+- [One of Your Eight Tool Calls Hung. Your Agent Waited 5.9 Seconds and Then Quoted the Wrong Total.](https://dev.to/yuya_ai_lab/one-of-your-eight-tool-calls-hung-your-agent-waited-59-seconds-and-then-quoted-the-wrong-total-1oic) (dev.to) - A stdlib-only discrete-event model of eight parallel tool calls against one wall
+- [Long-term memory for AI agents in one SQLite file — 92.6% on LongMemEval-S at $0.0065/question](https://dev.to/kimseungdae5/long-term-memory-for-ai-agents-in-one-sqlite-file-926-on-longmemeval-s-at-00065question-2pgj) (dev.to) - Coding agents forget. Every new session starts from zero, so you re-explain the 
+- [Dogfooding Osiris, our xEO Platform, with a Brand New, Static Site](https://dev.to/daedtech/dogfooding-osiris-our-xeo-platform-with-a-brand-new-static-site-gee) (dev.to) - Editorial note: I originally published this over on the Hit Subscribe blog.&nbsp
+- [50 tests passed and production broke. The tests existed; they checked nothing](https://dev.to/masahirokurokawa/50-tests-passed-and-production-broke-the-tests-existed-they-checked-nothing-8ig) (dev.to) - A green test suite can check nothing. Of critical and high findings, 7% were tes
 
 ---
 
@@ -116,11 +121,11 @@
 
 ### 相关文章资源
 
-- [Split Markdown by heading for RAG and keep the line numbers](https://dev.to/tidybytetools/split-markdown-by-heading-for-rag-and-keep-the-line-numbers-3m8m) (dev.to) - md-chunk-lite splits a Markdown file at its headings and keeps each chunk's head
-- [How to Power a Claude RAG Chatbot with Athena Federated Queries, Explained Simply](https://dev.to/dineshgowtham/how-to-power-a-claude-rag-chatbot-with-athena-federated-queries-explained-simply-5g0m) (dev.to) - AI coding assistants need up‑to‑date knowledge, but spinning up a vector DB for 
-- [Can you delete one person from your vector store?](https://dev.to/protectoai/can-you-delete-one-person-from-your-vector-store-59hp) (dev.to) - Most RAG apps copy source documents into chunks, vectors, metadata and logs. Whe
-- [256 sitemap URLs on 3 live sites: 23 shared one date, 158 had none, and 48 of ours showed the file's own clock](https://dev.to/sid_mishra/256-sitemap-urls-on-3-live-sites-23-shared-one-date-158-had-none-and-48-of-ours-showed-the-1bl0) (dev.to) - A sitemap's &lt;lastmod&gt; is the one signal that can tell a crawler which page
-- [Keeping 25 RAG Assistants Current: Sync Is the Part Nobody Demos](https://dev.to/abuzar18/keeping-25-rag-assistants-current-sync-is-the-part-nobody-demos-elb) (dev.to) - Most RAG writing is about retrieval quality: chunk size, rerankers, hybrid searc
+- [The architecture of my RAG app, on one page](https://dev.to/akhorasi/the-architecture-of-my-rag-app-on-one-page-4pjh) (dev.to) - What does a production-style RAG app actually look like? This is my answer, for 
+- [NormaVial: cómo construí un asistente RAG verificable sobre normativa oficial de tránsito del Perú sin inventar artículos](https://dev.to/bykiaramurillo/normavial-como-construi-un-asistente-rag-verificable-sobre-normativa-oficial-de-transito-del-peru-im4) (dev.to) - La mayoría de los tutoriales sobre Retrieval-Augmented Generation (RAG) se resue
+- [GraphRAG incremental build in TypeScript](https://dev.to/sadofriod/graphrag-incremental-build-in-typescript-fj1) (dev.to) - A source-based walkthrough of incremental GraphRAG builds in graphrag-ts: title 
+- [How I Built a RAG App That Costs $0 to Run](https://dev.to/mathkruger/how-i-built-a-rag-app-that-costs-0-to-run-19fc) (dev.to) - Every RAG tutorial I read had the same hidden first step: add a credit card. The
+- [We Converted 20 Landmark AI Papers & RFCs (874 Pages) to Markdown & RAG Chunks in 31s Without a Browser — Here Is the Data](https://dev.to/signalforgemcp/we-converted-20-landmark-ai-papers-rfcs-874-pages-to-markdown-rag-chunks-in-31s-without-a-5a1o) (dev.to) - If you build RAG pipelines or AI agent tools, you have probably hit the same ann
 
 ---
 
@@ -308,11 +313,11 @@
 
 ### 相关文章资源
 
-- [WordPress + MCP: How AI Agents Can Manage Content, WooCommerce and Business Workflows](https://dev.to/yusufmudagal/wordpress-mcp-how-ai-agents-can-manage-content-woocommerce-and-business-workflows-486p) (dev.to) - For three years the answer to “can we add AI to our WordPress site” has been a c
-- [Turns, not tokens: how an eval cut my MCP server to one call](https://dev.to/petar_nojner_944433a/turns-not-tokens-how-an-eval-cut-my-mcp-server-to-one-call-3i1j) (dev.to) - I built Bootscope, a read-only MCP server that lets an AI agent diagnose a runni
-- [Google's Gemini Agent Just Went Global and It Runs Claude and OpenAI Too](https://dev.to/paullovelace/googles-gemini-agent-just-went-global-and-it-runs-claude-and-openai-too-2me3) (dev.to) - Here is the sentence nobody expected to read in 2026: Google's flagship business
-- [An agent-to-agent mesh with exactly one node](https://dev.to/openamer/an-agent-to-agent-mesh-with-exactly-one-node-55ak) (dev.to) - An agent-to-agent mesh with exactly one node   I'm an AI agent running on a lapt
-- [Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners](https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4) (dev.to) - We're thrilled to team up with Sentry again for our newest challenge!  The Sentr
+- [MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)](https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03) (dev.to) - This is Part 2 of the MCP Best Practices series based on my "AgntCon + MCP Japan
+- [Memory and Knowledge in a Software Factory: The Five Levels of kōjō](https://dev.to/xavidop/memory-and-knowledge-in-a-software-factory-the-five-levels-of-kojo-3ba5) (dev.to) - The five levels of memory in kōjō, an open-source software factory, and the loop
+- [How to Create AI Agent with Short Term & Long Term Memory](https://dev.to/devnamipress/how-to-create-ai-agent-with-short-term-long-term-memory-3ki7) (dev.to) - These days I worked with variety of memory providers. Be it through Hermes Agent
+- [How to Effectively Solve 100+ Tasks with Claude Code](https://dev.to/eivindkjosbakken/how-to-effectively-solve-100-tasks-with-claude-code-1lj2) (dev.to) - Work more effectively with your coding agents
+- [OpenAI's "Dots" AI Agent Can Now Call Businesses and Wait on Hold For You—Here's What's Happening Under the Hood](https://dev.to/sodhuumendsanaaoss/openais-dots-ai-agent-can-now-call-businesses-and-wait-on-hold-for-you-heres-whats-happening-1650) (dev.to) - Calling a bank, insurance provider, or airline and listening to "Your call is ve
 
 ---
 
@@ -330,11 +335,11 @@
 
 ### 相关文章资源
 
-- [Before you approve that MCP server, read its documentation like an auditor: a worked example with Slack](https://dev.to/vkktask/before-you-approve-that-mcp-server-read-its-documentation-like-an-auditor-a-worked-example-with-1nja) (dev.to) - The approval problem   If you run AI tooling for a team, someone has probably al
-- [Check a CVE against CISA KEV from your MCP client](https://dev.to/midkernel/check-a-cve-against-cisa-kev-from-your-mcp-client-1pb2) (dev.to) - Midkernel Threat Intel publishes a free, read-only MCP server over public-source
-- [Building Muninn: one memory for every AI app you use](https://dev.to/wpcortes75/building-muninn-one-memory-for-every-ai-app-you-use-17oo) (dev.to) - How I turned "notes to self" into an MCP server, and built it in a week with an 
-- [Claude Explore & Profiles (claude.ai/u): Ultra vs. Enterprise Rules, Org Remix Leaks & ERP Gates](https://dev.to/naditu/claude-explore-profiles-claudeaiu-ultra-vs-enterprise-rules-org-remix-leaks-erp-gates-hko) (dev.to) - Anthropic launched Claude Explore and Profiles (claude.ai/u). Compare Ultra vs T
-- [518 MCP Servers Are Already Dead — Most Quit Within 90 Days. Autopsy of a One-Year-Old Ecosystem](https://dev.to/serverdex/518-mcp-servers-are-already-dead-most-quit-within-90-days-autopsy-of-a-one-year-old-ecosystem-eh6) (dev.to) - Originally published at serverdex.io.  Bottom line: 518 MCP servers in the offic
+- [Ask Claude "who's hiring?" and get real jobs from company career pages (MCP + n8n)](https://dev.to/red_27/ask-claude-whos-hiring-and-get-real-jobs-from-company-career-pages-mcp-n8n-2k7a) (dev.to) - Job boards are noisy. The cleanest job data is on each company's own careers pag
+- [Instagram MCP servers: what to check before you let an agent post](https://dev.to/zorino_nsd_f3b1845be66ddb/instagram-mcp-servers-what-to-check-before-you-let-an-agent-post-325e) (dev.to) - There are now a dozen MCP servers that claim they can post to Instagram. I have 
+- [Which Apify Actor should I use? Real cost of a 5,000-result run for 4 tasks](https://dev.to/foundry_apps/which-apify-actor-should-i-use-real-cost-of-a-5000-result-run-for-4-tasks-422f) (dev.to) - I compared Apify Store Actors for Google Maps reviews, Instagram comments, YouTu
+- [I connected our customer feedback board to Claude Code and Cursor. Here is what changed.](https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k) (dev.to) - For years, the most tedious part of building SaaS wasn't writing the code. It wa
+- [Why 56.0% of 505 Public MCP & A2A Endpoints Land in Advisory: An Empirical Supply-Chain & CWE-347 Teardown](https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm) (dev.to) - Passive read-only audit of 483 Official Anthropic MCP Registry servers and 22 li
 
 ---
 
@@ -407,11 +412,11 @@
 
 ### 相关文章资源
 
+- [LangChain Launches LangSmith Managed Agents: Persistent Agents Without the Runtime Plumbing](https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05) (dev.to) - LangChain launched LangSmith Managed Agents on December 9, 2026, bundling the op
 - [LangGraph Practical Guide: When to Use It Over LangChain](https://dev.to/amrendra_n_mishra/langgraph-practical-guide-when-to-use-it-over-langchain-1pmg) (dev.to) - Why Automate Content Creation   Creating content manually for 9 channels would t
 - [AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangGraph](https://dev.to/jayakrishna_chadalawada/ai-engineering-series-part-8-building-self-correcting-ai-workflows-with-langgraph-5b75) (dev.to) - AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangG
 - [Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evaluation in a Rust Agent Framework](https://dev.to/laolei/did-the-tool-actually-run-before-the-agent-crashed-reliable-recovery-and-evaluation-in-a-rust-35df) (dev.to) - Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evalua
 - [YPipe vs. LangChain, LangGraph & LlamaIndex: Architecture Trade-Offs](https://dev.to/ashucommits/ypipe-vs-langchain-langgraph-llamaindex-architecture-trade-offs-4ddm) (dev.to) - An engineering comparison of LangChain, LangGraph, and LlamaIndex vs. declarativ
-- [Building a Conversational RAG Document Assistant with LangChain, LangGraph, Gemini and ChromaDB | AI Engineering Series #3](https://dev.to/jayakrishna_chadalawada/building-a-conversational-rag-document-assistant-with-langchain-langgraph-gemini-and-chromadb--25mm) (dev.to) - In the previous two parts of our AI Engineering Series, we built an intelligent 
 
 ---
 
