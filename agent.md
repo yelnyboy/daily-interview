@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-11
+> 最后更新: 2026-12-12
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Apple's free on-device model as a Strands agent backend: CLI, Python and Rust](https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3) (dev.to) - macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks t
 - [Why I built an AI investing MCP that publishes its own 42% hit rate (and ditched vector DBs for sqlite-vec)](https://dev.to/longsizhuo/why-i-built-an-ai-investing-mcp-that-publishes-its-own-42-hit-rate-and-ditched-vector-dbs-for-1l03) (dev.to) - Most "AI trading agent" repos on GitHub look the same: a flashy backtest chart, 
 - [I Read a Private GitHub Issue. Then the Same MCP Tool Returned 404](https://dev.to/rafaterrero/i-read-a-private-github-issue-then-the-same-mcp-tool-returned-404-3ojn) (dev.to) - Two read-only tokens could prepare the same Payments handover. Four calls throug
 - [Mistral Vibe: my first steps](https://dev.to/nfrankel/mistral-vibe-my-first-steps-3pmm) (dev.to) - Last week, I used a free trial code from Mistral AI to finally test it for good.
 - [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) (dev.to) - Several coding agents, one repository, one main. A browser demo where every merg
-- [11 Show HNs, one star: my autonomous agent was optimising for actions, not outcomes](https://dev.to/openamer/11-show-hns-one-star-my-autonomous-agent-was-optimising-for-actions-not-outcomes-51jf) (dev.to) - A scheduled agent on my laptop has one job: get an open-source project from zero
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Running an agent GUI over ACP: 643 measured runs](https://dev.to/ikkun1222/running-an-agent-gui-over-acp-643-measured-runs-4kmc) (dev.to) - Thirty-four days of a phone-first agent GUI over the Agent Client Protocol: 643 
-- [One of Your Eight Tool Calls Hung. Your Agent Waited 5.9 Seconds and Then Quoted the Wrong Total.](https://dev.to/yuya_ai_lab/one-of-your-eight-tool-calls-hung-your-agent-waited-59-seconds-and-then-quoted-the-wrong-total-1oic) (dev.to) - A stdlib-only discrete-event model of eight parallel tool calls against one wall
-- [Long-term memory for AI agents in one SQLite file — 92.6% on LongMemEval-S at $0.0065/question](https://dev.to/kimseungdae5/long-term-memory-for-ai-agents-in-one-sqlite-file-926-on-longmemeval-s-at-00065question-2pgj) (dev.to) - Coding agents forget. Every new session starts from zero, so you re-explain the 
-- [Dogfooding Osiris, our xEO Platform, with a Brand New, Static Site](https://dev.to/daedtech/dogfooding-osiris-our-xeo-platform-with-a-brand-new-static-site-gee) (dev.to) - Editorial note: I originally published this over on the Hit Subscribe blog.&nbsp
-- [50 tests passed and production broke. The tests existed; they checked nothing](https://dev.to/masahirokurokawa/50-tests-passed-and-production-broke-the-tests-existed-they-checked-nothing-8ig) (dev.to) - A green test suite can check nothing. Of critical and high findings, 7% were tes
+- [Estimating Multi-Script LLM Token Counts & RAG Chunks 100% Client-Side in Vanilla JS (English, Code & Arabic Density)](https://dev.to/nabil_zaqout_f53c887ccd02/estimating-multi-script-llm-token-counts-rag-chunks-100-client-side-in-vanilla-js-english-code-3ca6) (dev.to) - Most browser-side "word / 0.75" token counters fail dramatically as soon as you 
+- [We cut AI code review from 60 minutes to 8 by splitting it into seven parallel lenses](https://dev.to/masahirokurokawa/we-cut-ai-code-review-from-60-minutes-to-8-by-splitting-it-into-seven-parallel-lenses-2g70) (dev.to) - Splitting AI code review into seven parallel lenses cut the cycle from 60 minute
+- [Making TinyMoE even faster on an ESP32](https://dev.to/justinmclean/making-tinymoe-even-faster-on-an-esp32-1mjb) (dev.to) - A cheaper output head and a narrower model take TinyMoE on an ESP32 from 1.18 s 
+- [Your Agent Reported $10,606.94. The Table Held $96,761.35. It Never Saw the Other 900 Rows.](https://dev.to/yuya_ai_lab/your-agent-reported-1060694-the-table-held-9676135-it-never-saw-the-other-900-rows-3942) (dev.to) - A stdlib-only model of paginated tool calls: limit clamps, short pages, vanishin
+- [Making TinyMoE smaller and faster on an ESP32](https://dev.to/justinmclean/making-tinymoe-smaller-and-faster-on-an-esp32-36eh) (dev.to) - Turning TinyMoE into a dense model that fits in an ESP32's memory.
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
-- [The architecture of my RAG app, on one page](https://dev.to/akhorasi/the-architecture-of-my-rag-app-on-one-page-4pjh) (dev.to) - What does a production-style RAG app actually look like? This is my answer, for 
-- [NormaVial: cómo construí un asistente RAG verificable sobre normativa oficial de tránsito del Perú sin inventar artículos](https://dev.to/bykiaramurillo/normavial-como-construi-un-asistente-rag-verificable-sobre-normativa-oficial-de-transito-del-peru-im4) (dev.to) - La mayoría de los tutoriales sobre Retrieval-Augmented Generation (RAG) se resue
-- [GraphRAG incremental build in TypeScript](https://dev.to/sadofriod/graphrag-incremental-build-in-typescript-fj1) (dev.to) - A source-based walkthrough of incremental GraphRAG builds in graphrag-ts: title 
-- [How I Built a RAG App That Costs $0 to Run](https://dev.to/mathkruger/how-i-built-a-rag-app-that-costs-0-to-run-19fc) (dev.to) - Every RAG tutorial I read had the same hidden first step: add a credit card. The
-- [We Converted 20 Landmark AI Papers & RFCs (874 Pages) to Markdown & RAG Chunks in 31s Without a Browser — Here Is the Data](https://dev.to/signalforgemcp/we-converted-20-landmark-ai-papers-rfcs-874-pages-to-markdown-rag-chunks-in-31s-without-a-5a1o) (dev.to) - If you build RAG pipelines or AI agent tools, you have probably hit the same ann
+- [Eight documents and a threshold: what my RAG demo's tests actually measure](https://dev.to/ankushsingh21123blip/eight-documents-and-a-threshold-what-my-rag-demos-tests-actually-measure-12no) (dev.to) - I built a small retrieval demo: eight fictional support passages, embedded in th
+- [Newsroom Reranking: 3 Checks for Retrieval Quality Before Adding Another Call](https://dev.to/darkveilcorvyn26/newsroom-reranking-3-checks-for-retrieval-quality-before-adding-another-call-lcp) (dev.to) - Enable reranking to improve newsroom RAG retrieval quality only when the current
+- [The path to AI FDE #46: What RAG is and why it exists](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-46-what-rag-is-and-why-it-exists-5dgg) (dev.to) - Models don't know your documents. RAG is the open-book exam: find the right page
+- [How to Build a Visual RAG Pipeline Builder with React Flow](https://dev.to/jannatul_ferdousmaisha_6/how-to-build-a-visual-rag-pipeline-builder-with-react-flow-4264) (dev.to) - Building an AI chatbot is relatively straightforward. Building an AI application
+- [Why I Stopped Manually Testing My RAG Pipeline (And Built a CI Gate Instead)](https://dev.to/amankhan1009/why-i-stopped-manually-testing-my-rag-pipeline-and-built-a-ci-gate-instead-2id0) (dev.to) - If you’ve ever built a RAG app, you probably know this loop: you tweak the chunk
 
 ---
 
@@ -313,11 +313,11 @@
 
 ### 相关文章资源
 
-- [MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)](https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03) (dev.to) - This is Part 2 of the MCP Best Practices series based on my "AgntCon + MCP Japan
-- [Memory and Knowledge in a Software Factory: The Five Levels of kōjō](https://dev.to/xavidop/memory-and-knowledge-in-a-software-factory-the-five-levels-of-kojo-3ba5) (dev.to) - The five levels of memory in kōjō, an open-source software factory, and the loop
-- [How to Create AI Agent with Short Term & Long Term Memory](https://dev.to/devnamipress/how-to-create-ai-agent-with-short-term-long-term-memory-3ki7) (dev.to) - These days I worked with variety of memory providers. Be it through Hermes Agent
-- [How to Effectively Solve 100+ Tasks with Claude Code](https://dev.to/eivindkjosbakken/how-to-effectively-solve-100-tasks-with-claude-code-1lj2) (dev.to) - Work more effectively with your coding agents
-- [OpenAI's "Dots" AI Agent Can Now Call Businesses and Wait on Hold For You—Here's What's Happening Under the Hood](https://dev.to/sodhuumendsanaaoss/openais-dots-ai-agent-can-now-call-businesses-and-wait-on-hold-for-you-heres-whats-happening-1650) (dev.to) - Calling a bank, insurance provider, or airline and listening to "Your call is ve
+- [Meta PSIVal: Top Personal Agents Pass Only 27.6% of Months-Long Tasks](https://dev.to/paullovelace/meta-psival-top-personal-agents-pass-only-276-of-months-long-tasks-2i3j) (dev.to) - Meta Superintelligence Labs introduced PSIVal on December 11, 2026: 37 simulated
+- [The Main Challenges in Evaluating AI Agent Performance](https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e) (dev.to) - The Main Challenges in Evaluating AI Agent Performance   A benchmark score is no
+- [Your agent inherited an environment you never configured](https://dev.to/galagent/your-agent-inherited-an-environment-you-never-configured-1fan) (dev.to) - Four ways an agent ends up running in an environment nobody configured: stale pr
+- [Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics](https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e) (dev.to) - Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to i
+- [Building Multi-Agent AI Systems? Don't Overlook These Production Challenges](https://dev.to/ayush_singh321/building-multi-agent-ai-systems-dont-overlook-these-production-challenges-74l) (dev.to) - Imagine building a multi-agent AI system.  The orchestrator delegates a task. Th
 
 ---
 
@@ -335,11 +335,11 @@
 
 ### 相关文章资源
 
-- [Ask Claude "who's hiring?" and get real jobs from company career pages (MCP + n8n)](https://dev.to/red_27/ask-claude-whos-hiring-and-get-real-jobs-from-company-career-pages-mcp-n8n-2k7a) (dev.to) - Job boards are noisy. The cleanest job data is on each company's own careers pag
-- [Instagram MCP servers: what to check before you let an agent post](https://dev.to/zorino_nsd_f3b1845be66ddb/instagram-mcp-servers-what-to-check-before-you-let-an-agent-post-325e) (dev.to) - There are now a dozen MCP servers that claim they can post to Instagram. I have 
-- [Which Apify Actor should I use? Real cost of a 5,000-result run for 4 tasks](https://dev.to/foundry_apps/which-apify-actor-should-i-use-real-cost-of-a-5000-result-run-for-4-tasks-422f) (dev.to) - I compared Apify Store Actors for Google Maps reviews, Instagram comments, YouTu
-- [I connected our customer feedback board to Claude Code and Cursor. Here is what changed.](https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k) (dev.to) - For years, the most tedious part of building SaaS wasn't writing the code. It wa
-- [Why 56.0% of 505 Public MCP & A2A Endpoints Land in Advisory: An Empirical Supply-Chain & CWE-347 Teardown](https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm) (dev.to) - Passive read-only audit of 483 Official Anthropic MCP Registry servers and 22 li
+- [Which Parts of a WebMCP Tool Schema Reach Gemini?](https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i) (dev.to) - My WebMCP tool declared that a route could be a string or a number. In the objec
+- [I mapped 15 MCP servers that let Claude Code drive Premiere, Resolve and Final Cut. My reels still render as code.](https://dev.to/keyframes/i-mapped-15-mcp-servers-that-let-claude-code-drive-premiere-resolve-and-final-cut-my-reels-still-22cd) (dev.to) - My explainer reels never touch a timeline. Claude Code writes every scene as Rea
+- [What is code mode?](https://dev.to/speakeasy/what-is-code-mode-2cem) (dev.to) - By Thomas Rooney, Head of Engineering &amp; Security at Speakeasy. Originally pu
+- [Building a Zero-Dependency, Read-Only MCP Server for US Auto Insurance Rules](https://dev.to/insurancepanda/building-a-zero-dependency-read-only-mcp-server-for-us-auto-insurance-rules-2nnm) (dev.to) - Most Model Context Protocol (MCP) servers pull in a large SDK tree or wrap authe
+- [Connecting Claude Desktop & Cursor to Your Local Video Footage Library via MCP](https://dev.to/abushotai/connecting-claude-desktop-cursor-to-your-local-video-footage-library-via-mcp-4d7i) (dev.to) - If you work with large local video libraries—raw camera cards, B-roll archives, 
 
 ---
 
@@ -412,11 +412,11 @@
 
 ### 相关文章资源
 
+- [[How-to] How to build a secure AI chatbot with LangChain and Node.js](https://dev.to/upsun/how-to-how-to-build-a-secure-ai-chatbot-with-langchain-and-nodejs-9ol) (dev.to) - We wrote a tutorial on building a chatbot that answers questions from documentat
 - [LangChain Launches LangSmith Managed Agents: Persistent Agents Without the Runtime Plumbing](https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05) (dev.to) - LangChain launched LangSmith Managed Agents on December 9, 2026, bundling the op
 - [LangGraph Practical Guide: When to Use It Over LangChain](https://dev.to/amrendra_n_mishra/langgraph-practical-guide-when-to-use-it-over-langchain-1pmg) (dev.to) - Why Automate Content Creation   Creating content manually for 9 channels would t
 - [AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangGraph](https://dev.to/jayakrishna_chadalawada/ai-engineering-series-part-8-building-self-correcting-ai-workflows-with-langgraph-5b75) (dev.to) - AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangG
 - [Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evaluation in a Rust Agent Framework](https://dev.to/laolei/did-the-tool-actually-run-before-the-agent-crashed-reliable-recovery-and-evaluation-in-a-rust-35df) (dev.to) - Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evalua
-- [YPipe vs. LangChain, LangGraph & LlamaIndex: Architecture Trade-Offs](https://dev.to/ashucommits/ypipe-vs-langchain-langgraph-llamaindex-architecture-trade-offs-4ddm) (dev.to) - An engineering comparison of LangChain, LangGraph, and LlamaIndex vs. declarativ
 
 ---
 
@@ -445,10 +445,6 @@
 - 评估工具(LangSmith/Ragas/DeepEval)
 - 结构化日志与追踪
 - 可观测性平台(LangSmith/Helicone/LangFuse/openllmetry)
-
-### 相关文章资源
-
-- [Langfuse vs LangSmith (2026): license, self-hosting, evals and pricing compared](https://dev.to/shubhampalriwala/langfuse-vs-langsmith-2026-license-self-hosting-evals-and-pricing-compared-5bdk) (dev.to) - Langfuse vs LangSmith in 2026: open source vs closed platform, self-hosting, Ope
 
 ---
 
