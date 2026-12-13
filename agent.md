@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-12
+> 最后更新: 2026-12-13
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [KYB 0.4.1 adds Qwen Code. Two upgrade checks from 0.4.0 still apply](https://dev.to/alex09x/kyb-041-adds-qwen-code-two-upgrade-checks-from-040-still-apply-3h81) (dev.to) - KYB gives coding agents a shared knowledge base kept in Git. Version 0.4.0 shipp
+- [95% less: OpenAI's top customers bailed on GPT-6.2](https://dev.to/frankchu/95-less-openais-top-customers-bailed-on-gpt-62-2ok2) (dev.to) - WSJ figures: GitHub, Jane Street and OpenRouter cut premium GPT-6.2 Astra spendi
+- [106 stars in 24 days: nine skills for dev.to](https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf) (dev.to) - Nine agent skills that draft, audit, and reweight your dev.to posts. 106 stars, 
+- [Eleven AI crawler user agents, and three real robots.txt files that treat them very differently](https://dev.to/codered-engine/eleven-ai-crawler-user-agents-and-three-real-robotstxt-files-that-treat-them-very-differently-o20) (dev.to) - The same eleven agents are allowed on github.com, blocked on theguardian.com and
 - [Apple's free on-device model as a Strands agent backend: CLI, Python and Rust](https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3) (dev.to) - macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks t
-- [Why I built an AI investing MCP that publishes its own 42% hit rate (and ditched vector DBs for sqlite-vec)](https://dev.to/longsizhuo/why-i-built-an-ai-investing-mcp-that-publishes-its-own-42-hit-rate-and-ditched-vector-dbs-for-1l03) (dev.to) - Most "AI trading agent" repos on GitHub look the same: a flashy backtest chart, 
-- [I Read a Private GitHub Issue. Then the Same MCP Tool Returned 404](https://dev.to/rafaterrero/i-read-a-private-github-issue-then-the-same-mcp-tool-returned-404-3ojn) (dev.to) - Two read-only tokens could prepare the same Payments handover. Four calls throug
-- [Mistral Vibe: my first steps](https://dev.to/nfrankel/mistral-vibe-my-first-steps-3pmm) (dev.to) - Last week, I used a free trial code from Mistral AI to finally test it for good.
-- [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) (dev.to) - Several coding agents, one repository, one main. A browser demo where every merg
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Estimating Multi-Script LLM Token Counts & RAG Chunks 100% Client-Side in Vanilla JS (English, Code & Arabic Density)](https://dev.to/nabil_zaqout_f53c887ccd02/estimating-multi-script-llm-token-counts-rag-chunks-100-client-side-in-vanilla-js-english-code-3ca6) (dev.to) - Most browser-side "word / 0.75" token counters fail dramatically as soon as you 
-- [We cut AI code review from 60 minutes to 8 by splitting it into seven parallel lenses](https://dev.to/masahirokurokawa/we-cut-ai-code-review-from-60-minutes-to-8-by-splitting-it-into-seven-parallel-lenses-2g70) (dev.to) - Splitting AI code review into seven parallel lenses cut the cycle from 60 minute
-- [Making TinyMoE even faster on an ESP32](https://dev.to/justinmclean/making-tinymoe-even-faster-on-an-esp32-1mjb) (dev.to) - A cheaper output head and a narrower model take TinyMoE on an ESP32 from 1.18 s 
-- [Your Agent Reported $10,606.94. The Table Held $96,761.35. It Never Saw the Other 900 Rows.](https://dev.to/yuya_ai_lab/your-agent-reported-1060694-the-table-held-9676135-it-never-saw-the-other-900-rows-3942) (dev.to) - A stdlib-only model of paginated tool calls: limit clamps, short pages, vanishin
-- [Making TinyMoE smaller and faster on an ESP32](https://dev.to/justinmclean/making-tinymoe-smaller-and-faster-on-an-esp32-36eh) (dev.to) - Turning TinyMoE into a dense model that fits in an ESP32's memory.
+- [GPT-6.3 Astra vs 6.2 Astra on an ad account review: we planted 13 problems in two fake accounts](https://dev.to/toffu_ai/gpt-63-astra-vs-62-astra-on-an-ad-account-review-we-planted-13-problems-in-two-fake-accounts-pdj) (dev.to) - Tested 12 December 2026, the day after launch, through the OpenAI Responses API 
+- [Cut the cost of unneeded skill calls in Claude Code: narrow the description](https://dev.to/uehara/cut-the-cost-of-unneeded-skill-calls-in-claude-code-narrow-the-description-4fi9) (dev.to) - Every time Claude Code calls a skill, it sends one more request to the model, an
+- [Your AI Agent Is a Security Hole: The Design Mistake Behind the $700M Acquisition](https://dev.to/evotech_digital_b5bfe009e/your-ai-agent-is-a-security-hole-the-design-mistake-behind-the-700m-acquisition-2622) (dev.to) - F5 acquired an AI agent security company for ~$700M. The real story: agents runn
+- [OpenAI divulga estimativas ambientais por consulta, mas não mede impacto local](https://dev.to/guiadeti/openai-divulga-estimativas-ambientais-por-consulta-mas-nao-mede-impacto-local-of7) (dev.to) - A OpenAI divulgou estimativas de energia, água e emissões por consulta do ChatGP
+- [Why AI agents cost so much to run in a SaaS, and how to budget for them](https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g) (dev.to) - AI agents now use more tokens than people do, by a wide margin. OpenRouter's 202
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
+- [Vectorless RAG: Can We Build RAG Without a Vector Database?](https://dev.to/janmejaisingh/vectorless-rag-can-we-build-rag-without-a-vector-database-3m67) (dev.to) - Learn what Vectorless RAG is, how PageIndex and LLM Wikis retrieve without embed
 - [Eight documents and a threshold: what my RAG demo's tests actually measure](https://dev.to/ankushsingh21123blip/eight-documents-and-a-threshold-what-my-rag-demos-tests-actually-measure-12no) (dev.to) - I built a small retrieval demo: eight fictional support passages, embedded in th
 - [Newsroom Reranking: 3 Checks for Retrieval Quality Before Adding Another Call](https://dev.to/darkveilcorvyn26/newsroom-reranking-3-checks-for-retrieval-quality-before-adding-another-call-lcp) (dev.to) - Enable reranking to improve newsroom RAG retrieval quality only when the current
 - [The path to AI FDE #46: What RAG is and why it exists](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-46-what-rag-is-and-why-it-exists-5dgg) (dev.to) - Models don't know your documents. RAG is the open-book exam: find the right page
 - [How to Build a Visual RAG Pipeline Builder with React Flow](https://dev.to/jannatul_ferdousmaisha_6/how-to-build-a-visual-rag-pipeline-builder-with-react-flow-4264) (dev.to) - Building an AI chatbot is relatively straightforward. Building an AI application
-- [Why I Stopped Manually Testing My RAG Pipeline (And Built a CI Gate Instead)](https://dev.to/amankhan1009/why-i-stopped-manually-testing-my-rag-pipeline-and-built-a-ci-gate-instead-2id0) (dev.to) - If you’ve ever built a RAG app, you probably know this loop: you tweak the chunk
 
 ---
 
@@ -313,11 +313,11 @@
 
 ### 相关文章资源
 
+- [Building Cloud Infrastructure for AI Agents That Survive Worker Failures](https://dev.to/sami-abd/building-cloud-infrastructure-for-ai-agents-that-survive-worker-failures-4nmn) (dev.to) - My first AWS recovery experiment failed even though the replacement worker was r
+- [Verification Debt in AI-Assisted Investing (2 Real Review Fixes in openInvest)](https://dev.to/longsizhuo/verification-debt-in-ai-assisted-investing-2-real-review-fixes-in-openinvest-4bjn) (dev.to) - Writing code with AI agents is cheap now. Verifying what they wrote is the actua
+- [My Guard Flagged 52 of 72 Honest Requests. It Didn't Know Who Was Asking](https://dev.to/p0rt/my-guard-flagged-52-of-72-honest-requests-it-didnt-know-who-was-asking-1pmj) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge   TL;DR: I built a f
+- [Your Claude Code Is Only as Good as Your Intent](https://dev.to/eivindkjosbakken/your-claude-code-is-only-as-good-as-your-intent-5589) (dev.to) - A field-tested way to turn vague requests into aligned plans, cleaner output, an
 - [Meta PSIVal: Top Personal Agents Pass Only 27.6% of Months-Long Tasks](https://dev.to/paullovelace/meta-psival-top-personal-agents-pass-only-276-of-months-long-tasks-2i3j) (dev.to) - Meta Superintelligence Labs introduced PSIVal on December 11, 2026: 37 simulated
-- [The Main Challenges in Evaluating AI Agent Performance](https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e) (dev.to) - The Main Challenges in Evaluating AI Agent Performance   A benchmark score is no
-- [Your agent inherited an environment you never configured](https://dev.to/galagent/your-agent-inherited-an-environment-you-never-configured-1fan) (dev.to) - Four ways an agent ends up running in an environment nobody configured: stale pr
-- [Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics](https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e) (dev.to) - Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to i
-- [Building Multi-Agent AI Systems? Don't Overlook These Production Challenges](https://dev.to/ayush_singh321/building-multi-agent-ai-systems-dont-overlook-these-production-challenges-74l) (dev.to) - Imagine building a multi-agent AI system.  The orchestrator delegates a task. Th
 
 ---
 
@@ -335,11 +335,11 @@
 
 ### 相关文章资源
 
-- [Which Parts of a WebMCP Tool Schema Reach Gemini?](https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i) (dev.to) - My WebMCP tool declared that a route could be a string or a number. In the objec
-- [I mapped 15 MCP servers that let Claude Code drive Premiere, Resolve and Final Cut. My reels still render as code.](https://dev.to/keyframes/i-mapped-15-mcp-servers-that-let-claude-code-drive-premiere-resolve-and-final-cut-my-reels-still-22cd) (dev.to) - My explainer reels never touch a timeline. Claude Code writes every scene as Rea
-- [What is code mode?](https://dev.to/speakeasy/what-is-code-mode-2cem) (dev.to) - By Thomas Rooney, Head of Engineering &amp; Security at Speakeasy. Originally pu
-- [Building a Zero-Dependency, Read-Only MCP Server for US Auto Insurance Rules](https://dev.to/insurancepanda/building-a-zero-dependency-read-only-mcp-server-for-us-auto-insurance-rules-2nnm) (dev.to) - Most Model Context Protocol (MCP) servers pull in a large SDK tree or wrap authe
-- [Connecting Claude Desktop & Cursor to Your Local Video Footage Library via MCP](https://dev.to/abushotai/connecting-claude-desktop-cursor-to-your-local-video-footage-library-via-mcp-4d7i) (dev.to) - If you work with large local video libraries—raw camera cards, B-roll archives, 
+- [What is MCP? Model Context Protocol, with a server you run](https://dev.to/duong_vu_849ad2e23c665cff/what-is-mcp-model-context-protocol-with-a-server-you-run-51mj) (dev.to) - MCP explained for developers: host, client and server, tools, resources and prom
+- [Before you trust an MCP server, run its tools on nothing](https://dev.to/galagent/before-you-trust-an-mcp-server-run-its-tools-on-nothing-3298) (dev.to) - An MCP server is a witness. It tells your agent what happened, what exists, what
+- [Open EV Lease, UK 4% BiK Salary Sacrifice & Home Charger Benchmark (14 Countries): Free JSON API & Remote MCP Server](https://dev.to/evlease/open-ev-lease-uk-4-bik-salary-sacrifice-home-charger-benchmark-14-countries-free-json-api--3a8l) (dev.to) - Comparing electric vehicle leases across countries is messy: headline monthly pr
+- [Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server](https://dev.to/bestprintondemand/automating-print-on-demand-supplier-price-margin-checks-with-a-free-openapi-31-tool-remote-mcp-4443) (dev.to) - Building a profitable Etsy, Shopify, or TikTok Shop print-on-demand catalog in 2
+- [Tutorial de MCP Events: webhooks firmados en Python](https://dev.to/noelserdna/tutorial-de-mcp-events-webhooks-firmados-en-python-48g2) (dev.to) - Tutorial de MCP Events (SEP-3415) en Python: un servidor que emite un evento fir
 
 ---
 
@@ -467,6 +467,10 @@
   - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
   - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
 1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
+
+### 相关文章资源
+
+- [Your refusal counter is right, and still lying to you](https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2) (dev.to) - A guardrail that stops the wrong action and records it wrongly is worse than no 
 
 ---
 
