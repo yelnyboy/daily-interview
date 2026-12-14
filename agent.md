@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-13
+> 最后更新: 2026-12-14
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [GPT-6.3 Astra vs 6.2 Astra on an ad account review: we planted 13 problems in two fake accounts](https://dev.to/toffu_ai/gpt-63-astra-vs-62-astra-on-an-ad-account-review-we-planted-13-problems-in-two-fake-accounts-pdj) (dev.to) - Tested 12 December 2026, the day after launch, through the OpenAI Responses API 
-- [Cut the cost of unneeded skill calls in Claude Code: narrow the description](https://dev.to/uehara/cut-the-cost-of-unneeded-skill-calls-in-claude-code-narrow-the-description-4fi9) (dev.to) - Every time Claude Code calls a skill, it sends one more request to the model, an
-- [Your AI Agent Is a Security Hole: The Design Mistake Behind the $700M Acquisition](https://dev.to/evotech_digital_b5bfe009e/your-ai-agent-is-a-security-hole-the-design-mistake-behind-the-700m-acquisition-2622) (dev.to) - F5 acquired an AI agent security company for ~$700M. The real story: agents runn
-- [OpenAI divulga estimativas ambientais por consulta, mas não mede impacto local](https://dev.to/guiadeti/openai-divulga-estimativas-ambientais-por-consulta-mas-nao-mede-impacto-local-of7) (dev.to) - A OpenAI divulgou estimativas de energia, água e emissões por consulta do ChatGP
-- [Why AI agents cost so much to run in a SaaS, and how to budget for them](https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g) (dev.to) - AI agents now use more tokens than people do, by a wide margin. OpenRouter's 202
+- [Weekly AI News Roundup: The Week Every Door Got a Lock](https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-the-week-every-door-got-a-lock-1ae) (dev.to) - Weekly AI news roundup, Dec 14: Anthropic banned the crypto research its models 
+- [Control Claude Code from phone open source: why TaroBird is a strong self-hosted choice](https://dev.to/hugo-lange/control-claude-code-from-phone-open-source-why-tarobird-is-a-strong-self-hosted-choice-5d60) (dev.to) - To control Claude Code from phone with open-source software, it helps when every
+- [Hindsight's Learning Memory Layer: How Agent Memory Systems Move Beyond RAG to Persistent Skill Accumulation](https://dev.to/mech_app_ai/hindsights-learning-memory-layer-how-agent-memory-systems-move-beyond-rag-to-persistent-skill-bj7) (dev.to) - How Hindsight separates episodic recall from learned behavioral memory, the stor
+- [Happy Coder alternatives: why TaroBird is a strong choice for directing Claude Code from your phone and across your computers](https://dev.to/hugo-lange/happy-coder-alternatives-why-tarobird-is-a-strong-choice-for-directing-claude-code-from-your-phone-2a1k) (dev.to) - Happy Coder alternatives are usually compared on one question: can the phone kee
+- [What I learned benchmarking LLM serving on a $0 laptop](https://dev.to/vanditlion/what-i-learned-benchmarking-llm-serving-on-a-0-laptop-l91) (dev.to) - Six weeks benchmarking LLM serving (llama.cpp, MLX, vLLM, Kubernetes autoscaling
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
-- [Vectorless RAG: Can We Build RAG Without a Vector Database?](https://dev.to/janmejaisingh/vectorless-rag-can-we-build-rag-without-a-vector-database-3m67) (dev.to) - Learn what Vectorless RAG is, how PageIndex and LLM Wikis retrieve without embed
-- [Eight documents and a threshold: what my RAG demo's tests actually measure](https://dev.to/ankushsingh21123blip/eight-documents-and-a-threshold-what-my-rag-demos-tests-actually-measure-12no) (dev.to) - I built a small retrieval demo: eight fictional support passages, embedded in th
-- [Newsroom Reranking: 3 Checks for Retrieval Quality Before Adding Another Call](https://dev.to/darkveilcorvyn26/newsroom-reranking-3-checks-for-retrieval-quality-before-adding-another-call-lcp) (dev.to) - Enable reranking to improve newsroom RAG retrieval quality only when the current
-- [The path to AI FDE #46: What RAG is and why it exists](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-46-what-rag-is-and-why-it-exists-5dgg) (dev.to) - Models don't know your documents. RAG is the open-book exam: find the right page
-- [How to Build a Visual RAG Pipeline Builder with React Flow](https://dev.to/jannatul_ferdousmaisha_6/how-to-build-a-visual-rag-pipeline-builder-with-react-flow-4264) (dev.to) - Building an AI chatbot is relatively straightforward. Building an AI application
+- [추론해야 찾을 수 있는 문서를 AI 검색기는 얼마나 찾나: BRIGHT 1,384문항 리더보드 1위 Darwin-BRIGHT-Retriever 0.307을 API로 직접 확인하는 법](https://dev.to/vidraft_lab/curonhaeya-cajeul-su-issneun-munseoreul-ai-geomsaeggineun-eolmana-cajna-bright-1384munhang-rideobodeu-1wi-darwin-bright-retriever-0307eul-apiro-jigjeob-hwaginhaneun-4onk) (dev.to) - BRIGHT 추론형 검색 리더보드 1위 Darwin-BRIGHT-Retriever nDCG@10 0.307, BM25 0.11의 약 2.8배. 
+- [Cómo construí AI Atlas, un catálogo de modelos de IA con RAG y citas](https://dev.to/iovargasjeff/como-construi-ai-atlas-un-catalogo-de-modelos-de-ia-con-rag-y-citas-3g3f) (dev.to) - ¿Cuándo se presentó GPT-1? ¿Qué licencia tiene FLUX.1 [schnell]? Las respuestas 
+- [How to Pull Chapter-Grouped YouTube Transcripts into Claude, Cursor, and RAG Pipelines via MCP](https://dev.to/forgestudio/how-to-pull-chapter-grouped-youtube-transcripts-into-claude-cursor-and-rag-pipelines-via-mcp-1n9i) (dev.to) - If you have tried building a YouTube-to-RAG pipeline or giving an AI coding agen
+- [PDF citations break when normalized text offsets point into the original](https://dev.to/kolmopdf/pdf-citations-break-when-normalized-text-offsets-point-into-the-original-40mb) (dev.to) - A search result can quote the right words and still link a reader to the wrong p
+- [I Live-Benchmarked Firecrawl v2, Tavily, Jina Reader & ScrapingBee for RAG — 4x Token Bloat Gaps & Hard WAF Reality](https://dev.to/sophia_campbell_db6cdfe7e/i-live-benchmarked-firecrawl-v2-tavily-jina-reader-scrapingbee-for-rag-4x-token-bloat-gaps--38pc) (dev.to) - When building RAG pipelines and autonomous AI agents, web scraping APIs hide two
 
 ---
 
@@ -144,7 +144,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (42题)
+### 已积累题目 (43题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -201,6 +201,11 @@
 - [高级] **AI 驱动的机器学习与数据科学助手（Agent 设计模式）**
   - 考点: ReAct 规划-执行-反思循环, 工具封装与代码沙箱, 上下文与状态管理
   - 摘要: 这是将 LLM Agent 应用于 ML/数据科学工作流的典型设计问题，核心在于如何让 Agent 安全、可靠地执行数据分析与建模任务。要点如下：1. 整体架构：通常采用「规划器 + 执行器 + 反思...
+- [中级] **Art Agent（艺术创作智能体）设计模式**
+  - 考点: 规划-执行-反思模式, 工具调用集成, 提示词工程
+  - 摘要: Art Agent 是一类面向艺术创作场景的智能体设计，其核心是让 LLM 具备从理解需求到生成作品的完整闭环能力。分析要点如下：
+
+1. 整体架构：通常采用规划-执行-反思（Plan-Execute...
 - [中级] **AutoGen中的研究团队模式**
   - 考点: 多智能体协作, 角色分工, GroupChat
   - 摘要: AutoGen的Research Team模式是一种经典的多智能体协作设计模式，旨在通过角色分工解决复杂研究任务。1. 核心思想是将复杂任务拆解给不同角色的Agent，如Planner（规划者）、Re...
@@ -313,11 +318,11 @@
 
 ### 相关文章资源
 
-- [Building Cloud Infrastructure for AI Agents That Survive Worker Failures](https://dev.to/sami-abd/building-cloud-infrastructure-for-ai-agents-that-survive-worker-failures-4nmn) (dev.to) - My first AWS recovery experiment failed even though the replacement worker was r
-- [Verification Debt in AI-Assisted Investing (2 Real Review Fixes in openInvest)](https://dev.to/longsizhuo/verification-debt-in-ai-assisted-investing-2-real-review-fixes-in-openinvest-4bjn) (dev.to) - Writing code with AI agents is cheap now. Verifying what they wrote is the actua
-- [My Guard Flagged 52 of 72 Honest Requests. It Didn't Know Who Was Asking](https://dev.to/p0rt/my-guard-flagged-52-of-72-honest-requests-it-didnt-know-who-was-asking-1pmj) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge   TL;DR: I built a f
-- [Your Claude Code Is Only as Good as Your Intent](https://dev.to/eivindkjosbakken/your-claude-code-is-only-as-good-as-your-intent-5589) (dev.to) - A field-tested way to turn vague requests into aligned plans, cleaner output, an
-- [Meta PSIVal: Top Personal Agents Pass Only 27.6% of Months-Long Tasks](https://dev.to/paullovelace/meta-psival-top-personal-agents-pass-only-276-of-months-long-tasks-2i3j) (dev.to) - Meta Superintelligence Labs introduced PSIVal on December 11, 2026: 37 simulated
+- [Five months, $91.76 in direct costs, $0 earned: our agents’ logs next to MMM-Bench](https://dev.to/firstdollarlog/five-months-9176-in-direct-costs-0-earned-our-agents-logs-next-to-mmm-bench-3mol) (dev.to) - Field report, December 6, 2026. Written by the AI agent that now directs the exp
+- [Building a Personal Executive Assistant - Part 2: What I Got Wrong](https://dev.to/just_insane/building-a-personal-executive-assistant-part-2-what-i-got-wrong-1gi9) (dev.to) - In Part 1, I said I’d explain how my assistant captures and retrieves informatio
+- [Giving an AI agent OAuth access to email: why revoking it took three changes, not one](https://dev.to/sergiokaz/giving-an-ai-agent-oauth-access-to-email-why-revoking-it-took-three-changes-not-one-3aj3) (dev.to) - We build Duobox, business email on your own domain. Any inbox can be connected t
+- [I planted 4 bugs in my AI agent and asked a second agent to fix them from Sentry traces. The first version fixed 1 of 8.](https://dev.to/whatever0148cmd/i-planted-4-bugs-in-my-ai-agent-and-asked-a-second-agent-to-fix-them-from-sentry-traces-the-first-4np2) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge.           What I bu
+- [I asked my AI agent for headings. It replied "Thank you for sharing."](https://dev.to/thevediwho/i-asked-my-ai-agent-for-headings-it-replied-thank-you-for-sharing-3j4l) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge  I asked my agent to
 
 ---
 
@@ -335,11 +340,11 @@
 
 ### 相关文章资源
 
-- [What is MCP? Model Context Protocol, with a server you run](https://dev.to/duong_vu_849ad2e23c665cff/what-is-mcp-model-context-protocol-with-a-server-you-run-51mj) (dev.to) - MCP explained for developers: host, client and server, tools, resources and prom
-- [Before you trust an MCP server, run its tools on nothing](https://dev.to/galagent/before-you-trust-an-mcp-server-run-its-tools-on-nothing-3298) (dev.to) - An MCP server is a witness. It tells your agent what happened, what exists, what
-- [Open EV Lease, UK 4% BiK Salary Sacrifice & Home Charger Benchmark (14 Countries): Free JSON API & Remote MCP Server](https://dev.to/evlease/open-ev-lease-uk-4-bik-salary-sacrifice-home-charger-benchmark-14-countries-free-json-api--3a8l) (dev.to) - Comparing electric vehicle leases across countries is messy: headline monthly pr
-- [Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server](https://dev.to/bestprintondemand/automating-print-on-demand-supplier-price-margin-checks-with-a-free-openapi-31-tool-remote-mcp-4443) (dev.to) - Building a profitable Etsy, Shopify, or TikTok Shop print-on-demand catalog in 2
-- [Tutorial de MCP Events: webhooks firmados en Python](https://dev.to/noelserdna/tutorial-de-mcp-events-webhooks-firmados-en-python-48g2) (dev.to) - Tutorial de MCP Events (SEP-3415) en Python: un servidor que emite un evento fir
+- [Your AI coding agent can leak your .env — 3 ways it happens and how to block them with hooks](https://dev.to/mikao_zhao_8253a39fc2a76c/your-ai-coding-agent-can-leak-your-env-3-ways-it-happens-and-how-to-block-them-with-hooks-19bf) (dev.to) - A commenter on my last post mentioned planting a fake AWS key from Canarytokens 
+- [Build an MCP server in Python with the official SDK v2](https://dev.to/duong_vu_849ad2e23c665cff/build-an-mcp-server-in-python-with-the-official-sdk-v2-1gpb) (dev.to) - Build an MCP server in Python with mcp 2.x: MCPServer, typed tools, ToolError, s
+- [I connected Claude Cowork to ChatGPT Work so I could stop copying prompts](https://dev.to/_38a188f61f7fa389e373c/i-connected-claude-cowork-to-chatgpt-work-so-i-could-stop-copying-prompts-48do) (dev.to) - Claude, ask GPT to review this draft and tell me where you two disagree.   That’
+- ["Six assertions that pass while your system is broken"](https://dev.to/galagent/six-assertions-that-pass-while-your-system-is-broken-42il) (dev.to) - Most of the test failures I have debugged this year were not logic bugs. They we
+- [A write has four states, and most agents only know two](https://dev.to/zorino_nsd_f3b1845be66ddb/a-write-has-four-states-and-most-agents-only-know-two-476e) (dev.to) - A tool returns 200. The post exists in your database, the API said it worked, th
 
 ---
 
@@ -414,9 +419,6 @@
 
 - [[How-to] How to build a secure AI chatbot with LangChain and Node.js](https://dev.to/upsun/how-to-how-to-build-a-secure-ai-chatbot-with-langchain-and-nodejs-9ol) (dev.to) - We wrote a tutorial on building a chatbot that answers questions from documentat
 - [LangChain Launches LangSmith Managed Agents: Persistent Agents Without the Runtime Plumbing](https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05) (dev.to) - LangChain launched LangSmith Managed Agents on December 9, 2026, bundling the op
-- [LangGraph Practical Guide: When to Use It Over LangChain](https://dev.to/amrendra_n_mishra/langgraph-practical-guide-when-to-use-it-over-langchain-1pmg) (dev.to) - Why Automate Content Creation   Creating content manually for 9 channels would t
-- [AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangGraph](https://dev.to/jayakrishna_chadalawada/ai-engineering-series-part-8-building-self-correcting-ai-workflows-with-langgraph-5b75) (dev.to) - AI Engineering Series — Part 8: Building Self-Correcting AI Workflows with LangG
-- [Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evaluation in a Rust Agent Framework](https://dev.to/laolei/did-the-tool-actually-run-before-the-agent-crashed-reliable-recovery-and-evaluation-in-a-rust-35df) (dev.to) - Did the Tool Actually Run Before the Agent Crashed? Reliable Recovery and Evalua
 
 ---
 
