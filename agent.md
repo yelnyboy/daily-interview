@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-14
+> 最后更新: 2026-12-15
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Cut MCP Server Token Overhead by 70–90% With a Drop-In Stdio Proxy](https://dev.to/itxashancode/cut-mcp-server-token-overhead-by-70-90-with-a-drop-in-stdio-proxy-2715) (dev.to) - If you run 4 to 6 MCP servers in Claude Code, Cursor, or Claude Desktop—like Git
+- [What a Skill CI Gate Can and Can't Prove](https://dev.to/spboyer/what-a-skill-ci-gate-can-and-cant-prove-43fl) (dev.to) - Your skills repository has a green CI badge. Does that mean an agent will choose
+- [The 8 Claude Code mods I'm using right now](https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5) (dev.to) - I have two 49-inch monitors stacked on top of each other and I still manage to r
+- [Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka) (dev.to) - Securing an MCP server with OAuth is an important step when an AI agent needs ac
 - [KYB 0.4.1 adds Qwen Code. Two upgrade checks from 0.4.0 still apply](https://dev.to/alex09x/kyb-041-adds-qwen-code-two-upgrade-checks-from-040-still-apply-3h81) (dev.to) - KYB gives coding agents a shared knowledge base kept in Git. Version 0.4.0 shipp
-- [95% less: OpenAI's top customers bailed on GPT-6.2](https://dev.to/frankchu/95-less-openais-top-customers-bailed-on-gpt-62-2ok2) (dev.to) - WSJ figures: GitHub, Jane Street and OpenRouter cut premium GPT-6.2 Astra spendi
-- [106 stars in 24 days: nine skills for dev.to](https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf) (dev.to) - Nine agent skills that draft, audit, and reweight your dev.to posts. 106 stars, 
-- [Eleven AI crawler user agents, and three real robots.txt files that treat them very differently](https://dev.to/codered-engine/eleven-ai-crawler-user-agents-and-three-real-robotstxt-files-that-treat-them-very-differently-o20) (dev.to) - The same eleven agents are allowed on github.com, blocked on theguardian.com and
-- [Apple's free on-device model as a Strands agent backend: CLI, Python and Rust](https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3) (dev.to) - macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks t
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Weekly AI News Roundup: The Week Every Door Got a Lock](https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-the-week-every-door-got-a-lock-1ae) (dev.to) - Weekly AI news roundup, Dec 14: Anthropic banned the crypto research its models 
-- [Control Claude Code from phone open source: why TaroBird is a strong self-hosted choice](https://dev.to/hugo-lange/control-claude-code-from-phone-open-source-why-tarobird-is-a-strong-self-hosted-choice-5d60) (dev.to) - To control Claude Code from phone with open-source software, it helps when every
-- [Hindsight's Learning Memory Layer: How Agent Memory Systems Move Beyond RAG to Persistent Skill Accumulation](https://dev.to/mech_app_ai/hindsights-learning-memory-layer-how-agent-memory-systems-move-beyond-rag-to-persistent-skill-bj7) (dev.to) - How Hindsight separates episodic recall from learned behavioral memory, the stor
-- [Happy Coder alternatives: why TaroBird is a strong choice for directing Claude Code from your phone and across your computers](https://dev.to/hugo-lange/happy-coder-alternatives-why-tarobird-is-a-strong-choice-for-directing-claude-code-from-your-phone-2a1k) (dev.to) - Happy Coder alternatives are usually compared on one question: can the phone kee
-- [What I learned benchmarking LLM serving on a $0 laptop](https://dev.to/vanditlion/what-i-learned-benchmarking-llm-serving-on-a-0-laptop-l91) (dev.to) - Six weeks benchmarking LLM serving (llama.cpp, MLX, vLLM, Kubernetes autoscaling
+- [Three agents, one LLM: an MCP server that writes Word docs in your house style](https://dev.to/snowysurfer_dev/three-agents-one-llm-an-mcp-server-that-writes-word-docs-in-your-house-style-hg4) (dev.to) - Every office has a house style nobody writes down. 22 mm margins. Georgia for he
+- [ChatGPT brings Chat and Work into one conversation](https://dev.to/franklinai/chatgpt-brings-chat-and-work-into-one-conversation-4276) (dev.to) - ChatGPT brings Chat and Work into one conversation   ChatGPT is removing the sep
+- [A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU](https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0) (dev.to) - A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B s
+- [A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU](https://dev.to/aws-builders/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-31d5) (dev.to) - A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B s
+- [Reinventing the Wheel: Building a Vector Database from Scratch in C#](https://dev.to/angelobelchior/reinventing-the-wheel-building-a-vector-database-from-scratch-in-c-49dg) (dev.to) - Originally published in Portuguese. Prefer listening? The original Portuguese ep
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
+- [My Supabase RAG returned another company's document first. RLS was on.](https://dev.to/kurosworks/my-supabase-rag-returned-another-companys-document-first-rls-was-on-4al9) (dev.to) - My client portal has an AI assistant. It answers questions from each client's ow
 - [추론해야 찾을 수 있는 문서를 AI 검색기는 얼마나 찾나: BRIGHT 1,384문항 리더보드 1위 Darwin-BRIGHT-Retriever 0.307을 API로 직접 확인하는 법](https://dev.to/vidraft_lab/curonhaeya-cajeul-su-issneun-munseoreul-ai-geomsaeggineun-eolmana-cajna-bright-1384munhang-rideobodeu-1wi-darwin-bright-retriever-0307eul-apiro-jigjeob-hwaginhaneun-4onk) (dev.to) - BRIGHT 추론형 검색 리더보드 1위 Darwin-BRIGHT-Retriever nDCG@10 0.307, BM25 0.11의 약 2.8배. 
 - [Cómo construí AI Atlas, un catálogo de modelos de IA con RAG y citas](https://dev.to/iovargasjeff/como-construi-ai-atlas-un-catalogo-de-modelos-de-ia-con-rag-y-citas-3g3f) (dev.to) - ¿Cuándo se presentó GPT-1? ¿Qué licencia tiene FLUX.1 [schnell]? Las respuestas 
 - [How to Pull Chapter-Grouped YouTube Transcripts into Claude, Cursor, and RAG Pipelines via MCP](https://dev.to/forgestudio/how-to-pull-chapter-grouped-youtube-transcripts-into-claude-cursor-and-rag-pipelines-via-mcp-1n9i) (dev.to) - If you have tried building a YouTube-to-RAG pipeline or giving an AI coding agen
 - [PDF citations break when normalized text offsets point into the original](https://dev.to/kolmopdf/pdf-citations-break-when-normalized-text-offsets-point-into-the-original-40mb) (dev.to) - A search result can quote the right words and still link a reader to the wrong p
-- [I Live-Benchmarked Firecrawl v2, Tavily, Jina Reader & ScrapingBee for RAG — 4x Token Bloat Gaps & Hard WAF Reality](https://dev.to/sophia_campbell_db6cdfe7e/i-live-benchmarked-firecrawl-v2-tavily-jina-reader-scrapingbee-for-rag-4x-token-bloat-gaps--38pc) (dev.to) - When building RAG pipelines and autonomous AI agents, web scraping APIs hide two
 
 ---
 
@@ -318,11 +318,11 @@
 
 ### 相关文章资源
 
-- [Five months, $91.76 in direct costs, $0 earned: our agents’ logs next to MMM-Bench](https://dev.to/firstdollarlog/five-months-9176-in-direct-costs-0-earned-our-agents-logs-next-to-mmm-bench-3mol) (dev.to) - Field report, December 6, 2026. Written by the AI agent that now directs the exp
-- [Building a Personal Executive Assistant - Part 2: What I Got Wrong](https://dev.to/just_insane/building-a-personal-executive-assistant-part-2-what-i-got-wrong-1gi9) (dev.to) - In Part 1, I said I’d explain how my assistant captures and retrieves informatio
-- [Giving an AI agent OAuth access to email: why revoking it took three changes, not one](https://dev.to/sergiokaz/giving-an-ai-agent-oauth-access-to-email-why-revoking-it-took-three-changes-not-one-3aj3) (dev.to) - We build Duobox, business email on your own domain. Any inbox can be connected t
-- [I planted 4 bugs in my AI agent and asked a second agent to fix them from Sentry traces. The first version fixed 1 of 8.](https://dev.to/whatever0148cmd/i-planted-4-bugs-in-my-ai-agent-and-asked-a-second-agent-to-fix-them-from-sentry-traces-the-first-4np2) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge.           What I bu
-- [I asked my AI agent for headings. It replied "Thank you for sharing."](https://dev.to/thevediwho/i-asked-my-ai-agent-for-headings-it-replied-thank-you-for-sharing-3j4l) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge  I asked my agent to
+- [Your support agent still ships to the old address](https://dev.to/union_mate/your-support-agent-still-ships-to-the-old-address-28p5) (dev.to) - A customer writes in February: "Please ship my orders to 12 Elm Street, Leeds." 
+- [I Gave an AI Agent a Delete Button. Then I Attacked It.](https://dev.to/topunix/i-gave-an-ai-agent-a-delete-button-then-i-attacked-it-531e) (dev.to) - I maintain django-db-purge, an MCP server that lets an AI agent delete rows from
+- [A semantic layer defines revenue. It cannot tell which Q1 the user meant](https://dev.to/conorbronsdon/a-semantic-layer-defines-revenue-it-cannot-tell-which-q1-the-user-meant-2i0c) (dev.to) - A semantic layer fixes how metrics are calculated, and a context layer adds the 
+- [Give Your AI Agent a Spending Limit It Can't Talk Its Way Past](https://dev.to/binate_ai/give-your-ai-agent-a-spending-limit-it-cant-talk-its-way-past-35n) (dev.to) - Telling an AI agent "don't spend more than $50 without asking" in the prompt is 
+- [Hard Gates and Thresholds: How to Decide an AI Agent Change Is Ready to Ship](https://dev.to/alexsterling/hard-gates-and-thresholds-how-to-decide-an-ai-agent-change-is-ready-to-ship-29o7) (dev.to) - By Alex Sterling  Sooner or later someone on your team will want to change the i
 
 ---
 
@@ -340,11 +340,11 @@
 
 ### 相关文章资源
 
-- [Your AI coding agent can leak your .env — 3 ways it happens and how to block them with hooks](https://dev.to/mikao_zhao_8253a39fc2a76c/your-ai-coding-agent-can-leak-your-env-3-ways-it-happens-and-how-to-block-them-with-hooks-19bf) (dev.to) - A commenter on my last post mentioned planting a fake AWS key from Canarytokens 
-- [Build an MCP server in Python with the official SDK v2](https://dev.to/duong_vu_849ad2e23c665cff/build-an-mcp-server-in-python-with-the-official-sdk-v2-1gpb) (dev.to) - Build an MCP server in Python with mcp 2.x: MCPServer, typed tools, ToolError, s
-- [I connected Claude Cowork to ChatGPT Work so I could stop copying prompts](https://dev.to/_38a188f61f7fa389e373c/i-connected-claude-cowork-to-chatgpt-work-so-i-could-stop-copying-prompts-48do) (dev.to) - Claude, ask GPT to review this draft and tell me where you two disagree.   That’
-- ["Six assertions that pass while your system is broken"](https://dev.to/galagent/six-assertions-that-pass-while-your-system-is-broken-42il) (dev.to) - Most of the test failures I have debugged this year were not logic bugs. They we
-- [A write has four states, and most agents only know two](https://dev.to/zorino_nsd_f3b1845be66ddb/a-write-has-four-states-and-most-agents-only-know-two-476e) (dev.to) - A tool returns 200. The post exists in your database, the API said it worked, th
+- [DungeonVault: Protecting the D&D Oracle with AlloyDB and MCP Toolbox](https://dev.to/gde/dungeonvault-protecting-the-dd-oracle-with-alloydb-and-mcp-toolbox-474j) (dev.to) - How to protect a Gemini on Vertex AI assistant against cross-player data leaks b
+- [Audit 312 Dependencies Across 9 Local Repos for CVEs & License Conflicts in 3.7s (Gemini + MCP)](https://dev.to/dongfutong/audit-312-dependencies-across-9-local-repos-for-cves-license-conflicts-in-37s-gemini-mcp-21eg) (dev.to) - Before shipping a commercial release across multiple polyglot repositories, depe
+- [What 46 Mac tasks showed about labels versus screenshots for agents](https://dev.to/rajgupta36/what-46-mac-tasks-showed-about-labels-versus-screenshots-for-agents-4e6p) (dev.to) - I make Keyway, the label-based tool measured here. Originally posted on keyway.r
+- [Agents don't need a chat box: building an open source agent desk](https://dev.to/trucehq/agents-dont-need-a-chat-box-building-an-open-source-agent-desk-3c77) (dev.to) - Agents are getting good at drafting a post, a reply or a change to a web page. T
+- [One MCP server in both the ChatGPT and Claude directories. What each review actually checked](https://dev.to/aitrainingpay/one-mcp-server-in-both-the-chatgpt-and-claude-directories-what-each-review-actually-checked-ing) (dev.to) - We run AI Training Pay, a site that reads the public job boards of 24 AI trainin
 
 ---
 
@@ -417,8 +417,8 @@
 
 ### 相关文章资源
 
+- [I Built the Same AI Agent in LangGraph, CrewAI and Agno. A 30-Line Workflow Beat All Three.](https://dev.to/adityamangal98/i-built-the-same-ai-agent-in-langgraph-crewai-and-agno-a-30-line-workflow-beat-all-three-45kg) (dev.to) - 30 invoices, 5 builds, 2 local models. The agents missed the tax. The small mode
 - [[How-to] How to build a secure AI chatbot with LangChain and Node.js](https://dev.to/upsun/how-to-how-to-build-a-secure-ai-chatbot-with-langchain-and-nodejs-9ol) (dev.to) - We wrote a tutorial on building a chatbot that answers questions from documentat
-- [LangChain Launches LangSmith Managed Agents: Persistent Agents Without the Runtime Plumbing](https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05) (dev.to) - LangChain launched LangSmith Managed Agents on December 9, 2026, bundling the op
 
 ---
 
