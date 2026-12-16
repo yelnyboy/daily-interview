@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-15
+> 最后更新: 2026-12-16
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Three agents, one LLM: an MCP server that writes Word docs in your house style](https://dev.to/snowysurfer_dev/three-agents-one-llm-an-mcp-server-that-writes-word-docs-in-your-house-style-hg4) (dev.to) - Every office has a house style nobody writes down. 22 mm margins. Georgia for he
-- [ChatGPT brings Chat and Work into one conversation](https://dev.to/franklinai/chatgpt-brings-chat-and-work-into-one-conversation-4276) (dev.to) - ChatGPT brings Chat and Work into one conversation   ChatGPT is removing the sep
-- [A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU](https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0) (dev.to) - A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B s
-- [A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU](https://dev.to/aws-builders/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-31d5) (dev.to) - A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B s
-- [Reinventing the Wheel: Building a Vector Database from Scratch in C#](https://dev.to/angelobelchior/reinventing-the-wheel-building-a-vector-database-from-scratch-in-c-49dg) (dev.to) - Originally published in Portuguese. Prefer listening? The original Portuguese ep
+- [OpenAI Says GPT-6 Cyber Adapted an NGINX Exploit During Heavy-Load Tests](https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6) (dev.to) - OpenAI says GPT-6 Cyber adapted an exploit while it was running against an NGINX
+- [OpenAI Adds ChatGPT Sign-In for Enterprise Benchmarking, With Access Limited to Selected Users](https://dev.to/alifar/openai-adds-chatgpt-sign-in-for-enterprise-benchmarking-with-access-limited-to-selected-users-4h7e) (dev.to) - OpenAI has added a way for selected ChatGPT Enterprise users to sign in and comp
+- [An NLI Model Scored the Same Clause 0.999, Then 0.241. What Does That Tell Us About Evaluating LLM Answers?](https://dev.to/vedant_brahmbhatt_7be1822/an-nli-model-scored-the-same-clause-0999-then-0241-what-does-that-tell-us-about-evaluating-llm-18h3) (dev.to) - The numbers in the title come from an example someone contributed to BOOTH, a sm
+- [Name-and-Extend Fixed Most Parallel Helpers. The Last Two Needed a Receipt.](https://dev.to/aheadkit/name-and-extend-fixed-most-parallel-helpers-the-last-two-needed-a-receipt-3c5f) (dev.to) - "Two similar blocks are fine. Three is a pattern worth extracting."  That senten
+- [How Uncensored LLMs Are Made: Abliteration Explained With Code (and a Test of What It Breaks)](https://dev.to/marupxyyz01/how-uncensored-llms-are-made-abliteration-explained-with-code-and-a-test-of-what-it-breaks-1d5) (dev.to) - Many "uncensored" open-weight models on Hugging Face were never retrained. Someo
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
-- [My Supabase RAG returned another company's document first. RLS was on.](https://dev.to/kurosworks/my-supabase-rag-returned-another-companys-document-first-rls-was-on-4al9) (dev.to) - My client portal has an AI assistant. It answers questions from each client's ow
-- [추론해야 찾을 수 있는 문서를 AI 검색기는 얼마나 찾나: BRIGHT 1,384문항 리더보드 1위 Darwin-BRIGHT-Retriever 0.307을 API로 직접 확인하는 법](https://dev.to/vidraft_lab/curonhaeya-cajeul-su-issneun-munseoreul-ai-geomsaeggineun-eolmana-cajna-bright-1384munhang-rideobodeu-1wi-darwin-bright-retriever-0307eul-apiro-jigjeob-hwaginhaneun-4onk) (dev.to) - BRIGHT 추론형 검색 리더보드 1위 Darwin-BRIGHT-Retriever nDCG@10 0.307, BM25 0.11의 약 2.8배. 
-- [Cómo construí AI Atlas, un catálogo de modelos de IA con RAG y citas](https://dev.to/iovargasjeff/como-construi-ai-atlas-un-catalogo-de-modelos-de-ia-con-rag-y-citas-3g3f) (dev.to) - ¿Cuándo se presentó GPT-1? ¿Qué licencia tiene FLUX.1 [schnell]? Las respuestas 
-- [How to Pull Chapter-Grouped YouTube Transcripts into Claude, Cursor, and RAG Pipelines via MCP](https://dev.to/forgestudio/how-to-pull-chapter-grouped-youtube-transcripts-into-claude-cursor-and-rag-pipelines-via-mcp-1n9i) (dev.to) - If you have tried building a YouTube-to-RAG pipeline or giving an AI coding agen
-- [PDF citations break when normalized text offsets point into the original](https://dev.to/kolmopdf/pdf-citations-break-when-normalized-text-offsets-point-into-the-original-40mb) (dev.to) - A search result can quote the right words and still link a reader to the wrong p
+- [Why I Built a 256 MB Rust Delta Crawler for RAG (291 ms HTTP 304) Instead of Re-Scraping Everything with Playwright](https://dev.to/kanavra90/why-i-built-a-256-mb-rust-delta-crawler-for-rag-291-ms-http-304-instead-of-re-scraping-everything-185c) (dev.to) - Most RAG pipelines syncing documentation or marketing sites make the same expens
+- [How I Use Hybrid Search to Fix the Queries Vector Search Misses - By Gopi Gugan](https://dev.to/gopigugan/how-i-use-hybrid-search-to-fix-the-queries-vector-search-misses-by-gopi-gugan-1pe3) (dev.to) - I'm Gopi Gugan, a software engineer building AI features with Python, FastAPI, P
+- [Giving AI Your Own Knowledge: Embeddings, Vector Databases, RAG and Fine Tuning Explained](https://dev.to/rodgerslabs/giving-ai-your-own-knowledge-embeddings-vector-databases-rag-and-fine-tuning-explained-e6d) (dev.to) - How to give a language model your own documents: embeddings, vector databases, R
+- [A Visual Guide to Query-Aware Filtered Vector Search & Semantic Recall on AlloyDB Express & SCaNN](https://dev.to/gde/a-visual-guide-to-query-aware-filtered-vector-search-semantic-recall-on-alloydb-express-scann-f4p) (dev.to) - Bridging 3 Google Research breakthroughs (QBAT, Filtered Vector Search, and Sema
+- [Más allá del chatbot: un agente de soporte con Amazon Bedrock Agents, RAG en S3 Vectors y CloudFormation](https://dev.to/andres_dfx/mas-alla-del-chatbot-un-agente-de-soporte-con-amazon-bedrock-agents-rag-en-s3-vectors-y-1cjk) (dev.to) - El taller de AWS Community Day Colombia 2026: un agente con Amazon Bedrock Agent
 
 ---
 
@@ -144,7 +144,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (43题)
+### 已积累题目 (44题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -224,6 +224,9 @@
   - 摘要: Spring Cloud是构建微服务架构的一站式框架体系，核心组件要点：
 
 1. 服务注册与发现：Eureka/Nacos/Consul，服务启动时注册地址，消费方通过服务名获取实例列表实现负载均衡调...
+- [中级] **[Agent] 12-Factor 原则第 2 条**
+  - 考点: Agent状态持久化, 可中断可恢复, 状态机建模
+  - 摘要: 12-Factor Agents 是将传统 12-Factor 应用方法论扩展到 AI Agent 系统的设计原则，用于指导构建可维护、可部署的生产级 Agent。第 2 条 Factor 强调：将 ...
 - [中级] **[Agent] 12-Factor方法论 第9条：最大化并行度**
   - 考点: 并发执行, 任务依赖, 资源利用率
   - 摘要: 1. 最大化并行度要求Agent在处理相互独立的任务时，应尽可能采用并发执行而非串行等待。
@@ -318,11 +321,11 @@
 
 ### 相关文章资源
 
-- [Your support agent still ships to the old address](https://dev.to/union_mate/your-support-agent-still-ships-to-the-old-address-28p5) (dev.to) - A customer writes in February: "Please ship my orders to 12 Elm Street, Leeds." 
-- [I Gave an AI Agent a Delete Button. Then I Attacked It.](https://dev.to/topunix/i-gave-an-ai-agent-a-delete-button-then-i-attacked-it-531e) (dev.to) - I maintain django-db-purge, an MCP server that lets an AI agent delete rows from
-- [A semantic layer defines revenue. It cannot tell which Q1 the user meant](https://dev.to/conorbronsdon/a-semantic-layer-defines-revenue-it-cannot-tell-which-q1-the-user-meant-2i0c) (dev.to) - A semantic layer fixes how metrics are calculated, and a context layer adds the 
-- [Give Your AI Agent a Spending Limit It Can't Talk Its Way Past](https://dev.to/binate_ai/give-your-ai-agent-a-spending-limit-it-cant-talk-its-way-past-35n) (dev.to) - Telling an AI agent "don't spend more than $50 without asking" in the prompt is 
-- [Hard Gates and Thresholds: How to Decide an AI Agent Change Is Ready to Ship](https://dev.to/alexsterling/hard-gates-and-thresholds-how-to-decide-an-ai-agent-change-is-ready-to-ship-29o7) (dev.to) - By Alex Sterling  Sooner or later someone on your team will want to change the i
+- [Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One](https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0) (dev.to) - For most of the project, the numbers made us happy. Our classifier could look at
+- [A decision agent must show its work](https://dev.to/mdshafiuddinshajib/a-decision-agent-must-show-its-work-47i6) (dev.to) - .NET decision agent architecture: clear inputs, a small tool set, proposals with
+- [Why Enterprise AI Agents Die in PoC: Shadow AI, JSON-Mask Fabrication, and Precondition Gates](https://dev.to/laetitiaperraut/why-enterprise-ai-agents-die-in-poc-shadow-ai-json-mask-fabrication-and-precondition-gates-511c) (dev.to) - From hospital Shadow ChatGPT and cloud MCP leaks to JSON-mask missing-parameter 
+- [A Reskin Is a Lie You Tell Your Users. Ship the New Architecture or Keep the Old Site Honest.](https://dev.to/jiahui-miao/a-reskin-is-a-lie-you-tell-your-users-ship-the-new-architecture-or-keep-the-old-site-honest-4mgd) (dev.to) - TL;DR: On 14 December we killed our website reskin plan outright. Not postponed 
+- [Engineering Emergent Horror — Part 2: Engineering Imperfect Knowledge](https://dev.to/peonix/engineering-emergent-horror-part-2-engineering-imperfect-knowledge-1o0p) (dev.to) - Part 2 of Engineering Emergent Horror, a series exploring autonomous AI agents, 
 
 ---
 
@@ -340,11 +343,11 @@
 
 ### 相关文章资源
 
-- [DungeonVault: Protecting the D&D Oracle with AlloyDB and MCP Toolbox](https://dev.to/gde/dungeonvault-protecting-the-dd-oracle-with-alloydb-and-mcp-toolbox-474j) (dev.to) - How to protect a Gemini on Vertex AI assistant against cross-player data leaks b
-- [Audit 312 Dependencies Across 9 Local Repos for CVEs & License Conflicts in 3.7s (Gemini + MCP)](https://dev.to/dongfutong/audit-312-dependencies-across-9-local-repos-for-cves-license-conflicts-in-37s-gemini-mcp-21eg) (dev.to) - Before shipping a commercial release across multiple polyglot repositories, depe
-- [What 46 Mac tasks showed about labels versus screenshots for agents](https://dev.to/rajgupta36/what-46-mac-tasks-showed-about-labels-versus-screenshots-for-agents-4e6p) (dev.to) - I make Keyway, the label-based tool measured here. Originally posted on keyway.r
-- [Agents don't need a chat box: building an open source agent desk](https://dev.to/trucehq/agents-dont-need-a-chat-box-building-an-open-source-agent-desk-3c77) (dev.to) - Agents are getting good at drafting a post, a reply or a change to a web page. T
-- [One MCP server in both the ChatGPT and Claude directories. What each review actually checked](https://dev.to/aitrainingpay/one-mcp-server-in-both-the-chatgpt-and-claude-directories-what-each-review-actually-checked-ing) (dev.to) - We run AI Training Pay, a site that reads the public job boards of 24 AI trainin
+- [Antigravity IDE, extensiones para editores principales y automatización de navegador](https://dev.to/hippo0913/antigravity-ide-extensiones-para-editores-principales-y-automatizacion-de-navegador-4kog) (dev.to) - Análisis de la interacción trimodal Tab/Inline/Agent en Antigravity IDE, la inte
+- [Raw API, Your Own MCP Server, or Theirs? Decide Who Pays](https://dev.to/the_tony_gilfillan/raw-api-your-own-mcp-server-or-theirs-decide-who-pays-2o90) (dev.to) - Calling an API directly, building an MCP server, or leaning on one someone else 
+- [How to let your AI coding agent test your web app in a real browser (Claude Code + Grok Build)](https://dev.to/defectly/how-to-let-your-ai-coding-agent-test-your-web-app-in-a-real-browser-claude-code-grok-build-2hp8) (dev.to) - Coding agents got a lot faster this year. On November 30, Cursor became Grok Bui
+- [you didn't skip sandboxing because of cost. you didn't know you could start for $0.](https://dev.to/bydhruvil/you-didnt-skip-sandboxing-because-of-cost-you-didnt-know-you-could-start-for-0-2c0b) (dev.to) - what runs for $0 in Claude Code and Cursor before you spend a cent on cloud micr
+- [How to add OAuth to a remote MCP server for Claude, ChatGPT and Gemini](https://dev.to/flatinbox/how-to-add-oauth-to-a-remote-mcp-server-for-claude-chatgpt-and-gemini-9b4) (dev.to) - For Claude, ChatGPT and Gemini to connect to your remote MCP server on their own
 
 ---
 
@@ -417,8 +420,9 @@
 
 ### 相关文章资源
 
+- [Building a Software Factory: Full Tutorial](https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd) (dev.to) - An AI software factory is a setup where several AI coding agents work through a 
+- [Building RAG with LangGraph: From Prototype to Production](https://dev.to/l_o_54c2eee843f12a844b051/building-rag-with-langgraph-from-prototype-to-production-2g0n) (dev.to) - Building RAG with LangGraph: From Prototype to Production   LangGraph makes it e
 - [I Built the Same AI Agent in LangGraph, CrewAI and Agno. A 30-Line Workflow Beat All Three.](https://dev.to/adityamangal98/i-built-the-same-ai-agent-in-langgraph-crewai-and-agno-a-30-line-workflow-beat-all-three-45kg) (dev.to) - 30 invoices, 5 builds, 2 local models. The agents missed the tax. The small mode
-- [[How-to] How to build a secure AI chatbot with LangChain and Node.js](https://dev.to/upsun/how-to-how-to-build-a-secure-ai-chatbot-with-langchain-and-nodejs-9ol) (dev.to) - We wrote a tutorial on building a chatbot that answers questions from documentat
 
 ---
 
@@ -472,6 +476,8 @@
 
 ### 相关文章资源
 
+- [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl) (dev.to) - The Well-Architected review skill found one hole in my read-only AI SRE on AWS. 
+- [The control loop gets a rewrite — streaming computer use, OS-style sandboxes, and the guardrail you pick for tool calls](https://dev.to/felipe0liveira/the-control-loop-gets-a-rewrite-streaming-computer-use-os-style-sandboxes-and-the-guardrail-you-2pf) (dev.to) - Streaming computer-use loops, an OS-kernel for agent safety, a real production p
 - [Your refusal counter is right, and still lying to you](https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2) (dev.to) - A guardrail that stops the wrong action and records it wrongly is worse than no 
 
 ---
