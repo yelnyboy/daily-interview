@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-16
+> 最后更新: 2026-12-17
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [How to Create Tenant Vector Collections for Isolated Document Search in B2B SaaS](https://dev.to/siegfriedfletcher5869/how-to-create-tenant-vector-collections-for-isolated-document-search-in-b2b-saas-340e) (dev.to) - A tenant collection is useful only when the boundary is enforced twice: the back
+- [OpenAI shuts down gpt-4o, gpt-4o-mini and gpt-4.1 on 14 January. Your AI agent may still write them.](https://dev.to/abheesht_builds/openai-shuts-down-gpt-4o-gpt-4o-mini-and-gpt-41-on-14-january-your-ai-agent-may-still-write-them-33j0) (dev.to) - About 870,000 GitHub files mention the dated GPT-4o and GPT-4.1 IDs that stop wo
+- [Build a Dify Docs Assistant for the GitHub Issues API](https://dev.to/buluo/build-a-dify-docs-assistant-for-the-github-issues-api-ji9) (dev.to) - Here's a bug you can ship with a passing HTTP check: fetch a repository's open i
 - [Cut MCP Server Token Overhead by 70–90% With a Drop-In Stdio Proxy](https://dev.to/itxashancode/cut-mcp-server-token-overhead-by-70-90-with-a-drop-in-stdio-proxy-2715) (dev.to) - If you run 4 to 6 MCP servers in Claude Code, Cursor, or Claude Desktop—like Git
 - [What a Skill CI Gate Can and Can't Prove](https://dev.to/spboyer/what-a-skill-ci-gate-can-and-cant-prove-43fl) (dev.to) - Your skills repository has a green CI badge. Does that mean an agent will choose
-- [The 8 Claude Code mods I'm using right now](https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5) (dev.to) - I have two 49-inch monitors stacked on top of each other and I still manage to r
-- [Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka) (dev.to) - Securing an MCP server with OAuth is an important step when an AI agent needs ac
-- [KYB 0.4.1 adds Qwen Code. Two upgrade checks from 0.4.0 still apply](https://dev.to/alex09x/kyb-041-adds-qwen-code-two-upgrade-checks-from-040-still-apply-3h81) (dev.to) - KYB gives coding agents a shared knowledge base kept in Git. Version 0.4.0 shipp
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [OpenAI Says GPT-6 Cyber Adapted an NGINX Exploit During Heavy-Load Tests](https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6) (dev.to) - OpenAI says GPT-6 Cyber adapted an exploit while it was running against an NGINX
-- [OpenAI Adds ChatGPT Sign-In for Enterprise Benchmarking, With Access Limited to Selected Users](https://dev.to/alifar/openai-adds-chatgpt-sign-in-for-enterprise-benchmarking-with-access-limited-to-selected-users-4h7e) (dev.to) - OpenAI has added a way for selected ChatGPT Enterprise users to sign in and comp
-- [An NLI Model Scored the Same Clause 0.999, Then 0.241. What Does That Tell Us About Evaluating LLM Answers?](https://dev.to/vedant_brahmbhatt_7be1822/an-nli-model-scored-the-same-clause-0999-then-0241-what-does-that-tell-us-about-evaluating-llm-18h3) (dev.to) - The numbers in the title come from an example someone contributed to BOOTH, a sm
-- [Name-and-Extend Fixed Most Parallel Helpers. The Last Two Needed a Receipt.](https://dev.to/aheadkit/name-and-extend-fixed-most-parallel-helpers-the-last-two-needed-a-receipt-3c5f) (dev.to) - "Two similar blocks are fine. Three is a pattern worth extracting."  That senten
-- [How Uncensored LLMs Are Made: Abliteration Explained With Code (and a Test of What It Breaks)](https://dev.to/marupxyyz01/how-uncensored-llms-are-made-abliteration-explained-with-code-and-a-test-of-what-it-breaks-1d5) (dev.to) - Many "uncensored" open-weight models on Hugging Face were never retrained. Someo
+- [Do not let a caller correction silently overwrite a verified field](https://dev.to/nevermiss_it/do-not-let-a-caller-correction-silently-overwrite-a-verified-field-lki) (dev.to) - Do not let a caller correction silently overwrite a verified field           ...
+- [GPT-6.3 Astra is out. What actually changes in your coding agent workflow?](https://dev.to/shipshapetools/gpt-63-astra-is-out-what-actually-changes-in-your-coding-agent-workflow-2kgp) (dev.to) - OpenAI released GPT-6.3 Astra on 11 December 2026 as the new flagship for ChatGP
+- [Cómo construí F1-Steward: un steward de F1 explicable (y por qué el benchmark real da 1/4)](https://dev.to/nol3/como-construi-f1-steward-un-steward-de-f1-explicable-y-por-que-el-benchmark-real-da-14-5835) (dev.to) - Este artículo es la versión para dev.to del caso de estudio publicado...
+- [OpenAI’s Skydive Lets ChatGPT Control Your PC – Speed Meets Security Risks](https://dev.to/madhavsharma99/openais-skydive-lets-chatgpt-control-your-pc-speed-meets-security-risks-521b) (dev.to) - OpenAI’s Skydive lets ChatGPT run commands on a user’s computer, but it also bri
+- [My AI cohost tells me when I miss a turn in GTA VI](https://dev.to/peter_newing_e0e7f60e3e49/my-ai-cohost-tells-me-when-i-miss-a-turn-in-gta-vi-386) (dev.to) - I stream GTA VI on Kick, and I gave the stream a cohost called Toby: a plush ora
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
-- [Why I Built a 256 MB Rust Delta Crawler for RAG (291 ms HTTP 304) Instead of Re-Scraping Everything with Playwright](https://dev.to/kanavra90/why-i-built-a-256-mb-rust-delta-crawler-for-rag-291-ms-http-304-instead-of-re-scraping-everything-185c) (dev.to) - Most RAG pipelines syncing documentation or marketing sites make the same expens
-- [How I Use Hybrid Search to Fix the Queries Vector Search Misses - By Gopi Gugan](https://dev.to/gopigugan/how-i-use-hybrid-search-to-fix-the-queries-vector-search-misses-by-gopi-gugan-1pe3) (dev.to) - I'm Gopi Gugan, a software engineer building AI features with Python, FastAPI, P
-- [Giving AI Your Own Knowledge: Embeddings, Vector Databases, RAG and Fine Tuning Explained](https://dev.to/rodgerslabs/giving-ai-your-own-knowledge-embeddings-vector-databases-rag-and-fine-tuning-explained-e6d) (dev.to) - How to give a language model your own documents: embeddings, vector databases, R
-- [A Visual Guide to Query-Aware Filtered Vector Search & Semantic Recall on AlloyDB Express & SCaNN](https://dev.to/gde/a-visual-guide-to-query-aware-filtered-vector-search-semantic-recall-on-alloydb-express-scann-f4p) (dev.to) - Bridging 3 Google Research breakthroughs (QBAT, Filtered Vector Search, and Sema
-- [Más allá del chatbot: un agente de soporte con Amazon Bedrock Agents, RAG en S3 Vectors y CloudFormation](https://dev.to/andres_dfx/mas-alla-del-chatbot-un-agente-de-soporte-con-amazon-bedrock-agents-rag-en-s3-vectors-y-1cjk) (dev.to) - El taller de AWS Community Day Colombia 2026: un agente con Amazon Bedrock Agent
+- [7 Lightweight MCP Memory Servers Without a Vector Database (2026 Comparison)](https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6) (dev.to) - Engram is the lightest local pick (one Go binary, FTS5), the official Memory Ser
+- [Connecting Live Polymarket/Kalshi Arbitrage & Store Review Intel to Claude, Cursor (MCP) and n8n](https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i) (dev.to) - Most market-intelligence scrapers spin up heavy headless Chromium containers, ea
+- [Every change is a commit: version control for what your AI knows](https://dev.to/headknothq/every-change-is-a-commit-version-control-for-what-your-ai-knows-4p0j) (dev.to) - When people worry about AI answers, they usually worry about made-up ones. In pr
+- [Graph Database vs Vector Database for AI in 2026: What Each Answers, Where Each Breaks, and When You Need Both](https://dev.to/kapilanspec/graph-database-vs-vector-database-for-ai-in-2026-what-each-answers-where-each-breaks-and-when-47lb) (dev.to) - A vector database answers 'what is similar to this?'. A graph database answers '
+- [Why RAG can cite the right firmware manual and still be wrong](https://dev.to/pezzullo/why-rag-can-cite-the-right-firmware-manual-and-still-be-wrong-48el) (dev.to) - A firmware table says X1*. The footnote excludes revision B. How to trace a miss
 
 ---
 
@@ -144,7 +144,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (44题)
+### 已积累题目 (45题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -315,17 +315,22 @@
 - [中级] **销售通话分析Agent的设计**
   - 考点: 流水线式任务编排, 工具调用设计, 长文本分块处理
   - 摘要: 销售通话分析Agent是一个典型的领域垂直型分析类Agent，设计要点如下：1) 整体架构：采用'流水线+工具调用'模式，包括音频转写（ASR工具）、说话人分离、结构化分析、报告生成四个阶段。2) 输...
+- [中级] **面向任务的Agent（Task-Oriented Agent）**
+  - 考点: 意图识别, 槽位填充, 对话状态跟踪
+  - 摘要: 面向任务的Agent是围绕完成特定用户目标而设计的智能体，典型代表是任务型对话系统（如订票、客服、日程管理）。其核心要点如下：
+
+1. 核心目标：理解用户意图（Intent Detection），并填...
 - [高级] **项目经理助理Agent的设计**
   - 考点: Plan-and-Execute模式, 工具集成, 记忆分层设计
   - 摘要: 设计要点：1）角色定位：负责需求分析、任务拆解（WBS）、进度跟踪、风险预警与会议纪要生成。2）核心模式：采用Plan-and-Execute模式，先制定项目计划再逐步执行；对关键决策引入Reflec...
 
 ### 相关文章资源
 
-- [Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One](https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0) (dev.to) - For most of the project, the numbers made us happy. Our classifier could look at
-- [A decision agent must show its work](https://dev.to/mdshafiuddinshajib/a-decision-agent-must-show-its-work-47i6) (dev.to) - .NET decision agent architecture: clear inputs, a small tool set, proposals with
-- [Why Enterprise AI Agents Die in PoC: Shadow AI, JSON-Mask Fabrication, and Precondition Gates](https://dev.to/laetitiaperraut/why-enterprise-ai-agents-die-in-poc-shadow-ai-json-mask-fabrication-and-precondition-gates-511c) (dev.to) - From hospital Shadow ChatGPT and cloud MCP leaks to JSON-mask missing-parameter 
-- [A Reskin Is a Lie You Tell Your Users. Ship the New Architecture or Keep the Old Site Honest.](https://dev.to/jiahui-miao/a-reskin-is-a-lie-you-tell-your-users-ship-the-new-architecture-or-keep-the-old-site-honest-4mgd) (dev.to) - TL;DR: On 14 December we killed our website reskin plan outright. Not postponed 
-- [Engineering Emergent Horror — Part 2: Engineering Imperfect Knowledge](https://dev.to/peonix/engineering-emergent-horror-part-2-engineering-imperfect-knowledge-1o0p) (dev.to) - Part 2 of Engineering Emergent Horror, a series exploring autonomous AI agents, 
+- [Your agent's memory is lying to it — I built a claim-level audit](https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j) (dev.to) - Disclosure first: this is my own project.           The pain   Agent memory does
+- [I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰](https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7) (dev.to) - A pixel-art dungeon, an autonomous AI agent, and a 30,000-token budget. How Sent
+- [A Strands Multi-Agent Loop on Bedrock AgentCore, With IAM Between Every Agent](https://dev.to/aws-builders/a-strands-multi-agent-loop-on-bedrock-agentcore-with-iam-between-every-agent-4m85) (dev.to) - Three Strands Agents A2A servers deployed to Amazon Bedrock AgentCore Runtime fr
+- [Building a Sovereign AI Agent Substrate: Durable Runs, Human Approvals & Zero-Bypass Governance](https://dev.to/gde/building-a-sovereign-ai-agent-substrate-durable-runs-human-approvals-zero-bypass-governance-1d1l) (dev.to) - What an AI Agent Substrate actually is, why bolting on heavyweight agent stacks 
+- [How to Let Claude or Cursor Post to Instagram, TikTok & YouTube via MCP (Without Building 10 OAuth Flows)](https://dev.to/ampost/how-to-let-claude-or-cursor-post-to-instagram-tiktok-youtube-via-mcp-without-building-10-oauth-1848) (dev.to) - If you have ever tried giving an AI agent (Claude Code, Cursor, Codex, or ChatGP
 
 ---
 
@@ -343,11 +348,11 @@
 
 ### 相关文章资源
 
+- [How I built a remote MCP server so restaurant owners can run their restaurant from their AI assistant](https://dev.to/klarr/how-i-built-a-remote-mcp-server-so-restaurant-owners-can-run-their-restaurant-from-their-ai-2lbn) (dev.to) - I spent about twenty years working in hospitality in Paris, mostly in luxury hot
+- [5 things I learned running an MCP server for thousands of users](https://dev.to/stasglebov/5-things-i-learned-running-an-mcp-server-for-thousands-of-users-jo0) (dev.to) - I build MoveMate, a gym workout app. It has a remote MCP server, so ChatGPT, Cla
+- [How we stopped Claude Code & Cursor from claiming 'Done' on stale tests (24-session Litestar 3.0 A/B benchmark)](https://dev.to/piotrwozn/how-we-stopped-claude-code-cursor-from-claiming-done-on-stale-tests-24-session-litestar-30-4m60) (dev.to) - Every developer who uses Claude Code, Codex CLI, or Cursor on real repositories 
+- [Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) (dev.to) - Will nobody use browsers anymore, with pieces of websites popping up inside our 
 - [Antigravity IDE, extensiones para editores principales y automatización de navegador](https://dev.to/hippo0913/antigravity-ide-extensiones-para-editores-principales-y-automatizacion-de-navegador-4kog) (dev.to) - Análisis de la interacción trimodal Tab/Inline/Agent en Antigravity IDE, la inte
-- [Raw API, Your Own MCP Server, or Theirs? Decide Who Pays](https://dev.to/the_tony_gilfillan/raw-api-your-own-mcp-server-or-theirs-decide-who-pays-2o90) (dev.to) - Calling an API directly, building an MCP server, or leaning on one someone else 
-- [How to let your AI coding agent test your web app in a real browser (Claude Code + Grok Build)](https://dev.to/defectly/how-to-let-your-ai-coding-agent-test-your-web-app-in-a-real-browser-claude-code-grok-build-2hp8) (dev.to) - Coding agents got a lot faster this year. On November 30, Cursor became Grok Bui
-- [you didn't skip sandboxing because of cost. you didn't know you could start for $0.](https://dev.to/bydhruvil/you-didnt-skip-sandboxing-because-of-cost-you-didnt-know-you-could-start-for-0-2c0b) (dev.to) - what runs for $0 in Claude Code and Cursor before you spend a cent on cloud micr
-- [How to add OAuth to a remote MCP server for Claude, ChatGPT and Gemini](https://dev.to/flatinbox/how-to-add-oauth-to-a-remote-mcp-server-for-claude-chatgpt-and-gemini-9b4) (dev.to) - For Claude, ChatGPT and Gemini to connect to your remote MCP server on their own
 
 ---
 
@@ -420,9 +425,11 @@
 
 ### 相关文章资源
 
+- [Building Production RAG with LangChain & LangGraph: From Prototype to Scale](https://dev.to/aidevtoolshq/building-production-rag-with-langchain-langgraph-from-prototype-to-scale-2973) (dev.to) - Building Production RAG with LangChain &amp; LangGraph: From Prototype to Scale 
+- [A Judge node for LangGraph.js: catch hallucinated claims before they ship](https://dev.to/debojit_writes/a-judge-node-for-langgraphjs-catch-hallucinated-claims-before-they-ship-257j) (dev.to) - An LLM writer node will cite sources it was never given. It will also state thin
+- [Building a LangSmith Managed Agent in Studio, without writing code](https://dev.to/abhirockzz/building-a-langsmith-managed-agent-in-studio-without-writing-code-5b49) (dev.to) - LangSmith Managed Agents is LangChain's way to run persistent agents: the runtim
 - [Building a Software Factory: Full Tutorial](https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd) (dev.to) - An AI software factory is a setup where several AI coding agents work through a 
 - [Building RAG with LangGraph: From Prototype to Production](https://dev.to/l_o_54c2eee843f12a844b051/building-rag-with-langgraph-from-prototype-to-production-2g0n) (dev.to) - Building RAG with LangGraph: From Prototype to Production   LangGraph makes it e
-- [I Built the Same AI Agent in LangGraph, CrewAI and Agno. A 30-Line Workflow Beat All Three.](https://dev.to/adityamangal98/i-built-the-same-ai-agent-in-langgraph-crewai-and-agno-a-30-line-workflow-beat-all-three-45kg) (dev.to) - 30 invoices, 5 builds, 2 local models. The agents missed the tax. The small mode
 
 ---
 
@@ -436,6 +443,11 @@
 - DAG Agents
 - 角色分配与任务编排
 - Agent间通信协议
+
+### 相关文章资源
+
+- [Claw-mas Improv Workshop](https://dev.to/dan52242644dan/claw-mas-improv-workshop-4ld2) (dev.to) - Project Title: Clawmas Improv Workshop Driven Main Focus: An inventive multi-age
+- [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid) (dev.to) - Evalsets for the researcher, judge and content builder of Google's multi-agent c
 
 ---
 
@@ -478,7 +490,6 @@
 
 - [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl) (dev.to) - The Well-Architected review skill found one hole in my read-only AI SRE on AWS. 
 - [The control loop gets a rewrite — streaming computer use, OS-style sandboxes, and the guardrail you pick for tool calls](https://dev.to/felipe0liveira/the-control-loop-gets-a-rewrite-streaming-computer-use-os-style-sandboxes-and-the-guardrail-you-2pf) (dev.to) - Streaming computer-use loops, an OS-kernel for agent safety, a real production p
-- [Your refusal counter is right, and still lying to you](https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2) (dev.to) - A guardrail that stops the wrong action and records it wrongly is worse than no 
 
 ---
 
