@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-17
+> 最后更新: 2026-12-18
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.](https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4) (dev.to) - 10,000 possible codes, 10 guesses, one ordinary MacBook webcam. Gemini got one r
 - [How to Create Tenant Vector Collections for Isolated Document Search in B2B SaaS](https://dev.to/siegfriedfletcher5869/how-to-create-tenant-vector-collections-for-isolated-document-search-in-b2b-saas-340e) (dev.to) - A tenant collection is useful only when the boundary is enforced twice: the back
 - [OpenAI shuts down gpt-4o, gpt-4o-mini and gpt-4.1 on 14 January. Your AI agent may still write them.](https://dev.to/abheesht_builds/openai-shuts-down-gpt-4o-gpt-4o-mini-and-gpt-41-on-14-january-your-ai-agent-may-still-write-them-33j0) (dev.to) - About 870,000 GitHub files mention the dated GPT-4o and GPT-4.1 IDs that stop wo
 - [Build a Dify Docs Assistant for the GitHub Issues API](https://dev.to/buluo/build-a-dify-docs-assistant-for-the-github-issues-api-ji9) (dev.to) - Here's a bug you can ship with a passing HTTP check: fetch a repository's open i
 - [Cut MCP Server Token Overhead by 70–90% With a Drop-In Stdio Proxy](https://dev.to/itxashancode/cut-mcp-server-token-overhead-by-70-90-with-a-drop-in-stdio-proxy-2715) (dev.to) - If you run 4 to 6 MCP servers in Claude Code, Cursor, or Claude Desktop—like Git
-- [What a Skill CI Gate Can and Can't Prove](https://dev.to/spboyer/what-a-skill-ci-gate-can-and-cant-prove-43fl) (dev.to) - Your skills repository has a green CI badge. Does that mean an agent will choose
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Do not let a caller correction silently overwrite a verified field](https://dev.to/nevermiss_it/do-not-let-a-caller-correction-silently-overwrite-a-verified-field-lki) (dev.to) - Do not let a caller correction silently overwrite a verified field           ...
-- [GPT-6.3 Astra is out. What actually changes in your coding agent workflow?](https://dev.to/shipshapetools/gpt-63-astra-is-out-what-actually-changes-in-your-coding-agent-workflow-2kgp) (dev.to) - OpenAI released GPT-6.3 Astra on 11 December 2026 as the new flagship for ChatGP
-- [Cómo construí F1-Steward: un steward de F1 explicable (y por qué el benchmark real da 1/4)](https://dev.to/nol3/como-construi-f1-steward-un-steward-de-f1-explicable-y-por-que-el-benchmark-real-da-14-5835) (dev.to) - Este artículo es la versión para dev.to del caso de estudio publicado...
-- [OpenAI’s Skydive Lets ChatGPT Control Your PC – Speed Meets Security Risks](https://dev.to/madhavsharma99/openais-skydive-lets-chatgpt-control-your-pc-speed-meets-security-risks-521b) (dev.to) - OpenAI’s Skydive lets ChatGPT run commands on a user’s computer, but it also bri
-- [My AI cohost tells me when I miss a turn in GTA VI](https://dev.to/peter_newing_e0e7f60e3e49/my-ai-cohost-tells-me-when-i-miss-a-turn-in-gta-vi-386) (dev.to) - I stream GTA VI on Kick, and I gave the stream a cohost called Toby: a plush ora
+- [Your 512-token RAG chunks aren't what you think: tokenizer, overlap and headings, measured](https://dev.to/dealerstealer/your-512-token-rag-chunks-arent-what-you-think-tokenizer-overlap-and-headings-measured-5fcp) (dev.to) - "512 tokens" is the most copied number in RAG tutorials. Set chunk_size=512, pic
+- [A 12-Line Conventions File Fixed Every Claude Coding Failure in My Experiment](https://dev.to/turman17/a-12-line-conventions-file-fixed-every-claude-coding-failure-in-my-experiment-n2a) (dev.to) - I gave Claude Sonnet the same one-line coding task five times. And five times it
+- [Autonomous remediation agents: what to check before they act](https://dev.to/arslan578/autonomous-remediation-agents-what-to-check-before-they-act-5b8f) (dev.to) - AWS detailed how Sevii runs autonomous cyber defence agents on Bedrock. Here is 
+- [Connect to IranRouter with the OpenAI SDK (Python and Node)](https://dev.to/iranrouter/connect-to-iranrouter-with-the-openai-sdk-python-and-node-km3) (dev.to) - IranRouter speaks the OpenAI API. If your code already uses the official OpenAI 
+- [I Gave 9 AI Models a Question With No Right Answer. They Did the Math, Then Picked B Anyway](https://dev.to/marupxyyz01/i-gave-9-ai-models-a-question-with-no-right-answer-they-did-the-math-then-picked-b-anyway-3lb9) (dev.to) - One question in MMLU-Pro, a popular AI benchmark, has no correct option. The ans
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
+- [I Said "Going Public Soon." Sixteen Months Later, RAGFuse Is on PyPI](https://dev.to/amansinghrajput/i-said-going-public-soon-sixteen-months-later-ragfuse-is-on-pypi-461i) (dev.to) - A small open-source RAG toolkit, finally shipped. What it does, what finishing i
+- [When plain vector search beat the LLM smarts](https://dev.to/amthia44/when-plain-vector-search-beat-the-llm-smarts-1656) (dev.to) - I set out to make my RAG retriever smarter with LLM query rewrites and metadata 
+- [Three releases in one day, and the main feature in each was written by someone else](https://dev.to/ahmed_manai/three-releases-in-one-day-and-the-main-feature-in-each-was-written-by-someone-else-cld) (dev.to) - Today I released three versions of docs-rag-mcp, and the main feature in each on
+- [Why our cross-language RAG needed the reranker, and how we made it 7.7x faster](https://dev.to/moudnova/why-our-cross-language-rag-needed-the-reranker-and-how-we-made-it-77x-faster-4379) (dev.to) - Ask a support assistant a question in Arabic about a manual written in English, 
 - [7 Lightweight MCP Memory Servers Without a Vector Database (2026 Comparison)](https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6) (dev.to) - Engram is the lightest local pick (one Go binary, FTS5), the official Memory Ser
-- [Connecting Live Polymarket/Kalshi Arbitrage & Store Review Intel to Claude, Cursor (MCP) and n8n](https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i) (dev.to) - Most market-intelligence scrapers spin up heavy headless Chromium containers, ea
-- [Every change is a commit: version control for what your AI knows](https://dev.to/headknothq/every-change-is-a-commit-version-control-for-what-your-ai-knows-4p0j) (dev.to) - When people worry about AI answers, they usually worry about made-up ones. In pr
-- [Graph Database vs Vector Database for AI in 2026: What Each Answers, Where Each Breaks, and When You Need Both](https://dev.to/kapilanspec/graph-database-vs-vector-database-for-ai-in-2026-what-each-answers-where-each-breaks-and-when-47lb) (dev.to) - A vector database answers 'what is similar to this?'. A graph database answers '
-- [Why RAG can cite the right firmware manual and still be wrong](https://dev.to/pezzullo/why-rag-can-cite-the-right-firmware-manual-and-still-be-wrong-48el) (dev.to) - A firmware table says X1*. The footnote excludes revision B. How to trace a miss
 
 ---
 
@@ -326,11 +326,11 @@
 
 ### 相关文章资源
 
-- [Your agent's memory is lying to it — I built a claim-level audit](https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j) (dev.to) - Disclosure first: this is my own project.           The pain   Agent memory does
-- [I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰](https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7) (dev.to) - A pixel-art dungeon, an autonomous AI agent, and a 30,000-token budget. How Sent
-- [A Strands Multi-Agent Loop on Bedrock AgentCore, With IAM Between Every Agent](https://dev.to/aws-builders/a-strands-multi-agent-loop-on-bedrock-agentcore-with-iam-between-every-agent-4m85) (dev.to) - Three Strands Agents A2A servers deployed to Amazon Bedrock AgentCore Runtime fr
-- [Building a Sovereign AI Agent Substrate: Durable Runs, Human Approvals & Zero-Bypass Governance](https://dev.to/gde/building-a-sovereign-ai-agent-substrate-durable-runs-human-approvals-zero-bypass-governance-1d1l) (dev.to) - What an AI Agent Substrate actually is, why bolting on heavyweight agent stacks 
-- [How to Let Claude or Cursor Post to Instagram, TikTok & YouTube via MCP (Without Building 10 OAuth Flows)](https://dev.to/ampost/how-to-let-claude-or-cursor-post-to-instagram-tiktok-youtube-via-mcp-without-building-10-oauth-1848) (dev.to) - If you have ever tried giving an AI agent (Claude Code, Cursor, Codex, or ChatGP
+- [What should an AI agent do after it crashes halfway through sending an email?](https://dev.to/srijithunni7182/what-should-an-ai-agent-do-after-it-crashes-halfway-through-sending-an-email-2h74) (dev.to) - Imagine you've asked a helper to email your whole team: "Tomorrow's meeting move
+- [I built a team of AI agents. The bottleneck was me.](https://dev.to/jonatas_pereira/i-built-a-team-of-ai-agents-the-bottleneck-was-me-e67) (dev.to) - Eight weeks of building my own products with a team of agents: what broke, what 
+- [How I Run 17 Hermes Agents for Two Companies: Setup, Costs and Rules](https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd) (dev.to) - Short version: I run 17 Hermes agents in two teams: 9 for my own software compan
+- [Ateve Is Search Built for AI Agents: $5 per 1,000 Searches, 2,000 Free Requests a Day, and the Exa Math](https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8) (dev.to) - Ateve launched on Product Hunt on December 17, 2026 with a tagline aimed straigh
+- [Your AI agent has too much access](https://dev.to/wendelas/your-ai-agent-has-too-much-access-1gck) (dev.to) - Most conversations about agent security start with the model: can it be tricked,
 
 ---
 
@@ -348,11 +348,11 @@
 
 ### 相关文章资源
 
-- [How I built a remote MCP server so restaurant owners can run their restaurant from their AI assistant](https://dev.to/klarr/how-i-built-a-remote-mcp-server-so-restaurant-owners-can-run-their-restaurant-from-their-ai-2lbn) (dev.to) - I spent about twenty years working in hospitality in Paris, mostly in luxury hot
-- [5 things I learned running an MCP server for thousands of users](https://dev.to/stasglebov/5-things-i-learned-running-an-mcp-server-for-thousands-of-users-jo0) (dev.to) - I build MoveMate, a gym workout app. It has a remote MCP server, so ChatGPT, Cla
-- [How we stopped Claude Code & Cursor from claiming 'Done' on stale tests (24-session Litestar 3.0 A/B benchmark)](https://dev.to/piotrwozn/how-we-stopped-claude-code-cursor-from-claiming-done-on-stale-tests-24-session-litestar-30-4m60) (dev.to) - Every developer who uses Claude Code, Codex CLI, or Cursor on real repositories 
-- [Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) (dev.to) - Will nobody use browsers anymore, with pieces of websites popping up inside our 
-- [Antigravity IDE, extensiones para editores principales y automatización de navegador](https://dev.to/hippo0913/antigravity-ide-extensiones-para-editores-principales-y-automatizacion-de-navegador-4kog) (dev.to) - Análisis de la interacción trimodal Tab/Inline/Agent en Antigravity IDE, la inte
+- [MCP server TypeScript tutorial: build one with SDK v2](https://dev.to/duong_vu_849ad2e23c665cff/mcp-server-typescript-tutorial-build-one-with-sdk-v2-28bj) (dev.to) - Build an MCP server in TypeScript with @modelcontextprotocol/server 2.5: registe
+- [Ctrl+Z is not enough: building checkpoints for AI edits in the Godot editor](https://dev.to/y1uda/ctrlz-is-not-enough-building-checkpoints-for-ai-edits-in-the-godot-editor-3ibk) (dev.to) - I make and sell Godot MCP Pro, an MCP server and editor plugin that lets AI assi
+- [Why we stopped attaching chrome.debugger on every turn](https://dev.to/joenayer/why-we-stopped-attaching-chromedebugger-on-every-turn-2j3e) (dev.to) - Most browser automation MCP servers either launch a fresh headless Chromium inst
+- [How I taught Claude to draw: an MCP bridge to the OpenAI Codex desktop app](https://dev.to/x0doit/how-i-taught-claude-to-draw-an-mcp-bridge-to-the-openai-codex-desktop-app-276e) (dev.to) - Claude Code is my daily driver, but every time a task needed a picture (an icon,
+- [I Gave My AI the Keys to My Real Chrome Browser](https://dev.to/sebastien_paviot_f5f17d74/i-gave-my-ai-the-keys-to-my-real-chrome-browser-ig4) (dev.to) - Cover image generated with Google Gemini.  Last Sunday I typed three sentences i
 
 ---
 
@@ -425,11 +425,11 @@
 
 ### 相关文章资源
 
+- [How to Create Investment Research Agent in Langchain](https://dev.to/devnamipress/how-to-create-investment-research-agent-in-langchain-4ieg) (dev.to) - I have been making some agent demos using Langchain for some time. I have mostly
+- [I rebuilt my agent's cold path the way a commenter suggested. It saved under a second, and I'm keeping it](https://dev.to/thomasmetz/i-rebuilt-my-agents-cold-path-the-way-a-commenter-suggested-it-saved-under-a-second-and-im-1i30) (dev.to) - In my last post a LangGraph agent kept 9.5 million taxi rows in a paused sandbox
+- [B2B People Search & Verified Work Emails in Python AI Agents: LangChain, CrewAI, OpenAI Agents SDK & x402](https://dev.to/peoplesearchim/b2b-people-search-verified-work-emails-in-python-ai-agents-langchain-crewai-openai-agents-sdk-4o0p) (dev.to) - Compare 4 runnable patterns for wiring B2B people search, live-verified work ema
+- [Why does my LangGraph agent keep looping? 6 checks before you change the prompt](https://dev.to/enigma_spark_8fb2db6af263/why-does-my-langgraph-agent-keep-looping-6-checks-before-you-change-the-prompt-602) (dev.to) - An agent that calls the same tool again and again is one of the most common prob
 - [Building Production RAG with LangChain & LangGraph: From Prototype to Scale](https://dev.to/aidevtoolshq/building-production-rag-with-langchain-langgraph-from-prototype-to-scale-2973) (dev.to) - Building Production RAG with LangChain &amp; LangGraph: From Prototype to Scale 
-- [A Judge node for LangGraph.js: catch hallucinated claims before they ship](https://dev.to/debojit_writes/a-judge-node-for-langgraphjs-catch-hallucinated-claims-before-they-ship-257j) (dev.to) - An LLM writer node will cite sources it was never given. It will also state thin
-- [Building a LangSmith Managed Agent in Studio, without writing code](https://dev.to/abhirockzz/building-a-langsmith-managed-agent-in-studio-without-writing-code-5b49) (dev.to) - LangSmith Managed Agents is LangChain's way to run persistent agents: the runtim
-- [Building a Software Factory: Full Tutorial](https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd) (dev.to) - An AI software factory is a setup where several AI coding agents work through a 
-- [Building RAG with LangGraph: From Prototype to Production](https://dev.to/l_o_54c2eee843f12a844b051/building-rag-with-langgraph-from-prototype-to-production-2g0n) (dev.to) - Building RAG with LangGraph: From Prototype to Production   LangGraph makes it e
 
 ---
 
@@ -488,6 +488,7 @@
 
 ### 相关文章资源
 
+- [Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell](https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134) (dev.to) - An OpenClaw agent checks a Google Cloud project against plain-English rules and 
 - [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl) (dev.to) - The Well-Architected review skill found one hole in my read-only AI SRE on AWS. 
 - [The control loop gets a rewrite — streaming computer use, OS-style sandboxes, and the guardrail you pick for tool calls](https://dev.to/felipe0liveira/the-control-loop-gets-a-rewrite-streaming-computer-use-os-style-sandboxes-and-the-guardrail-you-2pf) (dev.to) - Streaming computer-use loops, an OS-kernel for agent safety, a real production p
 
