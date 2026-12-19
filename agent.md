@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-18
+> 最后更新: 2026-12-19
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Building agent-fence-mcp: A Zero-Dependency Git Skill-Freshness & Runtime Egress Gate in Python](https://dev.to/jpaquay/building-agent-fence-mcp-a-zero-dependency-git-skill-freshness-runtime-egress-gate-in-python-8p8) (dev.to) - Builder Companion · Full technical build-up for Runbooks Rot, and So Do Agent Sk
+- [The agentic coding ADE bubble](https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0) (dev.to) - Over 2,400 worktree wrappers landed on GitHub in twelve months. Almost all of th
 - [GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.](https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4) (dev.to) - 10,000 possible codes, 10 guesses, one ordinary MacBook webcam. Gemini got one r
 - [How to Create Tenant Vector Collections for Isolated Document Search in B2B SaaS](https://dev.to/siegfriedfletcher5869/how-to-create-tenant-vector-collections-for-isolated-document-search-in-b2b-saas-340e) (dev.to) - A tenant collection is useful only when the boundary is enforced twice: the back
 - [OpenAI shuts down gpt-4o, gpt-4o-mini and gpt-4.1 on 14 January. Your AI agent may still write them.](https://dev.to/abheesht_builds/openai-shuts-down-gpt-4o-gpt-4o-mini-and-gpt-41-on-14-january-your-ai-agent-may-still-write-them-33j0) (dev.to) - About 870,000 GitHub files mention the dated GPT-4o and GPT-4.1 IDs that stop wo
-- [Build a Dify Docs Assistant for the GitHub Issues API](https://dev.to/buluo/build-a-dify-docs-assistant-for-the-github-issues-api-ji9) (dev.to) - Here's a bug you can ship with a passing HTTP check: fetch a repository's open i
-- [Cut MCP Server Token Overhead by 70–90% With a Drop-In Stdio Proxy](https://dev.to/itxashancode/cut-mcp-server-token-overhead-by-70-90-with-a-drop-in-stdio-proxy-2715) (dev.to) - If you run 4 to 6 MCP servers in Claude Code, Cursor, or Claude Desktop—like Git
 
 ---
 
@@ -93,11 +93,11 @@
 
 ### 相关文章资源
 
-- [Your 512-token RAG chunks aren't what you think: tokenizer, overlap and headings, measured](https://dev.to/dealerstealer/your-512-token-rag-chunks-arent-what-you-think-tokenizer-overlap-and-headings-measured-5fcp) (dev.to) - "512 tokens" is the most copied number in RAG tutorials. Set chunk_size=512, pic
-- [A 12-Line Conventions File Fixed Every Claude Coding Failure in My Experiment](https://dev.to/turman17/a-12-line-conventions-file-fixed-every-claude-coding-failure-in-my-experiment-n2a) (dev.to) - I gave Claude Sonnet the same one-line coding task five times. And five times it
-- [Autonomous remediation agents: what to check before they act](https://dev.to/arslan578/autonomous-remediation-agents-what-to-check-before-they-act-5b8f) (dev.to) - AWS detailed how Sevii runs autonomous cyber defence agents on Bedrock. Here is 
-- [Connect to IranRouter with the OpenAI SDK (Python and Node)](https://dev.to/iranrouter/connect-to-iranrouter-with-the-openai-sdk-python-and-node-km3) (dev.to) - IranRouter speaks the OpenAI API. If your code already uses the official OpenAI 
-- [I Gave 9 AI Models a Question With No Right Answer. They Did the Math, Then Picked B Anyway](https://dev.to/marupxyyz01/i-gave-9-ai-models-a-question-with-no-right-answer-they-did-the-math-then-picked-b-anyway-3lb9) (dev.to) - One question in MMLU-Pro, a popular AI benchmark, has no correct option. The ans
+- [Most agents fall apart on long, complex work](https://dev.to/argentic/most-agents-fall-apart-on-long-complex-work-9jd) (dev.to) - LangChain advertises Deep Agents with this line: "Most agents fall apart on long
+- [I Cut My Agent's Estimated Token Usage by 99.6% With One Tool — Traced in Sentry](https://dev.to/skydrop_d1e97707c87135345/i-cut-my-agents-estimated-token-usage-by-996-with-one-tool-traced-in-sentry-396g) (dev.to) - My bounty-screener agent reads bounty pages and returns a verdict on each one. I
+- [I've run 19 judged evaluations of the AI that answers questions about my resume. Here's what they caught.](https://dev.to/andrewavery7/ive-run-19-judged-evaluations-of-the-ai-that-answers-questions-about-my-resume-heres-what-they-59e0) (dev.to) - What 19 published evaluation runs caught in the AI that answers recruiters' ques
+- [I built htop for LLM inference](https://dev.to/saoudi_hela/i-built-htop-for-llm-inference-1g48) (dev.to) - I built htop for LLM inference. Here's what I learned.   I've been working on LL
+- [Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans](https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf) (dev.to) - Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0
 
 ---
 
@@ -121,11 +121,11 @@
 
 ### 相关文章资源
 
-- [I Said "Going Public Soon." Sixteen Months Later, RAGFuse Is on PyPI](https://dev.to/amansinghrajput/i-said-going-public-soon-sixteen-months-later-ragfuse-is-on-pypi-461i) (dev.to) - A small open-source RAG toolkit, finally shipped. What it does, what finishing i
-- [When plain vector search beat the LLM smarts](https://dev.to/amthia44/when-plain-vector-search-beat-the-llm-smarts-1656) (dev.to) - I set out to make my RAG retriever smarter with LLM query rewrites and metadata 
-- [Three releases in one day, and the main feature in each was written by someone else](https://dev.to/ahmed_manai/three-releases-in-one-day-and-the-main-feature-in-each-was-written-by-someone-else-cld) (dev.to) - Today I released three versions of docs-rag-mcp, and the main feature in each on
-- [Why our cross-language RAG needed the reranker, and how we made it 7.7x faster](https://dev.to/moudnova/why-our-cross-language-rag-needed-the-reranker-and-how-we-made-it-77x-faster-4379) (dev.to) - Ask a support assistant a question in Arabic about a manual written in English, 
-- [7 Lightweight MCP Memory Servers Without a Vector Database (2026 Comparison)](https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6) (dev.to) - Engram is the lightest local pick (one Go binary, FTS5), the official Memory Ser
+- [Your AI Judge Can Tell Who Wrote It. Hiding the Name Doesn't Help.](https://dev.to/deavgprime/your-ai-judge-can-tell-who-wrote-it-hiding-the-name-doesnt-help-m4j) (dev.to) - Two paragraphs, written by the same model, from the same prompt. One of them is 
+- [The path to AI FDE #58: Query rewriting and multi-query](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-58-query-rewriting-and-multi-query-59g) (dev.to) - Rewrite the question, expand it, ask it three ways, split it, resolve 'they'. I 
+- [The path to AI FDE #57: Metadata, filters, versions and citation granularity](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-57-metadata-filters-versions-and-citation-granularity-3ep1) (dev.to) - The old handbook said Friday. Search picked it. Metadata, filters, versions and 
+- [The path to AI FDE #56: Chunking strategies, deeper](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-56-chunking-strategies-deeper-36gf) (dev.to) - Fixed-size, recursive, headings, semantic and parent-child, on the same handbook
+- [The path to AI FDE #55: Reranking: a second, smarter look](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594) (dev.to) - Fast search finds the candidates; a slower model reads each one next to the ques
 
 ---
 
@@ -144,7 +144,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (45题)
+### 已积累题目 (46题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -193,6 +193,11 @@
   - 摘要: Agentic Design Patterns是构建AI Agent时常用的架构模式，主要包括以下四种核心模式：
 
 1. 反思模式（Reflection）：Agent在生成输出后自我审查和修正。例如先...
+- [高级] **Agent设计模式实战：ShopGenie 购物助手项目解析**
+  - 考点: ReAct模式, 工具调用与Function Calling, 规划-执行-重规划
+  - 摘要: ShopGenie 是一个典型的电商购物 Agent 项目，其设计综合运用了多种 Agent 设计模式，是面试中考察 Agent 架构能力的常见案例。
+
+1. ReAct 模式：核心循环为 Reaso...
 - [初级] **AI Agent 入门介绍**
   - 考点: Agent定义与核心循环, LLM+工具+记忆+规划, Agent与Chatbot区别
   - 摘要: AI Agent（智能体）是能够感知环境、自主决策并采取行动以达成目标的系统。核心要点如下：
@@ -326,11 +331,11 @@
 
 ### 相关文章资源
 
-- [What should an AI agent do after it crashes halfway through sending an email?](https://dev.to/srijithunni7182/what-should-an-ai-agent-do-after-it-crashes-halfway-through-sending-an-email-2h74) (dev.to) - Imagine you've asked a helper to email your whole team: "Tomorrow's meeting move
-- [I built a team of AI agents. The bottleneck was me.](https://dev.to/jonatas_pereira/i-built-a-team-of-ai-agents-the-bottleneck-was-me-e67) (dev.to) - Eight weeks of building my own products with a team of agents: what broke, what 
-- [How I Run 17 Hermes Agents for Two Companies: Setup, Costs and Rules](https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd) (dev.to) - Short version: I run 17 Hermes agents in two teams: 9 for my own software compan
-- [Ateve Is Search Built for AI Agents: $5 per 1,000 Searches, 2,000 Free Requests a Day, and the Exa Math](https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8) (dev.to) - Ateve launched on Product Hunt on December 17, 2026 with a tagline aimed straigh
-- [Your AI agent has too much access](https://dev.to/wendelas/your-ai-agent-has-too-much-access-1gck) (dev.to) - Most conversations about agent security start with the model: can it be tricked,
+- [What a one-cent note saves an agent: four cases, measured on 2026-12-16](https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2) (dev.to) - We timed an agent on four real tasks, once with the open web and once with a sho
+- [Give Your AI Agent a Budget for Being Wrong](https://dev.to/numbpill3d/give-your-ai-agent-a-budget-for-being-wrong-1j04) (dev.to) - The inconvenient mathematics of artificial employees, and why the most economica
+- [My price agent had 0 errors while two languages showed stale prices. Sentry showed where stale truth entered.](https://dev.to/7amed3li/my-price-agent-had-0-errors-while-two-languages-showed-stale-prices-sentry-showed-where-stale-5hn2) (dev.to) - This is a submission for the Sentry Challenge   What I built    Code:...
+- [AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told](https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430) (dev.to) - By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No
+- [Following an AI agent through the OpenTelemetry and Jaeger docs](https://dev.to/aws-builders/following-an-ai-agent-through-the-opentelemetry-and-jaeger-docs-590d) (dev.to) - Recently, while working with an AI agent on the OpenTelemetry documentation, I n
 
 ---
 
@@ -348,11 +353,11 @@
 
 ### 相关文章资源
 
-- [MCP server TypeScript tutorial: build one with SDK v2](https://dev.to/duong_vu_849ad2e23c665cff/mcp-server-typescript-tutorial-build-one-with-sdk-v2-28bj) (dev.to) - Build an MCP server in TypeScript with @modelcontextprotocol/server 2.5: registe
-- [Ctrl+Z is not enough: building checkpoints for AI edits in the Godot editor](https://dev.to/y1uda/ctrlz-is-not-enough-building-checkpoints-for-ai-edits-in-the-godot-editor-3ibk) (dev.to) - I make and sell Godot MCP Pro, an MCP server and editor plugin that lets AI assi
-- [Why we stopped attaching chrome.debugger on every turn](https://dev.to/joenayer/why-we-stopped-attaching-chromedebugger-on-every-turn-2j3e) (dev.to) - Most browser automation MCP servers either launch a fresh headless Chromium inst
-- [How I taught Claude to draw: an MCP bridge to the OpenAI Codex desktop app](https://dev.to/x0doit/how-i-taught-claude-to-draw-an-mcp-bridge-to-the-openai-codex-desktop-app-276e) (dev.to) - Claude Code is my daily driver, but every time a task needed a picture (an icon,
-- [I Gave My AI the Keys to My Real Chrome Browser](https://dev.to/sebastien_paviot_f5f17d74/i-gave-my-ai-the-keys-to-my-real-chrome-browser-ig4) (dev.to) - Cover image generated with Google Gemini.  Last Sunday I typed three sentences i
+- [Benchmarking AI Training Data Costs Programmatically: Querying 1,791 Sourced Rates via MCP and Python](https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p) (dev.to) - How AI lab data teams and ML engineers benchmark commercial video, speech, code,
+- [Before you connect an MCP server, try a static review of its configuration](https://dev.to/jakeybakeypants/before-you-connect-an-mcp-server-try-a-static-review-of-its-configuration-18i9) (dev.to) - An MCP configuration can describe a command and arguments that will eventually r
+- [Recording product demos without editing a single number](https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak) (dev.to) - I'm the founder of DIVID.AI, so this is about our own product.  DIVID Planner ma
+- [How to Fix "spawn npx ENOENT" & Error -32000 in Claude Desktop and Cursor MCP Servers](https://dev.to/abhinavm945/how-to-fix-spawn-npx-enoent-error-32000-in-claude-desktop-and-cursor-mcp-servers-54nj) (dev.to) - If you have tried wiring a stdio Model Context Protocol (MCP) server into Claude
+- [1 in 5 MCP Registry entries installs an older version than the newest release](https://dev.to/jackhole/1-in-5-mcp-registry-entries-installs-an-older-version-than-the-newest-release-o9c) (dev.to) - When an MCP client installs a server from the official MCP Registry, it gets the
 
 ---
 
@@ -425,11 +430,11 @@
 
 ### 相关文章资源
 
+- [Blocking Prompt Injection in a LangChain Agent in 90 Seconds](https://dev.to/humanbound_ai/blocking-prompt-injection-in-a-langchain-agent-in-90-seconds-4015) (dev.to) - Prompt injection does not only arrive in the user's message. It arrives in tool 
 - [How to Create Investment Research Agent in Langchain](https://dev.to/devnamipress/how-to-create-investment-research-agent-in-langchain-4ieg) (dev.to) - I have been making some agent demos using Langchain for some time. I have mostly
 - [I rebuilt my agent's cold path the way a commenter suggested. It saved under a second, and I'm keeping it](https://dev.to/thomasmetz/i-rebuilt-my-agents-cold-path-the-way-a-commenter-suggested-it-saved-under-a-second-and-im-1i30) (dev.to) - In my last post a LangGraph agent kept 9.5 million taxi rows in a paused sandbox
 - [B2B People Search & Verified Work Emails in Python AI Agents: LangChain, CrewAI, OpenAI Agents SDK & x402](https://dev.to/peoplesearchim/b2b-people-search-verified-work-emails-in-python-ai-agents-langchain-crewai-openai-agents-sdk-4o0p) (dev.to) - Compare 4 runnable patterns for wiring B2B people search, live-verified work ema
 - [Why does my LangGraph agent keep looping? 6 checks before you change the prompt](https://dev.to/enigma_spark_8fb2db6af263/why-does-my-langgraph-agent-keep-looping-6-checks-before-you-change-the-prompt-602) (dev.to) - An agent that calls the same tool again and again is one of the most common prob
-- [Building Production RAG with LangChain & LangGraph: From Prototype to Scale](https://dev.to/aidevtoolshq/building-production-rag-with-langchain-langgraph-from-prototype-to-scale-2973) (dev.to) - Building Production RAG with LangChain &amp; LangGraph: From Prototype to Scale 
 
 ---
 
@@ -490,7 +495,6 @@
 
 - [Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell](https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134) (dev.to) - An OpenClaw agent checks a Google Cloud project against plain-English rules and 
 - [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl) (dev.to) - The Well-Architected review skill found one hole in my read-only AI SRE on AWS. 
-- [The control loop gets a rewrite — streaming computer use, OS-style sandboxes, and the guardrail you pick for tool calls](https://dev.to/felipe0liveira/the-control-loop-gets-a-rewrite-streaming-computer-use-os-style-sandboxes-and-the-guardrail-you-2pf) (dev.to) - Streaming computer-use loops, an OS-kernel for agent safety, a real production p
 
 ---
 
