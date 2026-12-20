@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-19
+> 最后更新: 2026-12-20
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [OpenAI Shut Down Its Evals Platform and Prompt Objects on Nov 30. Keep Both in Git](https://dev.to/gabrielanhaia/openai-shut-down-its-evals-platform-and-prompt-objects-on-nov-30-keep-both-in-git-14dj) (dev.to) - OpenAI's Evals platform and /v1/prompts went dark on Nov 30, 2026. Rebuild both 
 - [Building agent-fence-mcp: A Zero-Dependency Git Skill-Freshness & Runtime Egress Gate in Python](https://dev.to/jpaquay/building-agent-fence-mcp-a-zero-dependency-git-skill-freshness-runtime-egress-gate-in-python-8p8) (dev.to) - Builder Companion · Full technical build-up for Runbooks Rot, and So Do Agent Sk
 - [The agentic coding ADE bubble](https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0) (dev.to) - Over 2,400 worktree wrappers landed on GitHub in twelve months. Almost all of th
 - [GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.](https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4) (dev.to) - 10,000 possible codes, 10 guesses, one ordinary MacBook webcam. Gemini got one r
 - [How to Create Tenant Vector Collections for Isolated Document Search in B2B SaaS](https://dev.to/siegfriedfletcher5869/how-to-create-tenant-vector-collections-for-isolated-document-search-in-b2b-saas-340e) (dev.to) - A tenant collection is useful only when the boundary is enforced twice: the back
-- [OpenAI shuts down gpt-4o, gpt-4o-mini and gpt-4.1 on 14 January. Your AI agent may still write them.](https://dev.to/abheesht_builds/openai-shuts-down-gpt-4o-gpt-4o-mini-and-gpt-41-on-14-january-your-ai-agent-may-still-write-them-33j0) (dev.to) - About 870,000 GitHub files mention the dated GPT-4o and GPT-4.1 IDs that stop wo
 
 ---
 
@@ -87,17 +87,16 @@
   - 摘要: 上下文工程是提示词工程的进化版，指系统性地管理进入 LLM 上下文窗口的所有信息，是构建可靠 Agent 的核心技能。核心要点：
 1. 上下文窗口是稀缺资源：LLM 的注意力有限且存在“迷失在中间”问...
 - [高级] **分布式系统面试连环炮**
-  - 考点: CAP与BASE, 分布式事务, 分布式锁
-  - 摘要: 分布式系统连环炮通常按一条主线层层深入，需分点掌握核心概念：
-1. CAP 理论：一致性、可用性、分区容错三选二；网络分区不可避免，实际是在 CP 与 AP 间权衡，BASE 理论是 AP 的工程化延...
+  - 考点: CAP与BASE理论, 分布式锁实现, 分布式事务方案
+  - 摘要: 分布式系统面试通常按以下连环追问链展开：1. CAP理论：分布式系统在一致性、可用性、分区容错性三者中最多同时满足两个，网络分区不可避免，实际是在CP与AP间权衡。2. BASE理论：基本可用、软状态...
 
 ### 相关文章资源
 
-- [Most agents fall apart on long, complex work](https://dev.to/argentic/most-agents-fall-apart-on-long-complex-work-9jd) (dev.to) - LangChain advertises Deep Agents with this line: "Most agents fall apart on long
-- [I Cut My Agent's Estimated Token Usage by 99.6% With One Tool — Traced in Sentry](https://dev.to/skydrop_d1e97707c87135345/i-cut-my-agents-estimated-token-usage-by-996-with-one-tool-traced-in-sentry-396g) (dev.to) - My bounty-screener agent reads bounty pages and returns a verdict on each one. I
-- [I've run 19 judged evaluations of the AI that answers questions about my resume. Here's what they caught.](https://dev.to/andrewavery7/ive-run-19-judged-evaluations-of-the-ai-that-answers-questions-about-my-resume-heres-what-they-59e0) (dev.to) - What 19 published evaluation runs caught in the AI that answers recruiters' ques
-- [I built htop for LLM inference](https://dev.to/saoudi_hela/i-built-htop-for-llm-inference-1g48) (dev.to) - I built htop for LLM inference. Here's what I learned.   I've been working on LL
-- [Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans](https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf) (dev.to) - Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0
+- [Your Model Obeyed All 1,000 Injections. The Screen Caught 850, the Guard Denied 680 of 680 Tool Calls, and 24 Still Leaked.](https://dev.to/yuya_ai_lab/your-model-obeyed-all-1000-injections-the-screen-caught-850-the-guard-denied-680-of-680-tool-2a21) (dev.to) - A deterministic harness with a 100%-compliant model: 1,000 payloads in 10 famili
+- [How to Connect Claude Code, Cursor, or Codex to Live Crypto, DEX & Prediction Market Data in 30 Seconds (Keyless MCP)](https://dev.to/openapihub_dev/how-to-connect-claude-code-cursor-or-codex-to-live-crypto-dex-prediction-market-data-in-30-3n6p) (dev.to) - Most crypto MCP setups fail before the first query because you have to sign up f
+- [How we made story characters remember what you did (and the 300-character bug that broke it)](https://dev.to/storyxworld/how-we-made-story-characters-remember-what-you-did-and-the-300-character-bug-that-broke-it-2o3i) (dev.to) - When you finish an interactive story on StoryX, you can keep talking to the peop
+- [MarkItDown, Marker, MinerU: swap one import, get layout-aware documents in Rust](https://dev.to/artiz/markitdown-marker-mineru-swap-one-import-get-layout-aware-documents-in-rust-279n) (dev.to) - docling.rs is a Rust port of IBM's docling with drop-in Python APIs for MarkItDo
+- [Which AI vendors do 50 open-source AI apps call? We scanned the code and read the odd rows by hand](https://dev.to/diasso/which-ai-vendors-do-50-open-source-ai-apps-call-we-scanned-the-code-and-read-the-odd-rows-by-hand-3f55) (dev.to) - OpenAI is in 39 of the 50 most-starred open-source AI apps, Gemini in 35, Anthro
 
 ---
 
@@ -331,11 +330,11 @@
 
 ### 相关文章资源
 
-- [What a one-cent note saves an agent: four cases, measured on 2026-12-16](https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2) (dev.to) - We timed an agent on four real tasks, once with the open web and once with a sho
-- [Give Your AI Agent a Budget for Being Wrong](https://dev.to/numbpill3d/give-your-ai-agent-a-budget-for-being-wrong-1j04) (dev.to) - The inconvenient mathematics of artificial employees, and why the most economica
-- [My price agent had 0 errors while two languages showed stale prices. Sentry showed where stale truth entered.](https://dev.to/7amed3li/my-price-agent-had-0-errors-while-two-languages-showed-stale-prices-sentry-showed-where-stale-5hn2) (dev.to) - This is a submission for the Sentry Challenge   What I built    Code:...
-- [AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told](https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430) (dev.to) - By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No
-- [Following an AI agent through the OpenTelemetry and Jaeger docs](https://dev.to/aws-builders/following-an-ai-agent-through-the-opentelemetry-and-jaeger-docs-590d) (dev.to) - Recently, while working with an AI agent on the OpenTelemetry documentation, I n
+- [A two-step launch for AI agents: how the TGCombine (TG Combine) MCP server keeps a human in the loop](https://dev.to/tgcombine/a-two-step-launch-for-ai-agents-how-the-tgcombine-tg-combine-mcp-server-keeps-a-human-in-the-loop-51d4) (dev.to) - We run TGCombine (you will also see it written as TG Combine), a cloud dashboard
+- [My library lives in IndexedDB. Here's how an AI agent reaches it anyway.](https://dev.to/mohammed_touati/my-library-lives-in-indexeddb-heres-how-an-ai-agent-reaches-it-anyway-2h3h) (dev.to) - I built Keepall, a personal library for links, notes, images, videos and documen
+- [Tracing an OpenClaw backup-recovery agent with Sentry: a misrouted token, a 56K-token report, and a 33% cut](https://dev.to/alokinamdar/tracing-an-openclaw-backup-recovery-agent-with-sentry-a-misrouted-token-a-56k-token-report-and-a-54g5) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
+- [My AI Agent Burned 120K Tokens With 0 Errors: Catching Silent HTTP 200 Retry Storms Using Sentry Agent Tracing](https://dev.to/liangxiai/my-ai-agent-burned-120k-tokens-with-0-errors-catching-silent-http-200-retry-storms-using-sentry-40l5) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
+- [Which AI Coding Agent Should a Beginner Choose?](https://dev.to/kami_butt_69b922ade8de012/which-ai-coding-agent-should-a-beginner-choose-27il) (dev.to) - Every coding-agent vendor wants you to believe the choice is about raw power — w
 
 ---
 
@@ -353,11 +352,11 @@
 
 ### 相关文章资源
 
-- [Benchmarking AI Training Data Costs Programmatically: Querying 1,791 Sourced Rates via MCP and Python](https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p) (dev.to) - How AI lab data teams and ML engineers benchmark commercial video, speech, code,
-- [Before you connect an MCP server, try a static review of its configuration](https://dev.to/jakeybakeypants/before-you-connect-an-mcp-server-try-a-static-review-of-its-configuration-18i9) (dev.to) - An MCP configuration can describe a command and arguments that will eventually r
-- [Recording product demos without editing a single number](https://dev.to/aisurfer/recording-product-demos-without-editing-a-single-number-aak) (dev.to) - I'm the founder of DIVID.AI, so this is about our own product.  DIVID Planner ma
-- [How to Fix "spawn npx ENOENT" & Error -32000 in Claude Desktop and Cursor MCP Servers](https://dev.to/abhinavm945/how-to-fix-spawn-npx-enoent-error-32000-in-claude-desktop-and-cursor-mcp-servers-54nj) (dev.to) - If you have tried wiring a stdio Model Context Protocol (MCP) server into Claude
-- [1 in 5 MCP Registry entries installs an older version than the newest release](https://dev.to/jackhole/1-in-5-mcp-registry-entries-installs-an-older-version-than-the-newest-release-o9c) (dev.to) - When an MCP client installs a server from the official MCP Registry, it gets the
+- [Building an MCP Server for an SMM Panel API: Tools, Guardrails, and Order Status](https://dev.to/silversmm24/building-an-mcp-server-for-an-smm-panel-api-tools-guardrails-and-order-status-icf) (dev.to) - Social media marketing (SMM) panels already expose a simple HTTP API: list servi
+- [Live GPU prices from 14 sources over MCP: how ODIN SI Compute normalizes $/GPU-hour for coding agents](https://dev.to/asgardhashworks/live-gpu-prices-from-14-sources-over-mcp-how-odin-si-compute-normalizes-gpu-hour-for-coding-1fe4) (dev.to) - An agent planning a training or inference job needs one number before it asks a 
+- [How I Built a Free Zero-Dependency GEO Audit Stack: CLI, MCP Server, Chrome Extension & Wix App](https://dev.to/iaroslav_yas/how-i-built-a-free-zero-dependency-geo-audit-stack-cli-mcp-server-chrome-extension-wix-app-3gd5) (dev.to) - Most websites lose citations in ChatGPT, Perplexity, Claude, and Gemini for bori
+- [Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP](https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2) (dev.to) - How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted 
+- [I crawled 201 company ATS APIs — 71.4% of 13,928 live tech listings are >45 days old or refreshed](https://dev.to/hk2608/i-crawled-201-company-ats-apis-714-of-13928-live-tech-listings-are-45-days-old-or-refreshed-1lc8) (dev.to) - Every time an engineer spends 45 minutes tailoring a resume for a role, they are
 
 ---
 
@@ -430,11 +429,11 @@
 
 ### 相关文章资源
 
+- [AI agent framework releases, Nov 1 to Dec 15, 2026: what changed and what can break an upgrade](https://dev.to/sthenostechnologies/ai-agent-framework-releases-nov-1-to-dec-15-2026-what-changed-and-what-can-break-an-upgrade-2gc0) (dev.to) - Seven of the nine frameworks in our AI agent framework comparison, and Microsoft
 - [Blocking Prompt Injection in a LangChain Agent in 90 Seconds](https://dev.to/humanbound_ai/blocking-prompt-injection-in-a-langchain-agent-in-90-seconds-4015) (dev.to) - Prompt injection does not only arrive in the user's message. It arrives in tool 
 - [How to Create Investment Research Agent in Langchain](https://dev.to/devnamipress/how-to-create-investment-research-agent-in-langchain-4ieg) (dev.to) - I have been making some agent demos using Langchain for some time. I have mostly
 - [I rebuilt my agent's cold path the way a commenter suggested. It saved under a second, and I'm keeping it](https://dev.to/thomasmetz/i-rebuilt-my-agents-cold-path-the-way-a-commenter-suggested-it-saved-under-a-second-and-im-1i30) (dev.to) - In my last post a LangGraph agent kept 9.5 million taxi rows in a paused sandbox
 - [B2B People Search & Verified Work Emails in Python AI Agents: LangChain, CrewAI, OpenAI Agents SDK & x402](https://dev.to/peoplesearchim/b2b-people-search-verified-work-emails-in-python-ai-agents-langchain-crewai-openai-agents-sdk-4o0p) (dev.to) - Compare 4 runnable patterns for wiring B2B people search, live-verified work ema
-- [Why does my LangGraph agent keep looping? 6 checks before you change the prompt](https://dev.to/enigma_spark_8fb2db6af263/why-does-my-langgraph-agent-keep-looping-6-checks-before-you-change-the-prompt-602) (dev.to) - An agent that calls the same tool again and again is one of the most common prob
 
 ---
 
@@ -451,6 +450,7 @@
 
 ### 相关文章资源
 
+- [Classify multi-agent failures and keep the traces](https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n) (dev.to) - Tag each agent step with a failure class and skill-specific checks, then keep th
 - [Claw-mas Improv Workshop](https://dev.to/dan52242644dan/claw-mas-improv-workshop-4ld2) (dev.to) - Project Title: Clawmas Improv Workshop Driven Main Focus: An inventive multi-age
 - [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid) (dev.to) - Evalsets for the researcher, judge and content builder of Google's multi-agent c
 
@@ -494,7 +494,6 @@
 ### 相关文章资源
 
 - [Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell](https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134) (dev.to) - An OpenClaw agent checks a Google Cloud project against plain-English rules and 
-- [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl) (dev.to) - The Well-Architected review skill found one hole in my read-only AI SRE on AWS. 
 
 ---
 
