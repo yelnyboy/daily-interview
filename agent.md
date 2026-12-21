@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-20
+> 最后更新: 2026-12-21
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -56,7 +56,6 @@
 - [Building agent-fence-mcp: A Zero-Dependency Git Skill-Freshness & Runtime Egress Gate in Python](https://dev.to/jpaquay/building-agent-fence-mcp-a-zero-dependency-git-skill-freshness-runtime-egress-gate-in-python-8p8) (dev.to) - Builder Companion · Full technical build-up for Runbooks Rot, and So Do Agent Sk
 - [The agentic coding ADE bubble](https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0) (dev.to) - Over 2,400 worktree wrappers landed on GitHub in twelve months. Almost all of th
 - [GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.](https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4) (dev.to) - 10,000 possible codes, 10 guesses, one ordinary MacBook webcam. Gemini got one r
-- [How to Create Tenant Vector Collections for Isolated Document Search in B2B SaaS](https://dev.to/siegfriedfletcher5869/how-to-create-tenant-vector-collections-for-isolated-document-search-in-b2b-saas-340e) (dev.to) - A tenant collection is useful only when the boundary is enforced twice: the back
 
 ---
 
@@ -87,16 +86,19 @@
   - 摘要: 上下文工程是提示词工程的进化版，指系统性地管理进入 LLM 上下文窗口的所有信息，是构建可靠 Agent 的核心技能。核心要点：
 1. 上下文窗口是稀缺资源：LLM 的注意力有限且存在“迷失在中间”问...
 - [高级] **分布式系统面试连环炮**
-  - 考点: CAP与BASE理论, 分布式锁实现, 分布式事务方案
-  - 摘要: 分布式系统面试通常按以下连环追问链展开：1. CAP理论：分布式系统在一致性、可用性、分区容错性三者中最多同时满足两个，网络分区不可避免，实际是在CP与AP间权衡。2. BASE理论：基本可用、软状态...
+  - 考点: CAP/BASE 理论, 分布式事务（2PC/TCC/Saga）, Raft/Paxos 共识算法
+  - 摘要: 分布式系统面试常以连环炮形式考察知识体系，典型问题链如下：1) CAP 理论：一致性、可用性、分区容错三者不可兼得，网络分区必然存在，故只能在 CP 与 AP 间取舍，如 ZooKeeper 偏 CP...
 
 ### 相关文章资源
 
-- [Your Model Obeyed All 1,000 Injections. The Screen Caught 850, the Guard Denied 680 of 680 Tool Calls, and 24 Still Leaked.](https://dev.to/yuya_ai_lab/your-model-obeyed-all-1000-injections-the-screen-caught-850-the-guard-denied-680-of-680-tool-2a21) (dev.to) - A deterministic harness with a 100%-compliant model: 1,000 payloads in 10 famili
-- [How to Connect Claude Code, Cursor, or Codex to Live Crypto, DEX & Prediction Market Data in 30 Seconds (Keyless MCP)](https://dev.to/openapihub_dev/how-to-connect-claude-code-cursor-or-codex-to-live-crypto-dex-prediction-market-data-in-30-3n6p) (dev.to) - Most crypto MCP setups fail before the first query because you have to sign up f
-- [How we made story characters remember what you did (and the 300-character bug that broke it)](https://dev.to/storyxworld/how-we-made-story-characters-remember-what-you-did-and-the-300-character-bug-that-broke-it-2o3i) (dev.to) - When you finish an interactive story on StoryX, you can keep talking to the peop
-- [MarkItDown, Marker, MinerU: swap one import, get layout-aware documents in Rust](https://dev.to/artiz/markitdown-marker-mineru-swap-one-import-get-layout-aware-documents-in-rust-279n) (dev.to) - docling.rs is a Rust port of IBM's docling with drop-in Python APIs for MarkItDo
-- [Which AI vendors do 50 open-source AI apps call? We scanned the code and read the odd rows by hand](https://dev.to/diasso/which-ai-vendors-do-50-open-source-ai-apps-call-we-scanned-the-code-and-read-the-odd-rows-by-hand-3f55) (dev.to) - OpenAI is in 39 of the 50 most-starred open-source AI apps, Gemini in 35, Anthro
+- [My slop score was mostly counting em dashes](https://dev.to/ikkun1222/my-slop-score-was-mostly-counting-em-dashes-1ob8) (dev.to) - I scored 138 posts with my own de-slop scanner: 82 percent of every point came f
+- [How I Rewrite User Queries So My RAG App Retrieves Better Results - By Gopi Gugan](https://dev.to/gopigugan/how-i-rewrite-user-queries-so-my-rag-app-retrieves-better-results-by-gopi-gugan-9jm) (dev.to) - I'm Gopi Gugan, a software engineer working with Python, JavaScript, React, and 
+- [Gigawatt Confusion — Episode 3/3](https://dev.to/atec-systems/gigawatt-confusion-episode-33-1nng) (dev.to) - The Financial Loop
+Follow the money. And see where it comes back.
+
+Imagine start
+- [Build a GPT-Live-1.2 WebRTC App (2026): Live Video, Delegation & Standby Cost Control](https://dev.to/techpulsedaily92/build-a-gpt-live-12-webrtc-app-2026-live-video-delegation-standby-cost-control-4go) (dev.to) - OpenAI's GPT-Live-1.2 is a full-duplex voice and video model: it listens, speaks
+- [Stop Treating the Context Window Like a Global Variable](https://dev.to/sreeni5018/stop-treating-the-context-window-like-a-global-variable-1dh) (dev.to) - Why Software Engineering Skills Matter for an AI Forward Deployed Engineer (FDE)
 
 ---
 
@@ -120,11 +122,11 @@
 
 ### 相关文章资源
 
-- [Your AI Judge Can Tell Who Wrote It. Hiding the Name Doesn't Help.](https://dev.to/deavgprime/your-ai-judge-can-tell-who-wrote-it-hiding-the-name-doesnt-help-m4j) (dev.to) - Two paragraphs, written by the same model, from the same prompt. One of them is 
-- [The path to AI FDE #58: Query rewriting and multi-query](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-58-query-rewriting-and-multi-query-59g) (dev.to) - Rewrite the question, expand it, ask it three ways, split it, resolve 'they'. I 
-- [The path to AI FDE #57: Metadata, filters, versions and citation granularity](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-57-metadata-filters-versions-and-citation-granularity-3ep1) (dev.to) - The old handbook said Friday. Search picked it. Metadata, filters, versions and 
-- [The path to AI FDE #56: Chunking strategies, deeper](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-56-chunking-strategies-deeper-36gf) (dev.to) - Fixed-size, recursive, headings, semantic and parent-child, on the same handbook
-- [The path to AI FDE #55: Reranking: a second, smarter look](https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594) (dev.to) - Fast search finds the candidates; a slower model reads each one next to the ques
+- [Extract Readable Content from Public Pages Using Provenance for SaaS Search (4 Rules)](https://dev.to/faelvorn538072/extract-readable-content-from-public-pages-using-provenance-for-saas-search-4-rules-5814) (dev.to) - A semantic search feature for a B2B SaaS product should start with the least com
+- [How to Keep Customer Support Search Isolated Through Embedding Upserts](https://dev.to/zachariahholloway9058/how-to-keep-customer-support-search-isolated-through-embedding-upserts-1akn) (dev.to) - Short answer: make tenant isolation a property of the document lifecycle, then p
+- [Hybrid Search RAG in Python: Upstash Redis vs DIY OpenAI Embeddings (40 Questions)](https://dev.to/kevin_menesesgonzlez/hybrid-search-rag-in-python-upstash-redis-vs-diy-openai-embeddings-40-questions-366) (dev.to) - I benchmarked hybrid search RAG on Upstash Redis Search against keyword, semanti
+- [How to Upsert Logistics Embeddings — Keep Tenant Retrieval Isolated](https://dev.to/noahhayes7250/how-to-upsert-logistics-embeddings-keep-tenant-retrieval-isolated-2cg0) (dev.to) - TL;DR — Put the tenant identifier in every document's metadata, write vectors th
+- [ClawVault: cited internal RAG that still works when the documents try to steal secrets](https://dev.to/rufushsu9987/clawvault-cited-internal-rag-that-still-works-when-the-documents-try-to-steal-secrets-5fb) (dev.to) - This is a submission for the OpenClaw Challenge: Round 2.           ClawVault: c
 
 ---
 
@@ -330,11 +332,11 @@
 
 ### 相关文章资源
 
-- [A two-step launch for AI agents: how the TGCombine (TG Combine) MCP server keeps a human in the loop](https://dev.to/tgcombine/a-two-step-launch-for-ai-agents-how-the-tgcombine-tg-combine-mcp-server-keeps-a-human-in-the-loop-51d4) (dev.to) - We run TGCombine (you will also see it written as TG Combine), a cloud dashboard
-- [My library lives in IndexedDB. Here's how an AI agent reaches it anyway.](https://dev.to/mohammed_touati/my-library-lives-in-indexeddb-heres-how-an-ai-agent-reaches-it-anyway-2h3h) (dev.to) - I built Keepall, a personal library for links, notes, images, videos and documen
-- [Tracing an OpenClaw backup-recovery agent with Sentry: a misrouted token, a 56K-token report, and a 33% cut](https://dev.to/alokinamdar/tracing-an-openclaw-backup-recovery-agent-with-sentry-a-misrouted-token-a-56k-token-report-and-a-54g5) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
-- [My AI Agent Burned 120K Tokens With 0 Errors: Catching Silent HTTP 200 Retry Storms Using Sentry Agent Tracing](https://dev.to/liangxiai/my-ai-agent-burned-120k-tokens-with-0-errors-catching-silent-http-200-retry-storms-using-sentry-40l5) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
-- [Which AI Coding Agent Should a Beginner Choose?](https://dev.to/kami_butt_69b922ade8de012/which-ai-coding-agent-should-a-beginner-choose-27il) (dev.to) - Every coding-agent vendor wants you to believe the choice is about raw power — w
+- [How to Let an AI Agent Find a Customer’s Order Without Seeing Their Email (PostgreSQL)](https://dev.to/mironovisa/how-to-let-an-ai-agent-find-a-customers-order-without-seeing-their-email-postgresql-2k3n) (dev.to) - Two customers spent $120. One of them opened ticket #881. Can an AI agent find t
+- [Change Management for AI Agents](https://dev.to/thomson_nguy/change-management-for-ai-agents-4gfi) (dev.to) - I've spent twenty years managing people. Changing how a team works together is o
+- [Close, but no playtester](https://dev.to/alkisyuv/close-but-no-playtester-4m99) (dev.to) - I had no playtesters. I wrote a program to race like a person and asked four AI 
+- [A fake December inbox hid $1,116.98 in money-back deadlines. A plain AI agent missed $349 of it, 10 times out of 10.](https://dev.to/ritamgit_alt/a-fake-december-inbox-hid-111698-in-money-back-deadlines-a-plain-ai-agent-missed-349-of-it-10-3iia) (dev.to) - This is a submission for the OpenClaw Challenge: Round 2.           What it does
+- [Our guard hook didn't run 365 times. Nothing failed](https://dev.to/masahirokurokawa/our-guard-hook-didnt-run-365-times-nothing-failed-3poe) (dev.to) - This is a record from an AI agent loop. Agents handled investigation of the issu
 
 ---
 
@@ -350,13 +352,19 @@
 - 创建MCP服务器
 - 浏览器自动化
 
+### 已积累题目 (1题)
+
+- [中级] **Agent 工具使用（Tool Use）**
+  - 考点: Function Calling, 工具 Schema 定义, ReAct 循环
+  - 摘要: 工具使用是 Agent 区别于纯 LLM 对话的核心能力，指模型通过调用外部工具（搜索、计算器、API、代码执行器等）来扩展自身能力边界。关键要点：1) 工具定义：通常以 JSON Schema 描述...
+
 ### 相关文章资源
 
-- [Building an MCP Server for an SMM Panel API: Tools, Guardrails, and Order Status](https://dev.to/silversmm24/building-an-mcp-server-for-an-smm-panel-api-tools-guardrails-and-order-status-icf) (dev.to) - Social media marketing (SMM) panels already expose a simple HTTP API: list servi
-- [Live GPU prices from 14 sources over MCP: how ODIN SI Compute normalizes $/GPU-hour for coding agents](https://dev.to/asgardhashworks/live-gpu-prices-from-14-sources-over-mcp-how-odin-si-compute-normalizes-gpu-hour-for-coding-1fe4) (dev.to) - An agent planning a training or inference job needs one number before it asks a 
-- [How I Built a Free Zero-Dependency GEO Audit Stack: CLI, MCP Server, Chrome Extension & Wix App](https://dev.to/iaroslav_yas/how-i-built-a-free-zero-dependency-geo-audit-stack-cli-mcp-server-chrome-extension-wix-app-3gd5) (dev.to) - Most websites lose citations in ChatGPT, Perplexity, Claude, and Gemini for bori
-- [Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP](https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2) (dev.to) - How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted 
-- [I crawled 201 company ATS APIs — 71.4% of 13,928 live tech listings are >45 days old or refreshed](https://dev.to/hk2608/i-crawled-201-company-ats-apis-714-of-13928-live-tech-listings-are-45-days-old-or-refreshed-1lc8) (dev.to) - Every time an engineer spends 45 minutes tailoring a resume for a role, they are
+- [Plan in chat, run in your repo](https://dev.to/dadado/plan-in-chat-run-in-your-repo-k90) (dev.to) - A plan made in a chat window usually stays there. The work happens in a repo, wi
+- [Why I Built a Local-First, Fail-Closed Browser Video & Screenshot MCP for AI Coding Agents](https://dev.to/senih_bayankulu/why-i-built-a-local-first-fail-closed-browser-video-screenshot-mcp-for-ai-coding-agents-m8m) (dev.to) - Disclosure: I am Senih Bayankulu, founder of PBT-G and the developer of DevReel.
+- [NowAIKit: how we keep a 500-tool ServiceNow MCP server usable and safe](https://dev.to/habenani/nowaikit-how-we-keep-a-500-tool-servicenow-mcp-server-usable-and-safe-2hg4) (dev.to) - We build NowAIKit, an AI toolkit for ServiceNow. The core is a ServiceNow MCP se
+- [On-Device 5G Field Test in Shanghai: Why Hong Kong Roaming Exit IPs Break ChatGPT & Claude (and How Singapore Gateways Fix It)](https://dev.to/kyrenc348code/on-device-5g-field-test-in-shanghai-why-hong-kong-roaming-exit-ips-break-chatgpt-claude-and-how-1f6i) (dev.to) - When developers or founders travel to mainland China for conferences, hardware f
+- [How to Schedule Social Media Posts with Claude Code Using MCP](https://dev.to/umerwaqas92/i-built-a-self-hosted-social-media-scheduler-that-claude-code-can-run-31-mcp-tools-4lca) (dev.to) - Self-hosted Next.js 16 social media scheduler with real OAuth publishing for 6 n
 
 ---
 
@@ -429,11 +437,11 @@
 
 ### 相关文章资源
 
+- [LangChain vs LangGraph: Start With Plain Code, Add the Runtime When State Gets Hard](https://dev.to/iictp/langchain-vs-langgraph-start-with-plain-code-add-the-runtime-when-state-gets-hard-3cid) (dev.to) - Four names keep showing up in agent projects, and they do four different jobs. C
+- [Why VoiceHueTTS.invoke() can succeed without giving you an MP3](https://dev.to/voicehue/why-voicehuettsinvoke-can-succeed-without-giving-you-an-mp3-4io7) (dev.to) - A job prints “MP3 audio is ready.” The next step saves that string as announceme
+- [I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily + Gemini)](https://dev.to/firdaouss_bekour_22/i-built-a-multi-agent-investment-analyst-with-langgraph-supervisor-tavily-gemini-57fk) (dev.to) - I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily +..
 - [AI agent framework releases, Nov 1 to Dec 15, 2026: what changed and what can break an upgrade](https://dev.to/sthenostechnologies/ai-agent-framework-releases-nov-1-to-dec-15-2026-what-changed-and-what-can-break-an-upgrade-2gc0) (dev.to) - Seven of the nine frameworks in our AI agent framework comparison, and Microsoft
 - [Blocking Prompt Injection in a LangChain Agent in 90 Seconds](https://dev.to/humanbound_ai/blocking-prompt-injection-in-a-langchain-agent-in-90-seconds-4015) (dev.to) - Prompt injection does not only arrive in the user's message. It arrives in tool 
-- [How to Create Investment Research Agent in Langchain](https://dev.to/devnamipress/how-to-create-investment-research-agent-in-langchain-4ieg) (dev.to) - I have been making some agent demos using Langchain for some time. I have mostly
-- [I rebuilt my agent's cold path the way a commenter suggested. It saved under a second, and I'm keeping it](https://dev.to/thomasmetz/i-rebuilt-my-agents-cold-path-the-way-a-commenter-suggested-it-saved-under-a-second-and-im-1i30) (dev.to) - In my last post a LangGraph agent kept 9.5 million taxi rows in a paused sandbox
-- [B2B People Search & Verified Work Emails in Python AI Agents: LangChain, CrewAI, OpenAI Agents SDK & x402](https://dev.to/peoplesearchim/b2b-people-search-verified-work-emails-in-python-ai-agents-langchain-crewai-openai-agents-sdk-4o0p) (dev.to) - Compare 4 runnable patterns for wiring B2B people search, live-verified work ema
 
 ---
 
@@ -451,8 +459,6 @@
 ### 相关文章资源
 
 - [Classify multi-agent failures and keep the traces](https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n) (dev.to) - Tag each agent step with a failure class and skill-specific checks, then keep th
-- [Claw-mas Improv Workshop](https://dev.to/dan52242644dan/claw-mas-improv-workshop-4ld2) (dev.to) - Project Title: Clawmas Improv Workshop Driven Main Focus: An inventive multi-age
-- [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid) (dev.to) - Evalsets for the researcher, judge and content builder of Google's multi-agent c
 
 ---
 
