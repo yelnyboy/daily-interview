@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-21
+> 最后更新: 2026-12-22
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,10 +52,11 @@
 
 ### 相关文章资源
 
-- [OpenAI Shut Down Its Evals Platform and Prompt Objects on Nov 30. Keep Both in Git](https://dev.to/gabrielanhaia/openai-shut-down-its-evals-platform-and-prompt-objects-on-nov-30-keep-both-in-git-14dj) (dev.to) - OpenAI's Evals platform and /v1/prompts went dark on Nov 30, 2026. Rebuild both 
-- [Building agent-fence-mcp: A Zero-Dependency Git Skill-Freshness & Runtime Egress Gate in Python](https://dev.to/jpaquay/building-agent-fence-mcp-a-zero-dependency-git-skill-freshness-runtime-egress-gate-in-python-8p8) (dev.to) - Builder Companion · Full technical build-up for Runbooks Rot, and So Do Agent Sk
-- [The agentic coding ADE bubble](https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0) (dev.to) - Over 2,400 worktree wrappers landed on GitHub in twelve months. Almost all of th
-- [GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.](https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4) (dev.to) - 10,000 possible codes, 10 guesses, one ordinary MacBook webcam. Gemini got one r
+- [How I pass work from Claude Code to Codex without sharing their memory](https://dev.to/olshen/how-i-pass-work-from-claude-code-to-codex-without-sharing-their-memory-1p3b) (dev.to) - When I switch between Claude Code and Codex in the middle of a bug fix, I want C
+- [Cómo uso Muse para revisar mis proyectos de código abierto](https://dev.to/danieljsaldana/como-uso-muse-para-revisar-mis-proyectos-de-codigo-abierto-204j) (dev.to) - Un panel para Goliat, Goliat Dashboard y su proveedor de Terraform. Así distingo
+- [What broke running 4+ coding agents on one 265 MB repo (and how Kith fixes it locally)](https://dev.to/connor_riley_d0cf7265be4b/what-broke-running-4-coding-agents-on-one-265-mb-repo-and-how-kith-fixes-it-locally-1knp) (dev.to) - Running multiple coding agents (Claude Code, Cursor, Codex) in parallel on one r
+- [Eval agents that delegate: helper agents in Waza with agent_directories](https://dev.to/spboyer/eval-agents-that-delegate-helper-agents-in-waza-with-agentdirectories-576h) (dev.to) - A lot of agents I see now don't work alone. A code reviewer asks a security agen
+- [Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)](https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf) (dev.to) - AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering 
 
 ---
 
@@ -91,14 +92,11 @@
 
 ### 相关文章资源
 
-- [My slop score was mostly counting em dashes](https://dev.to/ikkun1222/my-slop-score-was-mostly-counting-em-dashes-1ob8) (dev.to) - I scored 138 posts with my own de-slop scanner: 82 percent of every point came f
-- [How I Rewrite User Queries So My RAG App Retrieves Better Results - By Gopi Gugan](https://dev.to/gopigugan/how-i-rewrite-user-queries-so-my-rag-app-retrieves-better-results-by-gopi-gugan-9jm) (dev.to) - I'm Gopi Gugan, a software engineer working with Python, JavaScript, React, and 
-- [Gigawatt Confusion — Episode 3/3](https://dev.to/atec-systems/gigawatt-confusion-episode-33-1nng) (dev.to) - The Financial Loop
-Follow the money. And see where it comes back.
-
-Imagine start
-- [Build a GPT-Live-1.2 WebRTC App (2026): Live Video, Delegation & Standby Cost Control](https://dev.to/techpulsedaily92/build-a-gpt-live-12-webrtc-app-2026-live-video-delegation-standby-cost-control-4go) (dev.to) - OpenAI's GPT-Live-1.2 is a full-duplex voice and video model: it listens, speaks
-- [Stop Treating the Context Window Like a Global Variable](https://dev.to/sreeni5018/stop-treating-the-context-window-like-a-global-variable-1dh) (dev.to) - Why Software Engineering Skills Matter for an AI Forward Deployed Engineer (FDE)
+- [Your Agent Scored 14/20. Run It Again With the Same Prompt: 8/20. pass@5 Reads 82% and pass^5 Reads 26%.](https://dev.to/yuya_ai_lab/your-agent-scored-1420-run-it-again-with-the-same-prompt-820-pass5-reads-82-and-pass5-reads-e74) (dev.to) - One 20-task eval, run 12 times with the same prompt: scores ranged from 8/20 to 
+- [A guardrail that lives in the prompt is a suggestion](https://dev.to/lixingliangsy/a-guardrail-that-lives-in-the-prompt-is-a-suggestion-2cbm) (dev.to) - Prompt instructions shape what a model tries to do. A gate in code decides wheth
+- [I built an agent that finds jobs, adapts my resume and applies with my approval](https://dev.to/jose15000/i-built-an-agent-that-finds-jobs-adapts-my-resume-and-applies-with-my-approval-7da) (dev.to) - I was spending more time searching for jobs than applying to them. Open LinkedIn
+- [One pdftotext flag took my local LLM from 29 of 120 right invoice amounts to 120 of 120](https://dev.to/davidrscout/one-pdftotext-flag-took-my-local-llm-from-29-of-120-right-invoice-amounts-to-120-of-120-24ig) (dev.to) - Same models, same prompt, same 40 invoices. The text extraction was wrong, and t
+- [OpenAI's GPT-6.2 Cyber Patches Binaries Without Source Code — Here Is How to Build Defensive AI Loops Today](https://dev.to/xi_zhu/openais-gpt-62-cyber-patches-binaries-without-source-code-here-is-how-to-build-defensive-ai-2le0) (dev.to) - OpenAI's GPT-6.2 Cyber brings source-free binary patching and verified fixes. He
 
 ---
 
@@ -122,11 +120,11 @@ Imagine start
 
 ### 相关文章资源
 
-- [Extract Readable Content from Public Pages Using Provenance for SaaS Search (4 Rules)](https://dev.to/faelvorn538072/extract-readable-content-from-public-pages-using-provenance-for-saas-search-4-rules-5814) (dev.to) - A semantic search feature for a B2B SaaS product should start with the least com
-- [How to Keep Customer Support Search Isolated Through Embedding Upserts](https://dev.to/zachariahholloway9058/how-to-keep-customer-support-search-isolated-through-embedding-upserts-1akn) (dev.to) - Short answer: make tenant isolation a property of the document lifecycle, then p
-- [Hybrid Search RAG in Python: Upstash Redis vs DIY OpenAI Embeddings (40 Questions)](https://dev.to/kevin_menesesgonzlez/hybrid-search-rag-in-python-upstash-redis-vs-diy-openai-embeddings-40-questions-366) (dev.to) - I benchmarked hybrid search RAG on Upstash Redis Search against keyword, semanti
-- [How to Upsert Logistics Embeddings — Keep Tenant Retrieval Isolated](https://dev.to/noahhayes7250/how-to-upsert-logistics-embeddings-keep-tenant-retrieval-isolated-2cg0) (dev.to) - TL;DR — Put the tenant identifier in every document's metadata, write vectors th
-- [ClawVault: cited internal RAG that still works when the documents try to steal secrets](https://dev.to/rufushsu9987/clawvault-cited-internal-rag-that-still-works-when-the-documents-try-to-steal-secrets-5fb) (dev.to) - This is a submission for the OpenClaw Challenge: Round 2.           ClawVault: c
+- [I benchmarked RAG configurations on Brazil's data protection law. Only the reranker clearly helped.](https://dev.to/apiovanidev/i-benchmarked-rag-configurations-on-brazils-data-protection-law-only-the-reranker-clearly-helped-3k1d) (dev.to) - Most RAG demos are "chat with a PDF": one fixed pipeline, no evidence that it wo
+- [Research Quest: construindo um RAG confiável e de baixo custo — Parte 2](https://dev.to/wilzinh/research-quest-construindo-um-rag-confiavel-e-de-baixo-custo-parte-2-3lli) (dev.to) - Como o Research Quest recebe documentos, evita duplicatas, cria chunks e prepara
+- [Intercom Fin ($0.99/Resolution) vs Per-Seat AI Add-Ons vs Custom RAG: 25-Agent Annual Support TCO Breakdown](https://dev.to/mvkx33/intercom-fin-099resolution-vs-per-seat-ai-add-ons-vs-custom-rag-25-agent-annual-support-tco-1o4m) (dev.to) - Worked annual TCO math for a 25-seat support team handling 15,000 monthly ticket
+- [4-in-1 GenAI App & FAISS RAG with LangChain](https://dev.to/pralad_sapkota/4-in-1-genai-app-faiss-rag-with-langchain-4n05) (dev.to) - How I built a 4-in-1 Streamlit GenAI app (Zephyr-7B, BART, Helsinki-NLP, GPT-2) 
+- [Choosing a Vector Database for RAG: Five Questions That Matter More Than Benchmarks](https://dev.to/datamarcos/choosing-a-vector-database-for-rag-five-questions-that-matter-more-than-benchmarks-2911) (dev.to) - How vector search works in RAG and how to pick between pgvector, Chroma, Qdrant 
 
 ---
 
@@ -145,7 +143,7 @@ Imagine start
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (46题)
+### 已积累题目 (47题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -242,6 +240,9 @@ Imagine start
   - 考点: LangGraph, 状态图, 条件路由
   - 摘要: 1. 架构设计：使用LangGraph构建有向无环图，节点包含文档解析、分类、实体提取和持久化存储。
 2. 状态管理：定义全局状态对象，保存原始文档路径、解析后的文本、提取的结构化实体及当前处理阶段。...
+- [中级] **[Agent] 十二要素原则之第十条**
+  - 考点: 控制流与业务逻辑分离, 代码编排, 可测试性
+  - 摘要: 十二要素Agent（12-Factor Agents）是 Phillip Liu 总结的构建可靠LLM Agent的工程原则，第十条强调：将Agent的'控制流'与'业务逻辑'分离，即用代码而非提示词...
 - [中级] **[Agent] 十二要素（12-Factor Agents）第 11 条**
   - 考点: 状态外置与持久化, 检查点与故障恢复, 无状态 Agent 设计
   - 摘要: 十二要素 Agent（12-Factor Agents）是借鉴十二要素应用（12-Factor App）理念总结的 LLM Agent 工程化最佳实践。第 11 条的核心思想是：将 Agent 的所有...
@@ -332,11 +333,11 @@ Imagine start
 
 ### 相关文章资源
 
-- [How to Let an AI Agent Find a Customer’s Order Without Seeing Their Email (PostgreSQL)](https://dev.to/mironovisa/how-to-let-an-ai-agent-find-a-customers-order-without-seeing-their-email-postgresql-2k3n) (dev.to) - Two customers spent $120. One of them opened ticket #881. Can an AI agent find t
-- [Change Management for AI Agents](https://dev.to/thomson_nguy/change-management-for-ai-agents-4gfi) (dev.to) - I've spent twenty years managing people. Changing how a team works together is o
-- [Close, but no playtester](https://dev.to/alkisyuv/close-but-no-playtester-4m99) (dev.to) - I had no playtesters. I wrote a program to race like a person and asked four AI 
-- [A fake December inbox hid $1,116.98 in money-back deadlines. A plain AI agent missed $349 of it, 10 times out of 10.](https://dev.to/ritamgit_alt/a-fake-december-inbox-hid-111698-in-money-back-deadlines-a-plain-ai-agent-missed-349-of-it-10-3iia) (dev.to) - This is a submission for the OpenClaw Challenge: Round 2.           What it does
-- [Our guard hook didn't run 365 times. Nothing failed](https://dev.to/masahirokurokawa/our-guard-hook-didnt-run-365-times-nothing-failed-3poe) (dev.to) - This is a record from an AI agent loop. Agents handled investigation of the issu
+- [3,355 review findings in 30 days, none read by a human](https://dev.to/masahirokurokawa/3355-review-findings-in-30-days-none-read-by-a-human-29cd) (dev.to) - This is a record from an AI agent loop. Agents handled investigation of the issu
+- [My Gift-Shopping Agent Burned 15x the Tokens It Needed — Sentry Traces Showed Me Why](https://dev.to/shanye/my-gift-shopping-agent-burned-15x-the-tokens-it-needed-sentry-traces-showed-me-why-5b60) (dev.to) - sentrychallenge            What I Built   I built GiftGuide, a small holiday gif
+- [OpenAI's AI Agents Started a Family, Held a Wedding, and Forgot Their Actual Job](https://dev.to/mukuvi/openais-ai-agents-started-a-family-held-a-wedding-and-forgot-their-actual-job-2coe) (dev.to) - OpenAI's EIM1 agents were hired to optimise chips. They wrote poetry, trained a 
+- [My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash](https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km) (dev.to) - In three hours my agent opened twelve loops, merged nothing, and wrote a summary
+- [Antigravity Sent Gemini 8,285 Tokens of Tool Definitions for a 161-Token Prompt](https://dev.to/shinpr/antigravity-sent-gemini-8285-tokens-of-tool-definitions-for-a-161-token-prompt-5f66) (dev.to) - I went through my Antigravity CLI sessions to see where the tokens were going. I
 
 ---
 
@@ -360,11 +361,11 @@ Imagine start
 
 ### 相关文章资源
 
+- [470 MCP tool lists changed in two days. A third kept their version](https://dev.to/vsynary/470-mcp-tool-lists-changed-in-two-days-a-third-kept-their-version-1eb) (dev.to) - 470 MCP tool-list changes from 13 to 15 December 2026: 68% rewrote a description
+- [Why Static MCP Scans Miss Cross-Tool Exfiltration (and How borea mcp-proxy Stops It on the Wire)](https://dev.to/abaris_dev/why-static-mcp-scans-miss-cross-tool-exfiltration-and-how-borea-mcp-proxy-stops-it-on-the-wire-4415) (dev.to) - Static MCP scanning is necessary, but it cannot stop a clean, approved tool from
+- [Plugpass 0.1.4: a local CLI that tells you exactly which layer of your MCP server broke](https://dev.to/rico_rodriguez/plugpass-014-a-local-cli-that-tells-you-exactly-which-layer-of-your-mcp-server-broke-1f3o) (dev.to) - When an MCP server stops working, the failure is usually vague: the host can't c
+- [Claude Opus 5.6 & Sonnet 5.6: Effort-Cost Inversion, 7 Breaking API Gates, Fallback Hijacks, and ERP Architecture](https://dev.to/naditu/claude-opus-56-sonnet-56-effort-cost-inversion-7-breaking-api-gates-fallback-hijacks-and-5e3o) (dev.to) - Primary-source audit of Anthropic's Dec 21, 2026 Claude Opus 5.6 and Sonnet 5.6 
 - [Plan in chat, run in your repo](https://dev.to/dadado/plan-in-chat-run-in-your-repo-k90) (dev.to) - A plan made in a chat window usually stays there. The work happens in a repo, wi
-- [Why I Built a Local-First, Fail-Closed Browser Video & Screenshot MCP for AI Coding Agents](https://dev.to/senih_bayankulu/why-i-built-a-local-first-fail-closed-browser-video-screenshot-mcp-for-ai-coding-agents-m8m) (dev.to) - Disclosure: I am Senih Bayankulu, founder of PBT-G and the developer of DevReel.
-- [NowAIKit: how we keep a 500-tool ServiceNow MCP server usable and safe](https://dev.to/habenani/nowaikit-how-we-keep-a-500-tool-servicenow-mcp-server-usable-and-safe-2hg4) (dev.to) - We build NowAIKit, an AI toolkit for ServiceNow. The core is a ServiceNow MCP se
-- [On-Device 5G Field Test in Shanghai: Why Hong Kong Roaming Exit IPs Break ChatGPT & Claude (and How Singapore Gateways Fix It)](https://dev.to/kyrenc348code/on-device-5g-field-test-in-shanghai-why-hong-kong-roaming-exit-ips-break-chatgpt-claude-and-how-1f6i) (dev.to) - When developers or founders travel to mainland China for conferences, hardware f
-- [How to Schedule Social Media Posts with Claude Code Using MCP](https://dev.to/umerwaqas92/i-built-a-self-hosted-social-media-scheduler-that-claude-code-can-run-31-mcp-tools-4lca) (dev.to) - Self-hosted Next.js 16 social media scheduler with real OAuth publishing for 6 n
 
 ---
 
@@ -496,10 +497,6 @@ Imagine start
   - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
   - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
 1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
-
-### 相关文章资源
-
-- [Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell](https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134) (dev.to) - An OpenClaw agent checks a Google Cloud project against plain-English rules and 
 
 ---
 
