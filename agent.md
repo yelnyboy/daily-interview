@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-22
+> 最后更新: 2026-12-23
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -76,7 +76,7 @@
 - 微调与提示工程权衡
 - 流式响应(SSE)
 
-### 已积累题目 (3题)
+### 已积累题目 (4题)
 
 - [中级] **LLM/Agent 岗位面经高频考点梳理**
   - 考点: 自注意力机制, 位置编码（RoPE）, KV Cache与推理优化
@@ -89,14 +89,18 @@
 - [高级] **分布式系统面试连环炮**
   - 考点: CAP/BASE 理论, 分布式事务（2PC/TCC/Saga）, Raft/Paxos 共识算法
   - 摘要: 分布式系统面试常以连环炮形式考察知识体系，典型问题链如下：1) CAP 理论：一致性、可用性、分区容错三者不可兼得，网络分区必然存在，故只能在 CP 与 AP 间取舍，如 ZooKeeper 偏 CP...
+- [高级] **分布式系统面试连环炮（核心概念串讲）**
+  - 考点: CAP 与 BASE 取舍, 分布式事务方案对比（2PC/TCC/消息最终一致）, 分布式锁实现与陷阱
+  - 摘要: 分布式系统面试通常按“连环炮”式层层深入，核心考察点如下：
+1. CAP 定理：分布式系统在一致性（C）、可用性（A）、分区容错性（P）三者中最多同时满足两个；网络分区不可避免，实际是在 CP 与 A...
 
 ### 相关文章资源
 
-- [Your Agent Scored 14/20. Run It Again With the Same Prompt: 8/20. pass@5 Reads 82% and pass^5 Reads 26%.](https://dev.to/yuya_ai_lab/your-agent-scored-1420-run-it-again-with-the-same-prompt-820-pass5-reads-82-and-pass5-reads-e74) (dev.to) - One 20-task eval, run 12 times with the same prompt: scores ranged from 8/20 to 
-- [A guardrail that lives in the prompt is a suggestion](https://dev.to/lixingliangsy/a-guardrail-that-lives-in-the-prompt-is-a-suggestion-2cbm) (dev.to) - Prompt instructions shape what a model tries to do. A gate in code decides wheth
-- [I built an agent that finds jobs, adapts my resume and applies with my approval](https://dev.to/jose15000/i-built-an-agent-that-finds-jobs-adapts-my-resume-and-applies-with-my-approval-7da) (dev.to) - I was spending more time searching for jobs than applying to them. Open LinkedIn
-- [One pdftotext flag took my local LLM from 29 of 120 right invoice amounts to 120 of 120](https://dev.to/davidrscout/one-pdftotext-flag-took-my-local-llm-from-29-of-120-right-invoice-amounts-to-120-of-120-24ig) (dev.to) - Same models, same prompt, same 40 invoices. The text extraction was wrong, and t
-- [OpenAI's GPT-6.2 Cyber Patches Binaries Without Source Code — Here Is How to Build Defensive AI Loops Today](https://dev.to/xi_zhu/openais-gpt-62-cyber-patches-binaries-without-source-code-here-is-how-to-build-defensive-ai-2le0) (dev.to) - OpenAI's GPT-6.2 Cyber brings source-free binary patching and verified fixes. He
+- [Split Markdown tables for RAG without losing the header row](https://dev.to/tidybytetools/split-markdown-tables-for-rag-without-losing-the-header-row-4e1f) (dev.to) - When a table is split across chunks, copy the header row to every part. A short 
+- [Turn a web page into clean Markdown for RAG (HTML to Markdown)](https://dev.to/tidybytetools/turn-a-web-page-into-clean-markdown-for-rag-html-to-markdown-5c79) (dev.to) - Keep headings, lists and tables, drop menus, footers and cookie banners, then sp
+- [Free MCP servers for PDFs and documents: MarkItDown, Docling, and two small tools](https://dev.to/tidybytetools/free-mcp-servers-for-pdfs-and-documents-markitdown-docling-and-two-small-tools-2oc2) (dev.to) - Which free document MCP server fits your files: many file types, scanned PDFs, o
+- [Stop Letting LLMs Re-Serialize 50-Field Payloads Between Tool Calls: The business_id Archive Pattern (Real MCP Postmortem)](https://dev.to/moss_chan_15cdefc01087a6e/stop-letting-llms-re-serialize-50-field-payloads-between-tool-calls-the-businessid-archive-4cdg) (dev.to) - If you build multi-turn AI agents that call domain APIs over REST or MCP, you wi
+- [Managing Conversational Memory in My Voice-Powered Game](https://dev.to/blackgirlbytes/managing-conversational-memory-in-my-voice-powered-game-3464) (dev.to) - Originally published on LinkedIn · December 16, 2026  When I was a kid, I used t
 
 ---
 
@@ -120,11 +124,11 @@
 
 ### 相关文章资源
 
-- [I benchmarked RAG configurations on Brazil's data protection law. Only the reranker clearly helped.](https://dev.to/apiovanidev/i-benchmarked-rag-configurations-on-brazils-data-protection-law-only-the-reranker-clearly-helped-3k1d) (dev.to) - Most RAG demos are "chat with a PDF": one fixed pipeline, no evidence that it wo
-- [Research Quest: construindo um RAG confiável e de baixo custo — Parte 2](https://dev.to/wilzinh/research-quest-construindo-um-rag-confiavel-e-de-baixo-custo-parte-2-3lli) (dev.to) - Como o Research Quest recebe documentos, evita duplicatas, cria chunks e prepara
-- [Intercom Fin ($0.99/Resolution) vs Per-Seat AI Add-Ons vs Custom RAG: 25-Agent Annual Support TCO Breakdown](https://dev.to/mvkx33/intercom-fin-099resolution-vs-per-seat-ai-add-ons-vs-custom-rag-25-agent-annual-support-tco-1o4m) (dev.to) - Worked annual TCO math for a 25-seat support team handling 15,000 monthly ticket
-- [4-in-1 GenAI App & FAISS RAG with LangChain](https://dev.to/pralad_sapkota/4-in-1-genai-app-faiss-rag-with-langchain-4n05) (dev.to) - How I built a 4-in-1 Streamlit GenAI app (Zephyr-7B, BART, Helsinki-NLP, GPT-2) 
-- [Choosing a Vector Database for RAG: Five Questions That Matter More Than Benchmarks](https://dev.to/datamarcos/choosing-a-vector-database-for-rag-five-questions-that-matter-more-than-benchmarks-2911) (dev.to) - How vector search works in RAG and how to pick between pgvector, Chroma, Qdrant 
+- [Why 20,000-Word Transcripts Break Vault Search: Dual-Note Obsidian Exports & Vectorless Local BM25](https://dev.to/vincent_zhao_89bb1bd2fdaf/why-20000-word-transcripts-break-vault-search-dual-note-obsidian-exports-vectorless-local-bm25-2dn3) (dev.to) - Putting an executive summary and a full verbatim podcast transcript inside a sin
+- [Building LegalIndiaAI: Inside the Architecture of an AI-Powered Legal Research Platform](https://dev.to/neelam_jain/building-legalindiaai-inside-the-architecture-of-an-ai-powered-legal-research-platform-1ibn) (dev.to) - Building LegalIndiaAI: An AI-Powered Legal Research Platform for India   How we 
+- [RAG sobre tus repos: un agente de QA con Amazon Bedrock](https://dev.to/andres_dfx/rag-sobre-tus-repos-un-agente-de-qa-con-amazon-bedrock-2h78) (dev.to) - Un agente en AWS Lambda que indexa repositorios con Titan Embeddings y FAISS, re
+- [A docs assistant that cites sources and says "I don't know"](https://dev.to/axidort/a-docs-assistant-that-cites-sources-and-says-i-dont-know-45g3) (dev.to) - A docs assistant fails in two ways. It answers wrongly with confidence, or it an
+- [Before adding a vector index to my RAG server, I measured where search time went](https://dev.to/ahmed_manai/before-adding-a-vector-index-to-my-rag-server-i-measured-where-search-time-went-39c2) (dev.to) - The roadmap of docs-rag-mcp, my local RAG server for Claude and Copilot, said "a
 
 ---
 
@@ -333,11 +337,11 @@
 
 ### 相关文章资源
 
-- [3,355 review findings in 30 days, none read by a human](https://dev.to/masahirokurokawa/3355-review-findings-in-30-days-none-read-by-a-human-29cd) (dev.to) - This is a record from an AI agent loop. Agents handled investigation of the issu
-- [My Gift-Shopping Agent Burned 15x the Tokens It Needed — Sentry Traces Showed Me Why](https://dev.to/shanye/my-gift-shopping-agent-burned-15x-the-tokens-it-needed-sentry-traces-showed-me-why-5b60) (dev.to) - sentrychallenge            What I Built   I built GiftGuide, a small holiday gif
-- [OpenAI's AI Agents Started a Family, Held a Wedding, and Forgot Their Actual Job](https://dev.to/mukuvi/openais-ai-agents-started-a-family-held-a-wedding-and-forgot-their-actual-job-2coe) (dev.to) - OpenAI's EIM1 agents were hired to optimise chips. They wrote poetry, trained a 
-- [My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash](https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km) (dev.to) - In three hours my agent opened twelve loops, merged nothing, and wrote a summary
-- [Antigravity Sent Gemini 8,285 Tokens of Tool Definitions for a 161-Token Prompt](https://dev.to/shinpr/antigravity-sent-gemini-8285-tokens-of-tool-definitions-for-a-161-token-prompt-5f66) (dev.to) - I went through my Antigravity CLI sessions to see where the tokens were going. I
+- [Welcome to Glass Town: Building a Software Factory With a Paper Trail](https://dev.to/blackgirlbytes/welcome-to-glass-town-building-a-software-factory-with-a-paper-trail-1oh9) (dev.to) - Originally published on LinkedIn · September 30, 2026    If you’re on Twitter, i
+- [Jev Might Save Your Relationship 😉](https://dev.to/blackgirlbytes/jev-might-save-your-relationship-2idl) (dev.to) - Originally published on LinkedIn · September 18, 2026  In one of my past newslet
+- [Tools vs. Peers: When to Use MCP and A2A in Agentic AI](https://dev.to/sreeni5018/tools-vs-peers-when-to-use-mcp-and-a2a-in-agentic-ai-2i93) (dev.to) - As enterprises increasingly adopt agentic AI, one architectural question frequen
+- [The tool said "ok". The oven was broken.](https://dev.to/malek_mahmoud_0cffa1f9558/the-tool-said-ok-the-oven-was-broken-ioh) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
+- [Why I Stopped Letting AI Agents Take Screenshots of My Desktop](https://dev.to/utkarsh__/why-i-stopped-letting-ai-agents-take-screenshots-of-my-desktop-2ab5) (dev.to) - How a 40-step Notepad task ballooned to 2.41 million tokens — and what happened 
 
 ---
 
@@ -361,11 +365,11 @@
 
 ### 相关文章资源
 
+- [I built a dental clinic's talking front desk from a blank page, over MCP (every prompt included)](https://dev.to/abhigyan_singh_bc1f543385/i-built-a-dental-clinics-talking-front-desk-from-a-blank-page-over-mcp-every-prompt-included-4p6k) (dev.to) - Starter kits are the quick way to get a Selvia AI avatar running. This time I wa
+- [We left our CRM and let Claude write to a new one. Here is what broke](https://dev.to/andrew_fromhiretop_7424c/we-left-our-crm-and-let-claude-write-to-a-new-one-here-is-what-broke-5he0) (dev.to) - Our sales team worked in Pipedrive for about eight years. In November we moved t
+- [Checking whether a cited paper actually says what you claim: building SourceCheck, an MCP server and Claude plugin](https://dev.to/suryanshuverma0/checking-whether-a-cited-paper-actually-says-what-you-claim-building-sourcecheck-an-mcp-server-2imf) (dev.to) - AI writing tools produce two kinds of citation errors. The obvious one is the in
+- [How to Deploy a Remote MCP Server with FastMCP, Caddy and HTTPS](https://dev.to/instanceofgod/how-to-deploy-a-remote-mcp-server-with-fastmcp-caddy-and-https-28n5) (dev.to) - Most first MCP servers run on your own laptop. I wanted mine to be remote and pr
 - [470 MCP tool lists changed in two days. A third kept their version](https://dev.to/vsynary/470-mcp-tool-lists-changed-in-two-days-a-third-kept-their-version-1eb) (dev.to) - 470 MCP tool-list changes from 13 to 15 December 2026: 68% rewrote a description
-- [Why Static MCP Scans Miss Cross-Tool Exfiltration (and How borea mcp-proxy Stops It on the Wire)](https://dev.to/abaris_dev/why-static-mcp-scans-miss-cross-tool-exfiltration-and-how-borea-mcp-proxy-stops-it-on-the-wire-4415) (dev.to) - Static MCP scanning is necessary, but it cannot stop a clean, approved tool from
-- [Plugpass 0.1.4: a local CLI that tells you exactly which layer of your MCP server broke](https://dev.to/rico_rodriguez/plugpass-014-a-local-cli-that-tells-you-exactly-which-layer-of-your-mcp-server-broke-1f3o) (dev.to) - When an MCP server stops working, the failure is usually vague: the host can't c
-- [Claude Opus 5.6 & Sonnet 5.6: Effort-Cost Inversion, 7 Breaking API Gates, Fallback Hijacks, and ERP Architecture](https://dev.to/naditu/claude-opus-56-sonnet-56-effort-cost-inversion-7-breaking-api-gates-fallback-hijacks-and-5e3o) (dev.to) - Primary-source audit of Anthropic's Dec 21, 2026 Claude Opus 5.6 and Sonnet 5.6 
-- [Plan in chat, run in your repo](https://dev.to/dadado/plan-in-chat-run-in-your-repo-k90) (dev.to) - A plan made in a chat window usually stays there. The work happens in a repo, wi
 
 ---
 
@@ -442,7 +446,6 @@
 - [Why VoiceHueTTS.invoke() can succeed without giving you an MP3](https://dev.to/voicehue/why-voicehuettsinvoke-can-succeed-without-giving-you-an-mp3-4io7) (dev.to) - A job prints “MP3 audio is ready.” The next step saves that string as announceme
 - [I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily + Gemini)](https://dev.to/firdaouss_bekour_22/i-built-a-multi-agent-investment-analyst-with-langgraph-supervisor-tavily-gemini-57fk) (dev.to) - I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily +..
 - [AI agent framework releases, Nov 1 to Dec 15, 2026: what changed and what can break an upgrade](https://dev.to/sthenostechnologies/ai-agent-framework-releases-nov-1-to-dec-15-2026-what-changed-and-what-can-break-an-upgrade-2gc0) (dev.to) - Seven of the nine frameworks in our AI agent framework comparison, and Microsoft
-- [Blocking Prompt Injection in a LangChain Agent in 90 Seconds](https://dev.to/humanbound_ai/blocking-prompt-injection-in-a-langchain-agent-in-90-seconds-4015) (dev.to) - Prompt injection does not only arrive in the user's message. It arrives in tool 
 
 ---
 
