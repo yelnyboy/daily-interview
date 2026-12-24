@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-24
+
+- [算法] [中级] [灯泡开关（Bulb Switcher）](13-算法/灯泡开关（Bulb-Switcher）.md)
+- [理论] [高级] [从零实现Agent的思考预算（Thinking Budgets）](04-Agent基础与架构原则/从零实现Agent的思考预算（Thinking-Budgets）.md)
+- [理论] [初级] [计算机网络基础知识](14-编程基础/计算机网络基础知识.md)
+
 ## 2026-12-23
 
 - [算法] [高级] [字符串的总引力（Total Appeal of A String）](13-算法/字符串的总引力（Total-Appeal-of-A-String）.md)
