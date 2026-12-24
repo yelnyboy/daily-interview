@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-23
+> 最后更新: 2026-12-24
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Codex CLI v0.180.0: What Changed in exec, review, and Approvals?](https://dev.to/arhan_khan/codex-cli-v01800-what-changed-in-exec-review-and-approvals-2hmc) (dev.to) - Codex CLI v0.180.0 reached stable, as reported on 23 December 2026 from GitHub. 
 - [How I pass work from Claude Code to Codex without sharing their memory](https://dev.to/olshen/how-i-pass-work-from-claude-code-to-codex-without-sharing-their-memory-1p3b) (dev.to) - When I switch between Claude Code and Codex in the middle of a bug fix, I want C
 - [Cómo uso Muse para revisar mis proyectos de código abierto](https://dev.to/danieljsaldana/como-uso-muse-para-revisar-mis-proyectos-de-codigo-abierto-204j) (dev.to) - Un panel para Goliat, Goliat Dashboard y su proveedor de Terraform. Así distingo
 - [What broke running 4+ coding agents on one 265 MB repo (and how Kith fixes it locally)](https://dev.to/connor_riley_d0cf7265be4b/what-broke-running-4-coding-agents-on-one-265-mb-repo-and-how-kith-fixes-it-locally-1knp) (dev.to) - Running multiple coding agents (Claude Code, Cursor, Codex) in parallel on one r
 - [Eval agents that delegate: helper agents in Waza with agent_directories](https://dev.to/spboyer/eval-agents-that-delegate-helper-agents-in-waza-with-agentdirectories-576h) (dev.to) - A lot of agents I see now don't work alone. A code reviewer asks a security agen
-- [Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)](https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf) (dev.to) - AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering 
 
 ---
 
@@ -96,11 +96,11 @@
 
 ### 相关文章资源
 
-- [Split Markdown tables for RAG without losing the header row](https://dev.to/tidybytetools/split-markdown-tables-for-rag-without-losing-the-header-row-4e1f) (dev.to) - When a table is split across chunks, copy the header row to every part. A short 
-- [Turn a web page into clean Markdown for RAG (HTML to Markdown)](https://dev.to/tidybytetools/turn-a-web-page-into-clean-markdown-for-rag-html-to-markdown-5c79) (dev.to) - Keep headings, lists and tables, drop menus, footers and cookie banners, then sp
-- [Free MCP servers for PDFs and documents: MarkItDown, Docling, and two small tools](https://dev.to/tidybytetools/free-mcp-servers-for-pdfs-and-documents-markitdown-docling-and-two-small-tools-2oc2) (dev.to) - Which free document MCP server fits your files: many file types, scanned PDFs, o
-- [Stop Letting LLMs Re-Serialize 50-Field Payloads Between Tool Calls: The business_id Archive Pattern (Real MCP Postmortem)](https://dev.to/moss_chan_15cdefc01087a6e/stop-letting-llms-re-serialize-50-field-payloads-between-tool-calls-the-businessid-archive-4cdg) (dev.to) - If you build multi-turn AI agents that call domain APIs over REST or MCP, you wi
-- [Managing Conversational Memory in My Voice-Powered Game](https://dev.to/blackgirlbytes/managing-conversational-memory-in-my-voice-powered-game-3464) (dev.to) - Originally published on LinkedIn · December 16, 2026  When I was a kid, I used t
+- [Shipping an Agent-Ready /.well-known Stack: agent.json, api-catalog, and Official MCP Registry](https://dev.to/niranjan_kurambhatti/shipping-an-agent-ready-well-known-stack-agentjson-api-catalog-and-official-mcp-registry-28el) (dev.to) - How we paired RFC 9727 api-catalog, agent.json, llms.txt, and Official MCP Regis
+- [The Dangerous Tool Failure Is the One That Looks Like Success](https://dev.to/albertomontagnese/the-dangerous-tool-failure-is-the-one-that-looks-like-success-3a43) (dev.to) - In a new 7,199-episode study, agents almost never answered after a visible searc
+- [2026-12 LLM API Pricing Compared: GPT-6, Claude 5.6, Gemini 4, DeepSeek V4 & Grok 4.7 (21 Models)](https://dev.to/1sectools/2026-12-llm-api-pricing-compared-gpt-6-claude-56-gemini-4-deepseek-v4-grok-47-21-models-5b3e) (dev.to) - Per-million prices look harmless in a pricing table — $0.10 here, $8.00 there. R
+- [What Changed in MCP 2026-07-28: Sampling, Logging, Roots and More (MCP Series, Part 3)](https://dev.to/aws-builders/what-changed-in-mcp-2026-07-28-sampling-logging-roots-and-more-mcp-series-part-3-2ak6) (dev.to) - What changed in the new MCP 2026-07-28 version
+- [Facts produced only 2 of our study's 52 divergences](https://dev.to/getmultio/facts-produced-only-2-of-our-studys-52-divergences-4oh2) (dev.to) - Across our whole divergence study, we flagged 52 material divergences between fi
 
 ---
 
@@ -124,11 +124,11 @@
 
 ### 相关文章资源
 
-- [Why 20,000-Word Transcripts Break Vault Search: Dual-Note Obsidian Exports & Vectorless Local BM25](https://dev.to/vincent_zhao_89bb1bd2fdaf/why-20000-word-transcripts-break-vault-search-dual-note-obsidian-exports-vectorless-local-bm25-2dn3) (dev.to) - Putting an executive summary and a full verbatim podcast transcript inside a sin
-- [Building LegalIndiaAI: Inside the Architecture of an AI-Powered Legal Research Platform](https://dev.to/neelam_jain/building-legalindiaai-inside-the-architecture-of-an-ai-powered-legal-research-platform-1ibn) (dev.to) - Building LegalIndiaAI: An AI-Powered Legal Research Platform for India   How we 
-- [RAG sobre tus repos: un agente de QA con Amazon Bedrock](https://dev.to/andres_dfx/rag-sobre-tus-repos-un-agente-de-qa-con-amazon-bedrock-2h78) (dev.to) - Un agente en AWS Lambda que indexa repositorios con Titan Embeddings y FAISS, re
-- [A docs assistant that cites sources and says "I don't know"](https://dev.to/axidort/a-docs-assistant-that-cites-sources-and-says-i-dont-know-45g3) (dev.to) - A docs assistant fails in two ways. It answers wrongly with confidence, or it an
-- [Before adding a vector index to my RAG server, I measured where search time went](https://dev.to/ahmed_manai/before-adding-a-vector-index-to-my-rag-server-i-measured-where-search-time-went-39c2) (dev.to) - The roadmap of docs-rag-mcp, my local RAG server for Claude and Copilot, said "a
+- [How to encode ticket triage as an agent skill](https://dev.to/conorbronsdon/how-to-encode-ticket-triage-as-an-agent-skill-1ek9) (dev.to) - Encode triage as a plain-English skill over tier, health, and strategic value, a
+- [Public Web Content Search: Provenance Gates for Untrusted Marketplace Research Features](https://dev.to/garrisonsterling2693/public-web-content-search-provenance-gates-for-untrusted-marketplace-research-features-4m2k) (dev.to) - Short answer: treat public pages as hostile input and make provenance a required
+- [How to Search Public Web Content: Provenance Gates for a Logistics Research Feature](https://dev.to/dawnli2026/how-to-search-public-web-content-provenance-gates-for-a-logistics-research-feature-3g9o) (dev.to) - TL;DR — For a logistics research feature, search results are leads, not evidence
+- [How to Trace RAG Hallucination Across 4 Tenant Ask-Your-Docs Chatbot Answers](https://dev.to/paxtonshaw1459/how-to-trace-rag-hallucination-across-4-tenant-ask-your-docs-chatbot-answers-45o) (dev.to) - How to Trace RAG Hallucination Across 4 Tenant Ask-Your-Docs Chatbot Answers   A
+- [Public Web Content Search for Research Features: Provenance Under Hostile Pages](https://dev.to/ulricdonovan1564/public-web-content-search-for-research-features-provenance-under-hostile-pages-467g) (dev.to) - Short answer: For a research feature that searches public web content, record pr
 
 ---
 
@@ -147,7 +147,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (47题)
+### 已积累题目 (48题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -265,6 +265,9 @@
   - 摘要: 上下文引用代理系统是一种Agent设计模式，旨在解决长上下文或复杂对话中信息丢失和幻觉问题。
 1. 核心概念：Agent在生成回复时，不仅输出答案，还显式标注答案所依赖的上下文片段或来源索引。
 2. ...
+- [高级] **从零实现Agent的思考预算（Thinking Budgets）**
+  - 考点: 思考token预算控制, 推理模型extended thinking, 成本与质量权衡
+  - 摘要: 思考预算（thinking budget）是控制推理型LLM（如Claude extended thinking、DeepSeek-R1）在生成最终答案前允许消耗的思考token上限的机制。从零实现要...
 - [中级] **使用LangGraph构建新闻摘要Agent**
   - 考点: LangGraph状态图, 节点与边, 状态管理
   - 摘要: 1. LangGraph通过将工作流建模为状态图来构建Agent，核心概念包括状态、节点和边。2. 在新闻摘要Agent中，状态用于存储当前处理的新闻URL、抓取的原始文本和最终摘要。3. 节点代表具...
@@ -337,11 +340,11 @@
 
 ### 相关文章资源
 
-- [Welcome to Glass Town: Building a Software Factory With a Paper Trail](https://dev.to/blackgirlbytes/welcome-to-glass-town-building-a-software-factory-with-a-paper-trail-1oh9) (dev.to) - Originally published on LinkedIn · September 30, 2026    If you’re on Twitter, i
-- [Jev Might Save Your Relationship 😉](https://dev.to/blackgirlbytes/jev-might-save-your-relationship-2idl) (dev.to) - Originally published on LinkedIn · September 18, 2026  In one of my past newslet
-- [Tools vs. Peers: When to Use MCP and A2A in Agentic AI](https://dev.to/sreeni5018/tools-vs-peers-when-to-use-mcp-and-a2a-in-agentic-ai-2i93) (dev.to) - As enterprises increasingly adopt agentic AI, one architectural question frequen
-- [The tool said "ok". The oven was broken.](https://dev.to/malek_mahmoud_0cffa1f9558/the-tool-said-ok-the-oven-was-broken-ioh) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
-- [Why I Stopped Letting AI Agents Take Screenshots of My Desktop](https://dev.to/utkarsh__/why-i-stopped-letting-ai-agents-take-screenshots-of-my-desktop-2ab5) (dev.to) - How a 40-step Notepad task ballooned to 2.41 million tokens — and what happened 
+- [My Five AI Judges Were Never the Problem. Nobody Had Told Them What I Wanted.](https://dev.to/stefan_nitu/my-five-ai-judges-were-never-the-problem-nobody-had-told-them-what-i-wanted-55p1) (dev.to) - For eight months I let an AI agent evolve itself. In post #8 it found out that s
+- [Letting an agent read your EDI feed safely](https://dev.to/gatewright/letting-an-agent-read-your-edi-feed-safely-31ce) (dev.to) - Every B2B team is being asked the same question this year: can an AI agent watch
+- [Two engineers made the same mistake. My agent blamed the unlucky one.](https://dev.to/sara_bezjak/two-engineers-made-the-same-mistake-my-agent-blamed-the-unlucky-one-2def) (dev.to) - This is a submission for the Sentry Agent Tracing Challenge           What I Bui
+- [Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.](https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj) (dev.to) - Around turn 30 of a long session, an agent starts quietly lying. It summarizes w
+- [How to Use Claude Code in Your Browser](https://dev.to/eivindkjosbakken/how-to-use-claude-code-in-your-browser-5d3e) (dev.to) - Learn how to apply coding agents to verify work in your browser.
 
 ---
 
@@ -365,11 +368,11 @@
 
 ### 相关文章资源
 
-- [I built a dental clinic's talking front desk from a blank page, over MCP (every prompt included)](https://dev.to/abhigyan_singh_bc1f543385/i-built-a-dental-clinics-talking-front-desk-from-a-blank-page-over-mcp-every-prompt-included-4p6k) (dev.to) - Starter kits are the quick way to get a Selvia AI avatar running. This time I wa
-- [We left our CRM and let Claude write to a new one. Here is what broke](https://dev.to/andrew_fromhiretop_7424c/we-left-our-crm-and-let-claude-write-to-a-new-one-here-is-what-broke-5he0) (dev.to) - Our sales team worked in Pipedrive for about eight years. In November we moved t
-- [Checking whether a cited paper actually says what you claim: building SourceCheck, an MCP server and Claude plugin](https://dev.to/suryanshuverma0/checking-whether-a-cited-paper-actually-says-what-you-claim-building-sourcecheck-an-mcp-server-2imf) (dev.to) - AI writing tools produce two kinds of citation errors. The obvious one is the in
-- [How to Deploy a Remote MCP Server with FastMCP, Caddy and HTTPS](https://dev.to/instanceofgod/how-to-deploy-a-remote-mcp-server-with-fastmcp-caddy-and-https-28n5) (dev.to) - Most first MCP servers run on your own laptop. I wanted mine to be remote and pr
-- [470 MCP tool lists changed in two days. A third kept their version](https://dev.to/vsynary/470-mcp-tool-lists-changed-in-two-days-a-third-kept-their-version-1eb) (dev.to) - 470 MCP tool-list changes from 13 to 15 December 2026: 68% rewrote a description
+- [What Crawling 448,408 European Online Stores Taught Us (56.6% Non-Shopify, Local Payment Walls & a 16x Klaviyo Gap)](https://dev.to/velagrid/what-crawling-448408-european-online-stores-taught-us-566-non-shopify-local-payment-walls-a-4b2b) (dev.to) - Most e-commerce benchmarks you read online are built from US-centric Shopify lis
+- [Zero-GPU Programmatic Video at 69 FPS: Turning JSON Benchmarks into MP4 + GIF + SRT for $0.00054 in Compute](https://dev.to/ddr12/zero-gpu-programmatic-video-at-69-fps-turning-json-benchmarks-into-mp4-gif-srt-for-000054-in-5224) (dev.to) - Why pixel-diffusion models fail at charts and numbers, and how piping Python/Pil
+- [We Live-Probed 40 Remote MCP Registry Servers: 18 Handshake OK, 14 Unreachable/5xx](https://dev.to/kevinwei-dev/we-live-probed-40-remote-mcp-registry-servers-18-handshake-ok-14-unreachable5xx-2dc5) (dev.to) - ProbeGrid (LiveProbe) sends transport-aware JSON-RPC 2.0 initialize requests to 
+- [SkyTux: an open source Skydive alternative for Linux, for Claude Code on KDE and GNOME](https://dev.to/yusuf_yonturk/skytux-an-open-source-skydive-alternative-for-linux-for-claude-code-on-kde-and-gnome-123d) (dev.to) - SkyTux is a free, open source MCP server that lets Claude Code see and use the w
+- [One MCP memory across your machines, with no server and no merge conflicts](https://dev.to/sequico/one-mcp-memory-across-your-machines-with-no-server-and-no-merge-conflicts-390e) (dev.to) - We run coding agents on a workstation, a laptop and a small server, and they kep
 
 ---
 
@@ -442,10 +445,11 @@
 
 ### 相关文章资源
 
-- [LangChain vs LangGraph: Start With Plain Code, Add the Runtime When State Gets Hard](https://dev.to/iictp/langchain-vs-langgraph-start-with-plain-code-add-the-runtime-when-state-gets-hard-3cid) (dev.to) - Four names keep showing up in agent projects, and they do four different jobs. C
-- [Why VoiceHueTTS.invoke() can succeed without giving you an MP3](https://dev.to/voicehue/why-voicehuettsinvoke-can-succeed-without-giving-you-an-mp3-4io7) (dev.to) - A job prints “MP3 audio is ready.” The next step saves that string as announceme
-- [I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily + Gemini)](https://dev.to/firdaouss_bekour_22/i-built-a-multi-agent-investment-analyst-with-langgraph-supervisor-tavily-gemini-57fk) (dev.to) - I Built a Multi-Agent Investment Analyst with LangGraph (Supervisor + Tavily +..
-- [AI agent framework releases, Nov 1 to Dec 15, 2026: what changed and what can break an upgrade](https://dev.to/sthenostechnologies/ai-agent-framework-releases-nov-1-to-dec-15-2026-what-changed-and-what-can-break-an-upgrade-2gc0) (dev.to) - Seven of the nine frameworks in our AI agent framework comparison, and Microsoft
+- [Building a multi-agent system with LangGraph: PortfolioGraph](https://dev.to/nenhibi/building-a-multi-agent-system-with-langgraph-portfoliograph-2l2l) (dev.to) - The problem   Following a portfolio means reading positions, checking prices and
+- [A multi-agent clinical report system with LangGraph](https://dev.to/rio_r_7da78ce222ae17ae95e/a-multi-agent-clinical-report-system-with-langgraph-2ke2) (dev.to) - How I built a supervisor + 3 agents with LangGraph that turns a patient monitori
+- [Construindo uma aplicação Text-to-SQL com Python, DuckDB e LangChain (Parte 2)](https://dev.to/yurisales/construindo-uma-aplicacao-text-to-sql-com-python-duckdb-e-langchain-parte-2-486p) (dev.to) - Aprenda a validar o SQL gerado pelo modelo com o SQLGlot e a testar as restriçõe
+- [Google Agents CLI Extensions: Override Commands, LangChain](https://dev.to/abdullah_almania_be4b69d4/google-agents-cli-extensions-override-commands-langchain-49cd) (dev.to) - Originally published on ClueTrove.  Google’s Agents CLI now lets you override or
+- [Set Up LangChain Deep Agents and Read Conversation History](https://dev.to/networkandcode/set-up-langchain-deep-agents-and-read-conversation-history-282m) (dev.to) - Let's continue from the previous post. Here, we will be moving from create_agent
 
 ---
 
@@ -459,10 +463,6 @@
 - DAG Agents
 - 角色分配与任务编排
 - Agent间通信协议
-
-### 相关文章资源
-
-- [Classify multi-agent failures and keep the traces](https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n) (dev.to) - Tag each agent step with a failure class and skill-specific checks, then keep th
 
 ---
 
@@ -500,6 +500,10 @@
   - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
   - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
 1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
+
+### 相关文章资源
+
+- [Codex CLI in Practice (2026): Install, Sandboxing, AGENTS.md & Usage Limits](https://dev.to/aitopupio/codex-cli-in-practice-2026-install-sandboxing-agentsmd-usage-limits-545g) (dev.to) - Codex CLI is OpenAI's open-source terminal coding agent (written in Rust, Apache
 
 ---
 
