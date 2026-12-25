@@ -2,6 +2,12 @@
 
 > 按日期倒序排列
 
+## 2026-12-25
+
+- [算法] [中级] [灯泡开关 II（Bulb Switcher II）](13-算法/灯泡开关-II（Bulb-Switcher-II）.md)
+- [理论] [中级] [Agent 的 12-Factor 原则之第二条](04-Agent基础与架构原则/Agent-的-12-Factor-原则之第二条.md)
+- [理论] [初级] [Python的is关键字](14-编程基础/Python的is关键字.md)
+
 ## 2026-12-24
 
 - [算法] [中级] [灯泡开关（Bulb Switcher）](13-算法/灯泡开关（Bulb-Switcher）.md)
