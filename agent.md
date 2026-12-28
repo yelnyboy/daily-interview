@@ -86,9 +86,11 @@
   - 考点: 上下文窗口管理, 读写循环, 信息压缩与裁剪
   - 摘要: 上下文工程是提示词工程的进化版，指系统性地管理进入 LLM 上下文窗口的所有信息，是构建可靠 Agent 的核心技能。核心要点：
 1. 上下文窗口是稀缺资源：LLM 的注意力有限且存在“迷失在中间”问...
-- [高级] **分布式系统面试连环炮**
-  - 考点: CAP/BASE 理论, 分布式事务（2PC/TCC/Saga）, Raft/Paxos 共识算法
-  - 摘要: 分布式系统面试常以连环炮形式考察知识体系，典型问题链如下：1) CAP 理论：一致性、可用性、分区容错三者不可兼得，网络分区必然存在，故只能在 CP 与 AP 间取舍，如 ZooKeeper 偏 CP...
+- [中级] **分布式系统面试连环炮**
+  - 考点: CAP与BASE理论, 分布式事务（2PC/TCC/Saga）, 分布式锁（Redis/ZooKeeper）
+  - 摘要: 分布式系统面试通常采用连环追问的方式考察知识深度，常见主线如下：
+
+1. CAP理论：分布式系统在一致性（C）、可用性（A）、分区容错性（P）三者中最多同时满足两个；由于网络分区不可避免，实际是在CP...
 - [高级] **分布式系统面试连环炮（核心概念串讲）**
   - 考点: CAP 与 BASE 取舍, 分布式事务方案对比（2PC/TCC/消息最终一致）, 分布式锁实现与陷阱
   - 摘要: 分布式系统面试通常按“连环炮”式层层深入，核心考察点如下：
@@ -97,10 +99,10 @@
 ### 相关文章资源
 
 - [AI Audit Evidence, Part 18: Let the package sign what it cannot see](https://dev.to/rain6fish/ai-audit-evidence-part-18-let-the-package-sign-what-it-cannot-see-2ckf) (dev.to) - An auditor receives one file, not a system. The offline tool runs, and every che
+- [Apakah makin banyak subagent Claude Code makin cepat selesai? Dihitung dengan graf tugas dan satu run osFoundry](https://dev.to/bbt-id/apakah-makin-banyak-subagent-claude-code-makin-cepat-selesai-dihitung-dengan-graf-tugas-dan-satu-4ea0) (dev.to) - Dua belas subagent Claude Code, bukan tiga, seharusnya empat kali lebih cepat. D
 - [How to Prevent Duplicate Charges on Async AI Image & Video APIs with Idempotency-Key](https://dev.to/chenzhong/how-to-prevent-duplicate-charges-on-async-ai-image-video-apis-with-idempotency-key-547c) (dev.to) - If you have ever integrated an async AI image or video generation API in product
 - [How 1.6 Billion AI Tokens Cost About $30](https://dev.to/archstack/how-16-billion-ai-tokens-cost-about-30-187j) (dev.to) - Why agents resend everything on every step, and how prompt caching changes the b
 - [Teaching AI means auditing the textbook: we re-checked all 26,403 shipped rows](https://dev.to/springofwindslabs/teaching-ai-means-auditing-the-textbook-we-re-checked-all-26403-shipped-rows-1kd2) (dev.to) - We run a small lab in Atami, Japan, building textbooks for AI — training dataset
-- [Detecting Silent LLM API Downgrades and Quantization with a 4-Layer Fingerprinting Engine](https://dev.to/yingwei_le/detecting-silent-llm-api-downgrades-and-quantization-with-a-4-layer-fingerprinting-engine-121e) (dev.to) - If you route production traffic through third-party LLM gateways, aggregators, o
 
 ---
 
