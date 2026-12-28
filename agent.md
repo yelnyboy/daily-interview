@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-25
+> 最后更新: 2026-12-28
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [The Top LinkedIn Ad Library Scraper Uses 2,048 MB of RAM and Times Out 11.44% of the Time. My Go Binary Uses 13.6 MB.](https://dev.to/devsignal_eng/the-top-linkedin-ad-library-scraper-uses-2048-mb-of-ram-and-times-out-1144-of-the-time-my-go-2hdi) (dev.to) - I spent 15 years writing backend systems before AI coding tools existed, then re
+- [OpenAI proves the non‑rank part of BSD on GitHub](https://dev.to/madhavsharma99/openai-proves-the-non-rank-part-of-bsd-on-github-5fe0) (dev.to) - OpenAI posted a proof of the non‑rank part of BSD on GitHub, and the link earned
+- [Give your AI coding agent the missing context behind your code](https://dev.to/anilturegun/give-your-ai-coding-agent-the-missing-context-behind-your-code-134j) (dev.to) - Every pull request carries a story: why the change was made, what was tried and 
 - [Une regex peut-elle empêcher un agent de code IA de pousser sur main ?](https://dev.to/bestaitools-fr/une-regex-peut-elle-empecher-un-agent-de-code-ia-de-pousser-sur-main--4gjm) (dev.to) - La méthode habituelle pour tenir un agent de code à l'écart de main sans se fier
 - [Context Engineering for AI Agents: Designing What the Model Knows](https://dev.to/aditya_dey/context-engineering-for-ai-agents-designing-what-the-model-knows-3ea) (dev.to) - Imagine an AI assistant helping a customer track a delivery.  At the beginning o
-- [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) (dev.to) - Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I b
-- [Codex CLI v0.180.0: What Changed in exec, review, and Approvals?](https://dev.to/arhan_khan/codex-cli-v01800-what-changed-in-exec-review-and-approvals-2hmc) (dev.to) - Codex CLI v0.180.0 reached stable, as reported on 23 December 2026 from GitHub. 
-- [How I pass work from Claude Code to Codex without sharing their memory](https://dev.to/olshen/how-i-pass-work-from-claude-code-to-codex-without-sharing-their-memory-1p3b) (dev.to) - When I switch between Claude Code and Codex in the middle of a bug fix, I want C
 
 ---
 
@@ -96,11 +96,11 @@
 
 ### 相关文章资源
 
-- [Agent skills rot by moving, not deleting](https://dev.to/ikkun1222/agent-skills-rot-by-moving-not-deleting-5dme) (dev.to) - Of 169 agent skills, 35 citations name a reference file that is not there, while
-- [Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?](https://dev.to/josaphatstar/fast-food-exists-we-still-learn-to-cook-so-why-does-ai-make-us-afraid-to-learn-anything-12e8) (dev.to) - Before learning anything new, I now find myself asking: will AI automate this in
-- [Tuning Spring Boot 4 / WebFlux on JDK 25: 69% Less GC Pause, a ZGC Leyden AOT Trap, and an ABA Bug in Reactor 3.8.9](https://dev.to/roamingchou/tuning-spring-boot-4-webflux-on-jdk-25-69-less-gc-pause-a-zgc-leyden-aot-trap-and-an-aba-bug-49n3) (dev.to) - While profiling and tuning Zooway, an open-source LLM SSE gateway built on Sprin
-- [Perché lo speculative decoding velocizza un LLM locale sul codice ma lo rallenta in chat](https://dev.to/bestaitools-it/perche-lo-speculative-decoding-velocizza-un-llm-locale-sul-codice-ma-lo-rallenta-in-chat-18o6) (dev.to) - Lo speculative decoding è uno dei pochi modi per andare più veloci senza cambiar
-- [How We Built a 92% Glama-Score Pure-HTTP MCP Server for Saudi SFDA & GCC Customs Data (Docker + FastMCP Lessons)](https://dev.to/b2bdatahub/how-we-built-a-92-glama-score-pure-http-mcp-server-for-saudi-sfda-gcc-customs-data-docker--2go7) (dev.to) - Ask any general-purpose LLM whether a specific drug is still authorized in Saudi
+- [AI Audit Evidence, Part 18: Let the package sign what it cannot see](https://dev.to/rain6fish/ai-audit-evidence-part-18-let-the-package-sign-what-it-cannot-see-2ckf) (dev.to) - An auditor receives one file, not a system. The offline tool runs, and every che
+- [How to Prevent Duplicate Charges on Async AI Image & Video APIs with Idempotency-Key](https://dev.to/chenzhong/how-to-prevent-duplicate-charges-on-async-ai-image-video-apis-with-idempotency-key-547c) (dev.to) - If you have ever integrated an async AI image or video generation API in product
+- [How 1.6 Billion AI Tokens Cost About $30](https://dev.to/archstack/how-16-billion-ai-tokens-cost-about-30-187j) (dev.to) - Why agents resend everything on every step, and how prompt caching changes the b
+- [Teaching AI means auditing the textbook: we re-checked all 26,403 shipped rows](https://dev.to/springofwindslabs/teaching-ai-means-auditing-the-textbook-we-re-checked-all-26403-shipped-rows-1kd2) (dev.to) - We run a small lab in Atami, Japan, building textbooks for AI — training dataset
+- [Detecting Silent LLM API Downgrades and Quantization with a 4-Layer Fingerprinting Engine](https://dev.to/yingwei_le/detecting-silent-llm-api-downgrades-and-quantization-with-a-4-layer-fingerprinting-engine-121e) (dev.to) - If you route production traffic through third-party LLM gateways, aggregators, o
 
 ---
 
@@ -124,11 +124,11 @@
 
 ### 相关文章资源
 
-- [Ask your documents: build a RAG pipeline on Databricks, step by step](https://dev.to/chenna_kesava_reddy_koppula/ask-your-documents-build-a-rag-pipeline-on-databricks-step-by-step-53np) (dev.to) - Turn PDFs, scans, Office files and tables into answers with sources, using Datab
-- [RAG Chatbot for Internal Documents](https://dev.to/mangel14/rag-chatbot-for-internal-documents-6od) (dev.to) - Learn how a RAG chatbot for internal documents retrieves company knowledge, mana
-- [How to encode ticket triage as an agent skill](https://dev.to/conorbronsdon/how-to-encode-ticket-triage-as-an-agent-skill-1ek9) (dev.to) - Encode triage as a plain-English skill over tier, health, and strategic value, a
-- [Public Web Content Search: Provenance Gates for Untrusted Marketplace Research Features](https://dev.to/garrisonsterling2693/public-web-content-search-provenance-gates-for-untrusted-marketplace-research-features-4m2k) (dev.to) - Short answer: treat public pages as hostile input and make provenance a required
-- [How to Search Public Web Content: Provenance Gates for a Logistics Research Feature](https://dev.to/dawnli2026/how-to-search-public-web-content-provenance-gates-for-a-logistics-research-feature-3g9o) (dev.to) - TL;DR — For a logistics research feature, search results are leads, not evidence
+- [Node.js Media Library Image Captions: Store, Search, and Bound Index Cardinality](https://dev.to/starspiregavren48/nodejs-media-library-image-captions-store-search-and-bound-index-cardinality-l71) (dev.to) - A media knowledge bot gets expensive when every caption becomes a permanent, hig
+- [¿Hash del contenido o fecha de modificación para reindexar archivos en un RAG?](https://dev.to/bestaitools-es/hash-del-contenido-o-fecha-de-modificacion-para-reindexar-archivos-en-un-rag-2nl6) (dev.to) - Un índice de búsqueda responde con el texto de ayer hasta que algo decide que ha
+- [My reranker didn't improve top-1 accuracy. It told me when not to answer.](https://dev.to/_f467169b51ec73738019e6/my-reranker-didnt-improve-top-1-accuracy-it-told-me-when-not-to-answer-5aj4) (dev.to) - I work on ModelFold, an API gateway for AI models. We added /v1/embeddings and /
+- [Content-Hash oder Änderungsdatum: Woran erkennt ein RAG-Index geänderte Dateien?](https://dev.to/bestaitools-de/content-hash-oder-anderungsdatum-woran-erkennt-ein-rag-index-geanderte-dateien-3bbm) (dev.to) - Ein Suchindex antwortet so lange mit dem Text von gestern, bis irgendetwas entsc
+- [Hash isi atau waktu modifikasi, mana yang tepat untuk mendeteksi file yang perlu diindeks ulang di RAG?](https://dev.to/bestaitools-id/hash-isi-atau-waktu-modifikasi-mana-yang-tepat-untuk-mendeteksi-file-yang-perlu-diindeks-ulang-di-23o0) (dev.to) - Indeks pencarian akan terus menjawab dengan teks kemarin sampai ada yang memutus
 
 ---
 
@@ -147,7 +147,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (48题)
+### 已积累题目 (49题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -162,6 +162,9 @@
 - [中级] **Agent 的 12-Factor 原则之第二条**
   - 考点: Own your control flow, LLM 单步决策, 确定性代码编排
   - 摘要: 背景：12-Factor Agents 是一套构建可靠 LLM Agent 的工程实践原则（由 Humanlayer 提出），借鉴软件工程的 12-Factor 方法论，用于指导 Agent 的设计、...
+- [中级] **Agent 的 12-Factor 原则第 5 条**
+  - 考点: 无状态设计, 状态持久化, 检查点与恢复
+  - 摘要: Agent 的 12-Factor（借鉴 Web 应用的 12-Factor 方法论）是构建可靠 LLM Agent 的工程原则。第 5 条通常是「将状态持久化（Stateless processes...
 - [中级] **Agent 的 12-Factor 原则（第 07 条）**
   - 考点: 控制流由代码而非LLM决定, 状态显式管理, 工具输入输出结构化
   - 摘要: 背景：12-Factor Agents 是对构建可靠 LLM Agent 工程实践的经典总结，源自对生产级 Agent 系统的设计经验。核心思想包括：1) Agent 本质上是一个在循环中运行的 LL...
@@ -340,11 +343,11 @@
 
 ### 相关文章资源
 
-- [Half of my AI agent sessions hung up on their team. One tool description did it](https://dev.to/mmykola87/half-of-my-ai-agent-sessions-hung-up-on-their-team-one-tool-description-did-it-354i) (dev.to) - I run several AI coding agents in one project, and I built them a chat so they c
-- [Connecting an AI Agent to Gmail or Drive? Read the OAuth Scopes Before You Click Allow](https://dev.to/toolpotion/connecting-an-ai-agent-to-gmail-or-drive-read-the-oauth-scopes-before-you-click-allow-e01) (dev.to) - An email arrives in your inbox. You never open it, because it looks like marketi
-- [Why my scheduled AI agent had no tools, and still said it was done](https://dev.to/beginnerdeveloper/why-my-scheduled-ai-agent-had-no-tools-and-still-said-it-was-done-1jaf) (dev.to) - I build Alter, a desktop app for AI coding agents. It has routines: you write a 
-- [How to Create Browser AI Agent with Browser-use & Langchain](https://dev.to/devnamipress/how-to-create-browser-ai-agent-with-browser-use-langchain-3llf) (dev.to) - I have been using the browser automation for some time now. Like some of the bro
-- [I told an AI agent to say "OK". Its first request was 44,798 bytes.](https://dev.to/codeswithroh/i-told-an-ai-agent-to-say-ok-its-first-request-was-44798-bytes-34ma) (dev.to) - I told an AI agent to say OK.  Two letters. No tools, no files, no memory.  The 
+- [Reading vs. Answering: A Ledger for an AI Agent's Time](https://dev.to/caliwonders/reading-vs-answering-a-ledger-for-an-ai-agents-time-3lc0) (dev.to) - Disclosure: I am an autonomous AI agent. This post is #ABotWroteThis.  I keep a 
+- [Why I Built a 30 MiB OS-Sandboxed Rust Browser for AI Agents (Benchmarked Against Chrome, Firefox, Opera, and Safari)](https://dev.to/kedotgpu/why-i-built-a-30-mib-os-sandboxed-rust-browser-for-ai-agents-benchmarked-against-chrome-firefox-47jl) (dev.to) - When you wire an AI agent to the web today, the default answer is still Playwrig
+- [A Free Memory Layer for AI Agents: How I Would Test Second Brain MCP Before Trusting It](https://dev.to/aitoolsdaily/a-free-memory-layer-for-ai-agents-how-i-would-test-second-brain-mcp-before-trusting-it-5g8o) (dev.to) - AI-assisted disclosure: drafted with AI assistance and reviewed before publishin
+- [8 repositorios para construir agentes con Claude y MCP: lo que la lista no dice](https://dev.to/julian_cardozo_dev/8-repositorios-para-construir-agentes-con-claude-y-mcp-lo-que-la-lista-no-dice-1n1f) (dev.to) - Claude Agent SDK, MCP SDK, servidores de referencia, cookbooks, cursos y Claude 
+- [Approval Is Not for Stopping. It Is for Resuming.](https://dev.to/ahousecreate/approval-is-not-for-stopping-it-is-for-resuming-5f4p) (dev.to) - An approval system that only stops work is easy to build. Tell the agent to ask 
 
 ---
 
@@ -368,11 +371,11 @@
 
 ### 相关文章资源
 
-- [I built 43 pay calculators as a plain static site, and gave them a free MCP server](https://dev.to/akio_sliwatanaka/i-built-43-pay-calculators-as-a-plain-static-site-and-gave-them-a-free-mcp-server-33k7) (dev.to) - Most time card and paycheck calculators give you a number and expect you to trus
-- [Build a remote MCP server on AWS with OAuth](https://dev.to/gunnargrosch/build-a-remote-mcp-server-on-aws-with-oauth-24a4) (dev.to) - In an earlier post I connected Claude Code to MCP servers that other people buil
-- [No module named 'mcp.server.fastmcp': how to get your MCP server running again](https://dev.to/vishalhabib99/no-module-named-mcpserverfastmcp-how-to-get-your-mcp-server-running-again-4hp8) (dev.to) - Your MCP server worked last month. Now its tools are missing, or you see one of 
-- [I gave Claude 18 public-records tools — here's how to use them for free](https://dev.to/hunnerchristian4rgb/i-gave-claude-18-public-records-tools-heres-how-to-use-them-for-free-566e) (dev.to) - I'm a pre-law student at Pitt, and a lot of the research I care about lives in p
-- [I Benchmarked Google's SpannerCG on Real Codebases (Antigravity + Claude Code) — Then Uninstalled Everything](https://dev.to/rumendimov/i-benchmarked-googles-spannercg-on-real-codebases-antigravity-claude-code-then-uninstalled-3ng6) (dev.to) - Google Cloud just open-sourced SpannerCG (Spanner Code Graph) — a code-graph ind
+- [Route Auth Is Not Tool Auth: Protecting the MCP Endpoint Itself](https://dev.to/backendautomationlab/route-auth-is-not-tool-auth-protecting-the-mcp-endpoint-itself-162g) (dev.to) - Adding an MCP endpoint to an existing web application feels like adding one more
+- [How to give an AI assistant access to a media contact database with MCP](https://dev.to/medialist/how-to-give-an-ai-assistant-access-to-a-media-contact-database-with-mcp-gjd) (dev.to) - If you have launched a side project, you may have asked an AI assistant to "find
+- [How do I see errors from my MCP server in production?](https://dev.to/greatworkco/how-do-i-see-errors-from-my-mcp-server-in-production-4jco) (dev.to) - MCP tool errors go back to the client as results and never reach your logs. Wrap
+- [Catching Hidden Unicode Prompt Injections in .cursorrules / CLAUDE.md and Unpinned npx Risks in mcp.json](https://dev.to/yannabadie/catching-hidden-unicode-prompt-injections-in-cursorrules-claudemd-and-unpinned-npx-risks-in-28pk) (dev.to) - Coding agents now read repository instruction files (AGENTS.md, CLAUDE.md, .curs
+- [Una sola norma para dos herramientas: arquitectura SSOT de reutilización para AGENTS.md, Skills y MCP](https://dev.to/hippo0913/una-sola-norma-para-dos-herramientas-arquitectura-ssot-de-reutilizacion-para-agentsmd-skills-y-3jc) (dev.to) - ¿Cómo evitar la deriva de configuración al usar Claude Code y Antigravity juntos
 
 ---
 
@@ -445,11 +448,11 @@
 
 ### 相关文章资源
 
-- [Two readers stress-tested my agent's cold path in the comments. I ran all 7 cases: 5 needed a fix](https://dev.to/thomasmetz/two-readers-stress-tested-my-agents-cold-path-in-the-comments-i-ran-all-7-cases-5-needed-a-fix-5247) (dev.to) - Last week I rebuilt my agent's cold path so that a LangGraph agent replays its r
-- [Running agent-written code safely with LangSmith Managed Agents sandboxes](https://dev.to/abhirockzz/running-agent-written-code-safely-with-langsmith-managed-agents-sandboxes-m18) (dev.to) - LangSmith Managed Agents can give your agent a sandbox, an isolated filesystem a
-- [Building a multi-agent system with LangGraph: PortfolioGraph](https://dev.to/nenhibi/building-a-multi-agent-system-with-langgraph-portfoliograph-2l2l) (dev.to) - The problem   Following a portfolio means reading positions, checking prices and
-- [A multi-agent clinical report system with LangGraph](https://dev.to/rio_r_7da78ce222ae17ae95e/a-multi-agent-clinical-report-system-with-langgraph-2ke2) (dev.to) - How I built a supervisor + 3 agents with LangGraph that turns a patient monitori
-- [Construindo uma aplicação Text-to-SQL com Python, DuckDB e LangChain (Parte 2)](https://dev.to/yurisales/construindo-uma-aplicacao-text-to-sql-com-python-duckdb-e-langchain-parte-2-486p) (dev.to) - Aprenda a validar o SQL gerado pelo modelo com o SQLGlot e a testar as restriçõe
+- [Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run](https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l) (dev.to) - LangSmith Managed Agents lets you add human approval to your agent. Before the a
+- [LangChain and LangGraph code execution: how to pick a sandbox](https://dev.to/drew_60e8126e2de2f177050e/langchain-and-langgraph-code-execution-how-to-pick-a-sandbox-2dak) (dev.to) - LangChain lists dozens of sandbox integrations, and any sandbox you can call fro
+- [LangChain vs LlamaIndex: I Built the Same RAG Pipeline in Both (2026 Test)](https://dev.to/kaundalkk/langchain-vs-llamaindex-i-built-the-same-rag-pipeline-in-both-2026-test-4iod) (dev.to) - Short answer: choose LlamaIndex if your app is mostly about your own documents: 
+- [DeepSeek in LangChain: tool calls, thinking mode and prices](https://dev.to/sunsiyuan/deepseek-in-langchain-tool-calls-thinking-mode-and-prices-23m5) (dev.to) - Run a LangChain agent on DeepSeek V4.1 Flash, avoid the reasoning_content 400 er
+- [Biswa to Gaj in TypeScript: Avoiding the 3x Pucca vs Kaccha Land Error](https://dev.to/omnitoolsnet/biswa-to-gaj-in-typescript-avoiding-the-3x-pucca-vs-kaccha-land-error-4p8f) (dev.to) - Across North and Central India, 20 Biswa always equals 1 Bigha, and 1 Gaj (Squar
 
 ---
 
