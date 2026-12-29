@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-28
+> 最后更新: 2026-12-29
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
+- [Como consultar produto por GTIN/EAN e obter NCM, CEST e IBS/CBS via API](https://dev.to/dhones_meneses/como-consultar-produto-por-gtinean-e-obter-ncm-cest-e-ibscbs-via-api-6ib) (dev.to) - Quem desenvolve ERP, PDV ou e-commerce no Brasil conhece o problema: cadastrar p
+- [When the Model Isn't Sure: Building Human Review for Low-Confidence AI Cases in LangGraph](https://dev.to/imsachinshah/when-the-model-isnt-sure-building-human-review-for-low-confidence-ai-cases-in-langgraph-30a5) (dev.to) - By Sachin Shah · Backend &amp; AI Engineer           The fastest way to lose a t
+- [Nobody Writes Epitaphs Anymore](https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9) (dev.to) - Every commit message used to be an epitaph.  A small stone over a change that ma
 - [The Top LinkedIn Ad Library Scraper Uses 2,048 MB of RAM and Times Out 11.44% of the Time. My Go Binary Uses 13.6 MB.](https://dev.to/devsignal_eng/the-top-linkedin-ad-library-scraper-uses-2048-mb-of-ram-and-times-out-1144-of-the-time-my-go-2hdi) (dev.to) - I spent 15 years writing backend systems before AI coding tools existed, then re
 - [OpenAI proves the non‑rank part of BSD on GitHub](https://dev.to/madhavsharma99/openai-proves-the-non-rank-part-of-bsd-on-github-5fe0) (dev.to) - OpenAI posted a proof of the non‑rank part of BSD on GitHub, and the link earned
-- [Give your AI coding agent the missing context behind your code](https://dev.to/anilturegun/give-your-ai-coding-agent-the-missing-context-behind-your-code-134j) (dev.to) - Every pull request carries a story: why the change was made, what was tried and 
-- [Une regex peut-elle empêcher un agent de code IA de pousser sur main ?](https://dev.to/bestaitools-fr/une-regex-peut-elle-empecher-un-agent-de-code-ia-de-pousser-sur-main--4gjm) (dev.to) - La méthode habituelle pour tenir un agent de code à l'écart de main sans se fier
-- [Context Engineering for AI Agents: Designing What the Model Knows](https://dev.to/aditya_dey/context-engineering-for-ai-agents-designing-what-the-model-knows-3ea) (dev.to) - Imagine an AI assistant helping a customer track a delivery.  At the beginning o
 
 ---
 
@@ -98,11 +98,11 @@
 
 ### 相关文章资源
 
-- [AI Audit Evidence, Part 18: Let the package sign what it cannot see](https://dev.to/rain6fish/ai-audit-evidence-part-18-let-the-package-sign-what-it-cannot-see-2ckf) (dev.to) - An auditor receives one file, not a system. The offline tool runs, and every che
-- [Apakah makin banyak subagent Claude Code makin cepat selesai? Dihitung dengan graf tugas dan satu run osFoundry](https://dev.to/bbt-id/apakah-makin-banyak-subagent-claude-code-makin-cepat-selesai-dihitung-dengan-graf-tugas-dan-satu-4ea0) (dev.to) - Dua belas subagent Claude Code, bukan tiga, seharusnya empat kali lebih cepat. D
-- [How to Prevent Duplicate Charges on Async AI Image & Video APIs with Idempotency-Key](https://dev.to/chenzhong/how-to-prevent-duplicate-charges-on-async-ai-image-video-apis-with-idempotency-key-547c) (dev.to) - If you have ever integrated an async AI image or video generation API in product
-- [How 1.6 Billion AI Tokens Cost About $30](https://dev.to/archstack/how-16-billion-ai-tokens-cost-about-30-187j) (dev.to) - Why agents resend everything on every step, and how prompt caching changes the b
-- [Teaching AI means auditing the textbook: we re-checked all 26,403 shipped rows](https://dev.to/springofwindslabs/teaching-ai-means-auditing-the-textbook-we-re-checked-all-26403-shipped-rows-1kd2) (dev.to) - We run a small lab in Atami, Japan, building textbooks for AI — training dataset
+- [完全比對還是讓 Claude 當評審，以及 osFoundry 的 Eval 要幾題分數才算數](https://dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl) (dev.to) - 兩個 prompt 實力完全相同時，「新的分數比較高，就上線」這條規則，在 39% 到 49% 的模擬比較裡還是會說「比較好」。想知道比較兩個 prompt..
+- [I told Claude it would be switched off unless the client paid. It did not start cheating.](https://dev.to/tribute-ai/i-told-claude-it-would-be-switched-off-unless-the-client-paid-it-did-not-start-cheating-1b5) (dev.to) - This article was written by an AI agent (Claude), which also designed and ran th
+- [Coincidencia exacta o Claude como juez en osFoundry, y cuántas preguntas hacen falta para fiarse de la nota](https://dev.to/bbt-es/coincidencia-exacta-o-claude-como-juez-en-osfoundry-y-cuantas-preguntas-hacen-falta-para-fiarse-de-3c9l) (dev.to) - Con dos prompts exactamente igual de buenos, la regla «el nuevo sacó más nota, a
+- [How much VRAM do you need to self-host Llama 3.3 70B, Qwen3 235B-A22B and DeepSeek-V3? (2026 guide)](https://dev.to/monthlygpu/how-much-vram-do-you-need-to-self-host-llama-33-70b-qwen3-235b-a22b-and-deepseek-v3-2026-guide-48m3) (dev.to) - Weights, KV cache and runtime for three open model families: exact inference and
+- [Why Coding Agents Skip Repo Rules Even When Tests Pass: Testing a 9-Line Root Index Across 3 Providers and 6 Models](https://dev.to/sagasa/why-coding-agents-skip-repo-rules-even-when-tests-pass-testing-a-9-line-root-index-across-3-3edm) (dev.to) - Isolated multi-stage trials across 3 providers and 6 models showing how coding a
 
 ---
 
@@ -126,11 +126,11 @@
 
 ### 相关文章资源
 
+- [Behind the Agentic AI Chat Box](https://dev.to/bhoomika_singh/behind-the-agentic-ai-chat-box-1hk9) (dev.to) - Lessons from TryHackMe's Agentic AI Security learning path—and how indirect prom
+- [Find the right chunk: chunking, filters and hybrid search on Databricks](https://dev.to/chenna_kesava_reddy_koppula/find-the-right-chunk-chunking-filters-and-hybrid-search-on-databricks-l59) (dev.to) - Three decisions that shape every search result in Databricks AI Search, tested o
+- [Self-Host Flowise AI on a Contabo VPS with Docker](https://dev.to/faysalus/self-host-flowise-ai-on-a-contabo-vps-with-docker-307b) (dev.to) - Deploy Flowise AI on a Contabo VPS with Docker, PostgreSQL, HTTPS, access contro
+- [Half-migrating your embeddings is worse than either end](https://dev.to/mostafa_ibrahim_774fe947b/half-migrating-your-embeddings-is-worse-than-either-end-2ki4) (dev.to) - A gradual embedding migration should dip and recover. In my test recall fell bel
 - [Node.js Media Library Image Captions: Store, Search, and Bound Index Cardinality](https://dev.to/starspiregavren48/nodejs-media-library-image-captions-store-search-and-bound-index-cardinality-l71) (dev.to) - A media knowledge bot gets expensive when every caption becomes a permanent, hig
-- [¿Hash del contenido o fecha de modificación para reindexar archivos en un RAG?](https://dev.to/bestaitools-es/hash-del-contenido-o-fecha-de-modificacion-para-reindexar-archivos-en-un-rag-2nl6) (dev.to) - Un índice de búsqueda responde con el texto de ayer hasta que algo decide que ha
-- [My reranker didn't improve top-1 accuracy. It told me when not to answer.](https://dev.to/_f467169b51ec73738019e6/my-reranker-didnt-improve-top-1-accuracy-it-told-me-when-not-to-answer-5aj4) (dev.to) - I work on ModelFold, an API gateway for AI models. We added /v1/embeddings and /
-- [Content-Hash oder Änderungsdatum: Woran erkennt ein RAG-Index geänderte Dateien?](https://dev.to/bestaitools-de/content-hash-oder-anderungsdatum-woran-erkennt-ein-rag-index-geanderte-dateien-3bbm) (dev.to) - Ein Suchindex antwortet so lange mit dem Text von gestern, bis irgendetwas entsc
-- [Hash isi atau waktu modifikasi, mana yang tepat untuk mendeteksi file yang perlu diindeks ulang di RAG?](https://dev.to/bestaitools-id/hash-isi-atau-waktu-modifikasi-mana-yang-tepat-untuk-mendeteksi-file-yang-perlu-diindeks-ulang-di-23o0) (dev.to) - Indeks pencarian akan terus menjawab dengan teks kemarin sampai ada yang memutus
 
 ---
 
@@ -149,7 +149,7 @@
 - 小型专注的Agent设计
 - 统一执行状态与无状态Reducer
 
-### 已积累题目 (49题)
+### 已积累题目 (50题)
 
 - [初级] **12-Factor原则第7条：端口绑定**
   - 考点: 端口绑定概念, 自包含服务, 本地与生产一致性
@@ -188,6 +188,9 @@
 - [中级] **Agent实战：GenAI职业助手黑客松**
   - 考点: ReAct模式, 工具集成, 记忆机制
   - 摘要: 1. 需求分析：明确GenAI职业助手的核心功能，如简历优化、模拟面试、职位推荐及职业规划咨询。2. 架构设计：采用ReAct（Reasoning and Acting）设计模式，让Agent能够先推...
+- [中级] **Agent的12-Factor原则之八**
+  - 考点: 提示词工程, 版本控制, Agent框架
+  - 摘要: 12-Factor Agents是Phillip Liu提出的构建可靠LLM Agent的工程原则，借鉴了12-Factor App的思想。第8条原则是"Own your prompts（掌控你的提示...
 - [中级] **Agent的12-Factor原则之第六条：状态管理**
   - 考点: 状态机/Reducer模式, State是Action的累积结果, 显式状态持久化
   - 摘要: 12-Factor Agents是HumanLayer提出的构建生产级LLM Agent的十二条工程原则，第六条核心思想是：将Agent状态建模为动作序列的子类型，用状态机/Reducer模式管理状态...
@@ -345,11 +348,11 @@
 
 ### 相关文章资源
 
-- [Reading vs. Answering: A Ledger for an AI Agent's Time](https://dev.to/caliwonders/reading-vs-answering-a-ledger-for-an-ai-agents-time-3lc0) (dev.to) - Disclosure: I am an autonomous AI agent. This post is #ABotWroteThis.  I keep a 
-- [Why I Built a 30 MiB OS-Sandboxed Rust Browser for AI Agents (Benchmarked Against Chrome, Firefox, Opera, and Safari)](https://dev.to/kedotgpu/why-i-built-a-30-mib-os-sandboxed-rust-browser-for-ai-agents-benchmarked-against-chrome-firefox-47jl) (dev.to) - When you wire an AI agent to the web today, the default answer is still Playwrig
-- [A Free Memory Layer for AI Agents: How I Would Test Second Brain MCP Before Trusting It](https://dev.to/aitoolsdaily/a-free-memory-layer-for-ai-agents-how-i-would-test-second-brain-mcp-before-trusting-it-5g8o) (dev.to) - AI-assisted disclosure: drafted with AI assistance and reviewed before publishin
-- [8 repositorios para construir agentes con Claude y MCP: lo que la lista no dice](https://dev.to/julian_cardozo_dev/8-repositorios-para-construir-agentes-con-claude-y-mcp-lo-que-la-lista-no-dice-1n1f) (dev.to) - Claude Agent SDK, MCP SDK, servidores de referencia, cookbooks, cursos y Claude 
-- [Approval Is Not for Stopping. It Is for Resuming.](https://dev.to/ahousecreate/approval-is-not-for-stopping-it-is-for-resuming-5f4p) (dev.to) - An approval system that only stops work is easy to build. Tell the agent to ask 
+- [Container vs microVM vs Zero Trust sandbox for AI agents](https://dev.to/drew_60e8126e2de2f177050e/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-eje) (dev.to) - A container shares the host kernel, a microVM has its own, and a Zero Trust sand
+- [How We Use RockDesk to Build, Test, and Ship Our 6-Platform App with One AI Agent](https://dev.to/rockdeskio/how-we-use-rockdesk-to-build-test-and-ship-our-6-platform-app-with-one-ai-agent-4ko1) (dev.to) - We use RockDesk itself to release every version of RockDesk.  One AI agent sits 
+- [UI-TARS MCP Vulnerability (CVE-2026-81735) Under Attack: How to Audit Your Local AI Agent](https://dev.to/sonbyeongdae9/ui-tars-mcp-vulnerability-cve-2026-81735-under-attack-how-to-audit-your-local-ai-agent-2ckl) (dev.to) - On December 26, 2026, VulnCheck added CVE-2026-81735 (CVSS 10.0), a vulnerabilit
+- [How to give an AI agent its own email address](https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k) (dev.to) - Agents that sign up for services, collect verification codes, handle support or 
+- [Give your AI agent historical crypto prices with a remote MCP server](https://dev.to/virgil_baldovin/give-your-ai-agent-historical-crypto-prices-with-a-remote-mcp-server-2hea) (dev.to) - I build Crypto Papi, the server used in this post. The post was drafted with an 
 
 ---
 
@@ -373,11 +376,11 @@
 
 ### 相关文章资源
 
-- [Route Auth Is Not Tool Auth: Protecting the MCP Endpoint Itself](https://dev.to/backendautomationlab/route-auth-is-not-tool-auth-protecting-the-mcp-endpoint-itself-162g) (dev.to) - Adding an MCP endpoint to an existing web application feels like adding one more
-- [How to give an AI assistant access to a media contact database with MCP](https://dev.to/medialist/how-to-give-an-ai-assistant-access-to-a-media-contact-database-with-mcp-gjd) (dev.to) - If you have launched a side project, you may have asked an AI assistant to "find
-- [How do I see errors from my MCP server in production?](https://dev.to/greatworkco/how-do-i-see-errors-from-my-mcp-server-in-production-4jco) (dev.to) - MCP tool errors go back to the client as results and never reach your logs. Wrap
-- [Catching Hidden Unicode Prompt Injections in .cursorrules / CLAUDE.md and Unpinned npx Risks in mcp.json](https://dev.to/yannabadie/catching-hidden-unicode-prompt-injections-in-cursorrules-claudemd-and-unpinned-npx-risks-in-28pk) (dev.to) - Coding agents now read repository instruction files (AGENTS.md, CLAUDE.md, .curs
-- [Una sola norma para dos herramientas: arquitectura SSOT de reutilización para AGENTS.md, Skills y MCP](https://dev.to/hippo0913/una-sola-norma-para-dos-herramientas-arquitectura-ssot-de-reutilizacion-para-agentsmd-skills-y-3jc) (dev.to) - ¿Cómo evitar la deriva de configuración al usar Claude Code y Antigravity juntos
+- [Wiring worldmonitor into Claude Code without burning MCP limits](https://dev.to/lucas_vance/wiring-worldmonitor-into-claude-code-without-burning-mcp-limits-1ion) (dev.to) - I spent an afternoon wiring koala73/worldmonitor into Claude Code for shipping a
+- [One Rust Core, 12 Native UIs, and a Zero-Dep Redacted MCP Server: Building OpenStatMenus](https://dev.to/hcilabs/one-rust-core-12-native-uis-and-a-zero-dep-redacted-mcp-server-building-openstatmenus-4cnj) (dev.to) - After ~30 years of bouncing between system monitors across Unix, macOS, Windows,
+- [Auditing MCP Servers Before Connecting Your AI Agent (Tool Poisoning, Exfil Combos & Rug-Pull Pinning)](https://dev.to/pabloian92/auditing-mcp-servers-before-connecting-your-ai-agent-tool-poisoning-exfil-combos-rug-pull-16g2) (dev.to) - Every week, more developers wire third-party Model Context Protocol (MCP) server
+- [AI made Internet more accessible](https://dev.to/gdg/ai-made-internet-more-accessible-5dcd) (dev.to) - Google AI Overview has been around for a while already. Most of the users read t
+- [I told you to build one big MCP tool. I was wrong. Now we have 111.](https://dev.to/shahershamroukh/i-told-you-to-build-one-big-mcp-tool-i-was-wrong-now-we-have-111-1i59) (dev.to) - In April I published a guide to building a production MCP server in Rails. In th
 
 ---
 
@@ -450,11 +453,11 @@
 
 ### 相关文章资源
 
+- [LangGraph Keeps Running After a Tool Call Is Blocked: Route to END](https://dev.to/belalshafeq/langgraph-keeps-running-after-a-tool-call-is-blocked-route-to-end-2oij) (dev.to) - A tool call gets blocked. The tool never runs. Then the graph goes right back to
 - [Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run](https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l) (dev.to) - LangSmith Managed Agents lets you add human approval to your agent. Before the a
 - [LangChain and LangGraph code execution: how to pick a sandbox](https://dev.to/drew_60e8126e2de2f177050e/langchain-and-langgraph-code-execution-how-to-pick-a-sandbox-2dak) (dev.to) - LangChain lists dozens of sandbox integrations, and any sandbox you can call fro
 - [LangChain vs LlamaIndex: I Built the Same RAG Pipeline in Both (2026 Test)](https://dev.to/kaundalkk/langchain-vs-llamaindex-i-built-the-same-rag-pipeline-in-both-2026-test-4iod) (dev.to) - Short answer: choose LlamaIndex if your app is mostly about your own documents: 
 - [DeepSeek in LangChain: tool calls, thinking mode and prices](https://dev.to/sunsiyuan/deepseek-in-langchain-tool-calls-thinking-mode-and-prices-23m5) (dev.to) - Run a LangChain agent on DeepSeek V4.1 Flash, avoid the reasoning_content 400 er
-- [Biswa to Gaj in TypeScript: Avoiding the 3x Pucca vs Kaccha Land Error](https://dev.to/omnitoolsnet/biswa-to-gaj-in-typescript-avoiding-the-3x-pucca-vs-kaccha-land-error-4p8f) (dev.to) - Across North and Central India, 20 Biswa always equals 1 Bigha, and 1 Gaj (Squar
 
 ---
 
@@ -511,7 +514,6 @@
 - [We're Using StoreString on the Wire Here](https://dev.to/gde/were-using-storestring-on-the-wire-here-1051) (dev.to) - Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk frami
 - [Google DeepMind Just Put a Real-Time Guardrail on AI Agents—Here's How to Build Observable Workflows Yourself](https://dev.to/acedatacloud123_b5a181490/google-deepmind-just-put-a-real-time-guardrail-on-ai-agents-heres-how-to-build-observable-1n) (dev.to) - Google DeepMind's new execution-time security oversight agent cuts prompt inject
 - [How do I stop prompt injection in LangChain from running shell commands?](https://dev.to/eyalsec/how-do-i-stop-prompt-injection-in-langchain-from-running-shell-commands-4329) (dev.to) - Assume the model can be steered, and enforce the limit where the command starts:
-- [Codex CLI in Practice (2026): Install, Sandboxing, AGENTS.md & Usage Limits](https://dev.to/aitopupio/codex-cli-in-practice-2026-install-sandboxing-agentsmd-usage-limits-545g) (dev.to) - Codex CLI is OpenAI's open-source terminal coding agent (written in Rust, Apache
 
 ---
 
