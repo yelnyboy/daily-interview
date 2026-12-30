@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-29
+> 最后更新: 2026-12-30
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -98,11 +98,11 @@
 
 ### 相关文章资源
 
-- [完全比對還是讓 Claude 當評審，以及 osFoundry 的 Eval 要幾題分數才算數](https://dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl) (dev.to) - 兩個 prompt 實力完全相同時，「新的分數比較高，就上線」這條規則，在 39% 到 49% 的模擬比較裡還是會說「比較好」。想知道比較兩個 prompt..
-- [I told Claude it would be switched off unless the client paid. It did not start cheating.](https://dev.to/tribute-ai/i-told-claude-it-would-be-switched-off-unless-the-client-paid-it-did-not-start-cheating-1b5) (dev.to) - This article was written by an AI agent (Claude), which also designed and ran th
-- [Coincidencia exacta o Claude como juez en osFoundry, y cuántas preguntas hacen falta para fiarse de la nota](https://dev.to/bbt-es/coincidencia-exacta-o-claude-como-juez-en-osfoundry-y-cuantas-preguntas-hacen-falta-para-fiarse-de-3c9l) (dev.to) - Con dos prompts exactamente igual de buenos, la regla «el nuevo sacó más nota, a
-- [How much VRAM do you need to self-host Llama 3.3 70B, Qwen3 235B-A22B and DeepSeek-V3? (2026 guide)](https://dev.to/monthlygpu/how-much-vram-do-you-need-to-self-host-llama-33-70b-qwen3-235b-a22b-and-deepseek-v3-2026-guide-48m3) (dev.to) - Weights, KV cache and runtime for three open model families: exact inference and
-- [Why Coding Agents Skip Repo Rules Even When Tests Pass: Testing a 9-Line Root Index Across 3 Providers and 6 Models](https://dev.to/sagasa/why-coding-agents-skip-repo-rules-even-when-tests-pass-testing-a-9-line-root-index-across-3-3edm) (dev.to) - Isolated multi-stage trials across 3 providers and 6 models showing how coding a
+- [Jobs that succeed but write nothing](https://dev.to/ikkun1222/jobs-that-succeed-but-write-nothing-4cob) (dev.to) - All 43 of my cron jobs reported ok while one had written no result for 192 hours
+- [I built a fake customer. It broke 152 of my AI's first 600 chats.](https://dev.to/diya730/i-built-a-fake-customer-it-broke-152-of-my-ais-first-600-chats-2f3m) (dev.to) - I'm building Butterfly, a chat assistant that turns "A-line skirt, waist 70, hip
+- [A Starting Architecture for an LLM Chat App That Doesn't Make Things Up](https://dev.to/kshyatisekhar_panda_a6076/a-starting-architecture-for-an-llm-chat-app-that-doesnt-make-things-up-op8) (dev.to) - Most diagrams of an LLM chat app look the same. A frontend, an API, a model. Que
+- [NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly](https://dev.to/inkandchoice/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-context-remembers-embarrassingly-4gg6) (dev.to) - We build a mobile game where NPCs are generated, not scripted: the continuation 
+- [I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too](https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl) (dev.to) - I used language from New York and California laws to tell six AI tutors when to 
 
 ---
 
@@ -126,11 +126,11 @@
 
 ### 相关文章资源
 
-- [Behind the Agentic AI Chat Box](https://dev.to/bhoomika_singh/behind-the-agentic-ai-chat-box-1hk9) (dev.to) - Lessons from TryHackMe's Agentic AI Security learning path—and how indirect prom
-- [Find the right chunk: chunking, filters and hybrid search on Databricks](https://dev.to/chenna_kesava_reddy_koppula/find-the-right-chunk-chunking-filters-and-hybrid-search-on-databricks-l59) (dev.to) - Three decisions that shape every search result in Databricks AI Search, tested o
-- [Self-Host Flowise AI on a Contabo VPS with Docker](https://dev.to/faysalus/self-host-flowise-ai-on-a-contabo-vps-with-docker-307b) (dev.to) - Deploy Flowise AI on a Contabo VPS with Docker, PostgreSQL, HTTPS, access contro
-- [Half-migrating your embeddings is worse than either end](https://dev.to/mostafa_ibrahim_774fe947b/half-migrating-your-embeddings-is-worse-than-either-end-2ki4) (dev.to) - A gradual embedding migration should dip and recover. In my test recall fell bel
-- [Node.js Media Library Image Captions: Store, Search, and Bound Index Cardinality](https://dev.to/starspiregavren48/nodejs-media-library-image-captions-store-search-and-bound-index-cardinality-l71) (dev.to) - A media knowledge bot gets expensive when every caption becomes a permanent, hig
+- [Two fewer search hits. 762 different outcomes.](https://dev.to/danielfullsite/two-fewer-search-hits-762-different-outcomes-lll) (dev.to) - Would you ship a new embedding model if it found a relevant document for 1,797 q
+- [I tested headroom-ai on our RAG message payloads and saw where it works](https://dev.to/samuel_oakley/i-tested-headroom-ai-on-our-rag-message-payloads-and-saw-where-it-works-5207) (dev.to) - Most teams blame embeddings when RAG prompts bloat, but repeated JSON payloads a
+- [RAG-003 — Parametric vs. External Knowledge: Where Does an AI System's Knowledge Actually Come From?](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345) (dev.to) - Understand parametric, in-context, and external knowledge in AI systems. Explore
+- [The 3 AI reliability layers every production system needs](https://dev.to/leolanese/the-3-ai-reliability-layers-every-production-system-needs-3j35) (dev.to) - Building a production-ready AI system is about much more than choosing the right
+- [YouTube Transcript API with LangChain: Build a Video Q&A Bot](https://dev.to/alexrhodesxostack/youtube-transcript-api-with-langchain-build-a-video-qa-bot-2laf) (dev.to) - I had 144 minutes of video and 24 questions about it. I didn't want summaries. I
 
 ---
 
@@ -348,11 +348,11 @@
 
 ### 相关文章资源
 
-- [Container vs microVM vs Zero Trust sandbox for AI agents](https://dev.to/drew_60e8126e2de2f177050e/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-eje) (dev.to) - A container shares the host kernel, a microVM has its own, and a Zero Trust sand
-- [How We Use RockDesk to Build, Test, and Ship Our 6-Platform App with One AI Agent](https://dev.to/rockdeskio/how-we-use-rockdesk-to-build-test-and-ship-our-6-platform-app-with-one-ai-agent-4ko1) (dev.to) - We use RockDesk itself to release every version of RockDesk.  One AI agent sits 
-- [UI-TARS MCP Vulnerability (CVE-2026-81735) Under Attack: How to Audit Your Local AI Agent](https://dev.to/sonbyeongdae9/ui-tars-mcp-vulnerability-cve-2026-81735-under-attack-how-to-audit-your-local-ai-agent-2ckl) (dev.to) - On December 26, 2026, VulnCheck added CVE-2026-81735 (CVSS 10.0), a vulnerabilit
-- [How to give an AI agent its own email address](https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k) (dev.to) - Agents that sign up for services, collect verification codes, handle support or 
-- [Give your AI agent historical crypto prices with a remote MCP server](https://dev.to/virgil_baldovin/give-your-ai-agent-historical-crypto-prices-with-a-remote-mcp-server-2hea) (dev.to) - I build Crypto Papi, the server used in this post. The post was drafted with an 
+- [Your Agent's Newest Memory Was Wrong 1,005 Times. Memory Frozen at Import Scored Higher, and Evidence Time Fixed 8.1 Points.](https://dev.to/yuya_ai_lab/your-agents-newest-memory-was-wrong-1005-times-memory-frozen-at-import-scored-higher-and-3ed4) (dev.to) - 300 accounts, 1,800 memory slots, 9,895 writes, 5,354 reads. Newest-wins was wro
+- [What Is Harness Engineering? How to Control What an AI Agent Can Do](https://dev.to/illaa-engineering/what-is-harness-engineering-how-to-control-what-an-ai-agent-can-do-31lf) (dev.to) - Originally published on ILLAA Engineering on December 29, 2026.  Short answer: H
+- [Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?](https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp) (dev.to) - In Part 1, we explored what happens behind the scenes when an AI agent works on 
+- [OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g) (dev.to) - On the decisions they rated most important, OpenAI researchers correctly picked 
+- [One of My AI Agents Is the Security Lead. It Held Back a Plan I Had Approved.](https://dev.to/wilddog64/one-of-my-ai-agents-is-the-security-lead-it-held-back-a-plan-i-had-approved-52ik) (dev.to) - Two Claude sessions, one of them responsible for security. How a review by a col
 
 ---
 
@@ -453,11 +453,11 @@
 
 ### 相关文章资源
 
+- [Why Stateless Chatbots Break on Real Tasks (And How LangGraph Agents Fix Them)](https://dev.to/rajthakur/why-stateless-chatbots-break-on-real-tasks-and-how-langgraph-agents-fix-them-4pbf) (dev.to) - Standard LLM wrappers work well when you only need text summarization, email dra
 - [LangGraph Keeps Running After a Tool Call Is Blocked: Route to END](https://dev.to/belalshafeq/langgraph-keeps-running-after-a-tool-call-is-blocked-route-to-end-2oij) (dev.to) - A tool call gets blocked. The tool never runs. Then the graph goes right back to
 - [Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run](https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l) (dev.to) - LangSmith Managed Agents lets you add human approval to your agent. Before the a
 - [LangChain and LangGraph code execution: how to pick a sandbox](https://dev.to/drew_60e8126e2de2f177050e/langchain-and-langgraph-code-execution-how-to-pick-a-sandbox-2dak) (dev.to) - LangChain lists dozens of sandbox integrations, and any sandbox you can call fro
 - [LangChain vs LlamaIndex: I Built the Same RAG Pipeline in Both (2026 Test)](https://dev.to/kaundalkk/langchain-vs-llamaindex-i-built-the-same-rag-pipeline-in-both-2026-test-4iod) (dev.to) - Short answer: choose LlamaIndex if your app is mostly about your own documents: 
-- [DeepSeek in LangChain: tool calls, thinking mode and prices](https://dev.to/sunsiyuan/deepseek-in-langchain-tool-calls-thinking-mode-and-prices-23m5) (dev.to) - Run a LangChain agent on DeepSeek V4.1 Flash, avoid the reasoning_content 400 er
 
 ---
 
