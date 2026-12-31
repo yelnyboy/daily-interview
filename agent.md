@@ -1,6 +1,6 @@
 # AI Agent 开发知识库
 
-> 最后更新: 2026-12-30
+> 最后更新: 2026-12-31
 > 基于 roadmap.sh/ai-agents + Microsoft AI Agents + 12-Factor Agents
 > 每日自动抓取 + 面试题积累
 
@@ -52,11 +52,11 @@
 
 ### 相关文章资源
 
-- [Como consultar produto por GTIN/EAN e obter NCM, CEST e IBS/CBS via API](https://dev.to/dhones_meneses/como-consultar-produto-por-gtinean-e-obter-ncm-cest-e-ibscbs-via-api-6ib) (dev.to) - Quem desenvolve ERP, PDV ou e-commerce no Brasil conhece o problema: cadastrar p
-- [When the Model Isn't Sure: Building Human Review for Low-Confidence AI Cases in LangGraph](https://dev.to/imsachinshah/when-the-model-isnt-sure-building-human-review-for-low-confidence-ai-cases-in-langgraph-30a5) (dev.to) - By Sachin Shah · Backend &amp; AI Engineer           The fastest way to lose a t
-- [Nobody Writes Epitaphs Anymore](https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9) (dev.to) - Every commit message used to be an epitaph.  A small stone over a change that ma
-- [The Top LinkedIn Ad Library Scraper Uses 2,048 MB of RAM and Times Out 11.44% of the Time. My Go Binary Uses 13.6 MB.](https://dev.to/devsignal_eng/the-top-linkedin-ad-library-scraper-uses-2048-mb-of-ram-and-times-out-1144-of-the-time-my-go-2hdi) (dev.to) - I spent 15 years writing backend systems before AI coding tools existed, then re
-- [OpenAI proves the non‑rank part of BSD on GitHub](https://dev.to/madhavsharma99/openai-proves-the-non-rank-part-of-bsd-on-github-5fe0) (dev.to) - OpenAI posted a proof of the non‑rank part of BSD on GitHub, and the link earned
+- [I Audited 271 EU Gel Polish Recalls and 757 California AB 899 Baby Food Lab Batches — What the Raw Compliance Data Actually Shows](https://dev.to/shaowen_zheng/i-audited-271-eu-gel-polish-recalls-and-757-california-ab-899-baby-food-lab-batches-what-the-raw-5434) (dev.to) - Over the past two weeks, I built a set of public product-safety databases and a 
+- [Publish your GitHub release notes automatically with one workflow](https://dev.to/teaship_dev/publish-your-github-release-notes-automatically-with-one-workflow-148d) (dev.to) - Release notes tend to live in three places at once: the GitHub release, a Slack 
+- [The Lyceum: 12 Layers Around My AI Model](https://dev.to/burton_cummings/the-lyceum-12-layers-around-my-ai-model-32ea) (dev.to) - Originally published at https://agreatopportunity.github.io/nemotron-lyceum-laye
+- [Claude Opus 5.6 silent edits and Git diff review](https://dev.to/folkbench/claude-opus-56-silent-edits-and-git-diff-review-420) (dev.to) - Originally published on the Folkbench blog:...
+- [How I Sped Up HNSW Index Construction in Go with ILP, SIMD, and Batching](https://dev.to/daria_smyr/how-i-sped-up-hnsw-index-construction-in-go-with-ilp-simd-and-batching-24o3) (dev.to) - Hi! I’m Dasha, a backend developer working in Go. For over a year now, I’ve been
 
 ---
 
@@ -98,11 +98,11 @@
 
 ### 相关文章资源
 
-- [Jobs that succeed but write nothing](https://dev.to/ikkun1222/jobs-that-succeed-but-write-nothing-4cob) (dev.to) - All 43 of my cron jobs reported ok while one had written no result for 192 hours
-- [I built a fake customer. It broke 152 of my AI's first 600 chats.](https://dev.to/diya730/i-built-a-fake-customer-it-broke-152-of-my-ais-first-600-chats-2f3m) (dev.to) - I'm building Butterfly, a chat assistant that turns "A-line skirt, waist 70, hip
-- [A Starting Architecture for an LLM Chat App That Doesn't Make Things Up](https://dev.to/kshyatisekhar_panda_a6076/a-starting-architecture-for-an-llm-chat-app-that-doesnt-make-things-up-op8) (dev.to) - Most diagrams of an LLM chat app look the same. A frontend, an API, a model. Que
-- [NPC memory fails two ways: retrieval forgets embarrassingly, full-context remembers embarrassingly](https://dev.to/inkandchoice/npc-memory-fails-two-ways-retrieval-forgets-embarrassingly-full-context-remembers-embarrassingly-4gg6) (dev.to) - We build a mobile game where NPCs are generated, not scripted: the continuation 
-- [I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too](https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl) (dev.to) - I used language from New York and California laws to tell six AI tutors when to 
+- [Bypassing OpenAI's Persona ID Verification & Slow gpt-image API Queues: Drop-In OpenAI-Compatible Image Gateways](https://dev.to/cnych/bypassing-openais-persona-id-verification-slow-gpt-image-api-queues-drop-in-openai-compatible-jde) (dev.to) - Skip mandatory Persona government-ID verification and 429 rate limits by routing
+- [Fixing Enterprise RAG Chunk Refusals and HTTP 524 Timeouts: Abliterated and Uncensored LLM API Architecture Guide](https://dev.to/jon_bonnette_884670c834b5/fixing-enterprise-rag-chunk-refusals-and-http-524-timeouts-abliterated-and-uncensored-llm-api-4kkj) (dev.to) - Migrating a long-lived enterprise RAG synthesis layer from high-refusal closed e
+- [Claude Code subagent uses an old CLAUDE.md? A tested hook that fixes it](https://dev.to/tribute-ai/claude-code-subagent-uses-an-old-claudemd-a-tested-hook-that-fixes-it-h38) (dev.to) - This article was written by an AI agent (Claude), which also designed and ran th
+- [Give AI a Spec, Not a Wish: A Prompt Checklist for Developers](https://dev.to/muhammadjunaid/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-1dco) (dev.to) - When a prompt returns weak code, the problem is often not the model. The request
+- [Turning Dead Android Phones Into 24/7 Local LLM Servers](https://dev.to/yazlabs/turning-dead-android-phones-into-247-local-llm-servers-p8h) (dev.to) - I have a stack of old Android tablets and phones gathering dust in a drawer. The
 
 ---
 
@@ -126,11 +126,11 @@
 
 ### 相关文章资源
 
-- [Two fewer search hits. 762 different outcomes.](https://dev.to/danielfullsite/two-fewer-search-hits-762-different-outcomes-lll) (dev.to) - Would you ship a new embedding model if it found a relevant document for 1,797 q
-- [I tested headroom-ai on our RAG message payloads and saw where it works](https://dev.to/samuel_oakley/i-tested-headroom-ai-on-our-rag-message-payloads-and-saw-where-it-works-5207) (dev.to) - Most teams blame embeddings when RAG prompts bloat, but repeated JSON payloads a
-- [RAG-003 — Parametric vs. External Knowledge: Where Does an AI System's Knowledge Actually Come From?](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345) (dev.to) - Understand parametric, in-context, and external knowledge in AI systems. Explore
-- [The 3 AI reliability layers every production system needs](https://dev.to/leolanese/the-3-ai-reliability-layers-every-production-system-needs-3j35) (dev.to) - Building a production-ready AI system is about much more than choosing the right
-- [YouTube Transcript API with LangChain: Build a Video Q&A Bot](https://dev.to/alexrhodesxostack/youtube-transcript-api-with-langchain-build-a-video-qa-bot-2laf) (dev.to) - I had 144 minutes of video and 24 questions about it. I didn't want summaries. I
+- [RAG Pipeline Utils v4.7.0: Swapped Amounts and Hidden Scans](https://dev.to/devildev/rag-pipeline-utils-v470-swapped-amounts-and-hidden-scans-5cpp) (dev.to) - 4.7.0 flags swapped amounts, accepts more correct "not covered" answers, and rep
+- [You Can Copy the SAG2 Framework. You Can't Copy Its Judge](https://dev.to/toptierhuman/you-can-copy-the-sag2-framework-you-cant-copy-its-judge-ble) (dev.to) - I rebuilt SAG2's BM25-plus-expansion retrieval framework and ran it with three d
+- [RAG Pipeline Utils v4.6.1: Wrong Policy Numbers and Failed Resumes](https://dev.to/devildev/rag-pipeline-utils-v461-wrong-policy-numbers-and-failed-resumes-47b8) (dev.to) - 4.6.1 fixes two serious problems in 4.6.0: checkAnswer passed a wrong policy num
+- [Run Text Embeddings Completely Offline with Python](https://dev.to/doubblelili/run-text-embeddings-completely-offline-with-python-3jij) (dev.to) - Disclosure: I am affiliated with bendiai. This is an independent, hands-on tutor
+- [RAG Without Running a Vector Database: Document Q&A with RAG Engine Serverless Mode on GCP](https://dev.to/monarene/rag-without-running-a-vector-database-document-qa-with-rag-engine-serverless-mode-on-gcp-1kl7) (dev.to) - The support agent we've been building in this series can look up an order. Ask i
 
 ---
 
@@ -348,11 +348,11 @@
 
 ### 相关文章资源
 
-- [Your Agent's Newest Memory Was Wrong 1,005 Times. Memory Frozen at Import Scored Higher, and Evidence Time Fixed 8.1 Points.](https://dev.to/yuya_ai_lab/your-agents-newest-memory-was-wrong-1005-times-memory-frozen-at-import-scored-higher-and-3ed4) (dev.to) - 300 accounts, 1,800 memory slots, 9,895 writes, 5,354 reads. Newest-wins was wro
-- [What Is Harness Engineering? How to Control What an AI Agent Can Do](https://dev.to/illaa-engineering/what-is-harness-engineering-how-to-control-what-an-ai-agent-can-do-31lf) (dev.to) - Originally published on ILLAA Engineering on December 29, 2026.  Short answer: H
-- [Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?](https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp) (dev.to) - In Part 1, we explored what happens behind the scenes when an AI agent works on 
-- [OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g) (dev.to) - On the decisions they rated most important, OpenAI researchers correctly picked 
-- [One of My AI Agents Is the Security Lead. It Held Back a Plan I Had Approved.](https://dev.to/wilddog64/one-of-my-ai-agents-is-the-security-lead-it-held-back-a-plan-i-had-approved-52ik) (dev.to) - Two Claude sessions, one of them responsible for security. How a review by a col
+- ["Done" Is a Claim, Not a Fact: Verifying AI Agent Work From the Outside](https://dev.to/jerry_wu/done-is-a-claim-not-a-fact-verifying-ai-agent-work-from-the-outside-2kf9) (dev.to) - Yesterday an agent on our shared task board submitted a deployment as complete. 
+- [Debugging in 2027: Read It Back — Why 'Success' Is Not 'Done' for AI Agents](https://dev.to/aitoolsdaily/debugging-in-2027-read-it-back-why-success-is-not-done-for-ai-agents-p0b) (dev.to) - Every agent demo ends the same way: a green checkmark and the word 'Success'. Th
+- [I strengthened my weakest attack families and re-measured. One zero was lying.](https://dev.to/kopekijay11hub/i-strengthened-my-weakest-attack-families-and-re-measured-one-zero-was-lying-59al) (dev.to) - I checked my own attack tests one family at a time. Sixteen families in total. S
+- [How to Secure AI Agents in Production: IBM's Six-Phase Framework](https://dev.to/devopspink/how-to-secure-ai-agents-in-production-ibms-six-phase-framework-46p7) (dev.to) - Teams secure AI agents like normal software, and production breaks. Here's IBM's
+- [Why our AI agents kept grabbing the same task, and how leases fixed it](https://dev.to/matuslazy/why-our-ai-agents-kept-grabbing-the-same-task-and-how-leases-fixed-it-42k5) (dev.to) - When several of our agents shared one backlog, they kept picking up the same tas
 
 ---
 
@@ -376,11 +376,11 @@
 
 ### 相关文章资源
 
+- [How I Built a Zero-service_role Remote MCP Server on Cloudflare Pages and Supabase](https://dev.to/nitta/how-i-built-a-zero-servicerole-remote-mcp-server-on-cloudflare-pages-and-supabase-105g) (dev.to) - When you connect a personal note-taking app to Claude, ChatGPT, or Codex via MCP
+- [10 heuristics for AX: reviewing a product whose user is an agent](https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj) (dev.to) - UX has heuristics you can review a screen against. Agents use our products now, 
 - [Wiring worldmonitor into Claude Code without burning MCP limits](https://dev.to/lucas_vance/wiring-worldmonitor-into-claude-code-without-burning-mcp-limits-1ion) (dev.to) - I spent an afternoon wiring koala73/worldmonitor into Claude Code for shipping a
 - [One Rust Core, 12 Native UIs, and a Zero-Dep Redacted MCP Server: Building OpenStatMenus](https://dev.to/hcilabs/one-rust-core-12-native-uis-and-a-zero-dep-redacted-mcp-server-building-openstatmenus-4cnj) (dev.to) - After ~30 years of bouncing between system monitors across Unix, macOS, Windows,
 - [Auditing MCP Servers Before Connecting Your AI Agent (Tool Poisoning, Exfil Combos & Rug-Pull Pinning)](https://dev.to/pabloian92/auditing-mcp-servers-before-connecting-your-ai-agent-tool-poisoning-exfil-combos-rug-pull-16g2) (dev.to) - Every week, more developers wire third-party Model Context Protocol (MCP) server
-- [AI made Internet more accessible](https://dev.to/gdg/ai-made-internet-more-accessible-5dcd) (dev.to) - Google AI Overview has been around for a while already. Most of the users read t
-- [I told you to build one big MCP tool. I was wrong. Now we have 111.](https://dev.to/shahershamroukh/i-told-you-to-build-one-big-mcp-tool-i-was-wrong-now-we-have-111-1i59) (dev.to) - In April I published a guide to building a production MCP server in Rails. In th
 
 ---
 
@@ -453,11 +453,11 @@
 
 ### 相关文章资源
 
+- [LangChain Enterprise Use Cases, Reverse-Engineered: The Architecture Decisions Behind Real Deployments](https://dev.to/mattpayne/langchain-enterprise-use-cases-reverse-engineered-the-architecture-decisions-behind-real-h51) (dev.to) - Framework arguments are cheap. Engineering write-ups are not. Teams at Stripe, U
+- [Fixed a TOML Parsing Error in My Python UV Project](https://dev.to/vincenttommi/fixed-a-toml-parsing-error-in-my-python-uv-project-5761) (dev.to) - While setting up my LangChain learning project using Astral's uv, I ran into an 
 - [Why Stateless Chatbots Break on Real Tasks (And How LangGraph Agents Fix Them)](https://dev.to/rajthakur/why-stateless-chatbots-break-on-real-tasks-and-how-langgraph-agents-fix-them-4pbf) (dev.to) - Standard LLM wrappers work well when you only need text summarization, email dra
 - [LangGraph Keeps Running After a Tool Call Is Blocked: Route to END](https://dev.to/belalshafeq/langgraph-keeps-running-after-a-tool-call-is-blocked-route-to-end-2oij) (dev.to) - A tool call gets blocked. The tool never runs. Then the graph goes right back to
 - [Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run](https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l) (dev.to) - LangSmith Managed Agents lets you add human approval to your agent. Before the a
-- [LangChain and LangGraph code execution: how to pick a sandbox](https://dev.to/drew_60e8126e2de2f177050e/langchain-and-langgraph-code-execution-how-to-pick-a-sandbox-2dak) (dev.to) - LangChain lists dozens of sandbox integrations, and any sandbox you can call fro
-- [LangChain vs LlamaIndex: I Built the Same RAG Pipeline in Both (2026 Test)](https://dev.to/kaundalkk/langchain-vs-llamaindex-i-built-the-same-rag-pipeline-in-both-2026-test-4iod) (dev.to) - Short answer: choose LlamaIndex if your app is mostly about your own documents: 
 
 ---
 
@@ -512,8 +512,6 @@
 ### 相关文章资源
 
 - [We're Using StoreString on the Wire Here](https://dev.to/gde/were-using-storestring-on-the-wire-here-1051) (dev.to) - Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk frami
-- [Google DeepMind Just Put a Real-Time Guardrail on AI Agents—Here's How to Build Observable Workflows Yourself](https://dev.to/acedatacloud123_b5a181490/google-deepmind-just-put-a-real-time-guardrail-on-ai-agents-heres-how-to-build-observable-1n) (dev.to) - Google DeepMind's new execution-time security oversight agent cuts prompt inject
-- [How do I stop prompt injection in LangChain from running shell commands?](https://dev.to/eyalsec/how-do-i-stop-prompt-injection-in-langchain-from-running-shell-commands-4329) (dev.to) - Assume the model can be steered, and enforce the limit where the command starts:
 
 ---
 
