@@ -53,10 +53,10 @@
 ### 相关文章资源
 
 - [I Audited 271 EU Gel Polish Recalls and 757 California AB 899 Baby Food Lab Batches — What the Raw Compliance Data Actually Shows](https://dev.to/shaowen_zheng/i-audited-271-eu-gel-polish-recalls-and-757-california-ab-899-baby-food-lab-batches-what-the-raw-5434) (dev.to) - Over the past two weeks, I built a set of public product-safety databases and a 
+- [I Audited 271 EU Gel Polish Recalls and 757 California AB 899 Baby Food Lab Batches — What the Raw Compliance Data Actually Shows](https://dev.to/neatchecks/i-audited-271-eu-gel-polish-recalls-and-757-california-ab-899-baby-food-lab-batches-what-the-raw-5434) (dev.to) - Over the past two weeks, I built a set of public product-safety databases and a 
 - [Publish your GitHub release notes automatically with one workflow](https://dev.to/teaship_dev/publish-your-github-release-notes-automatically-with-one-workflow-148d) (dev.to) - Release notes tend to live in three places at once: the GitHub release, a Slack 
 - [The Lyceum: 12 Layers Around My AI Model](https://dev.to/burton_cummings/the-lyceum-12-layers-around-my-ai-model-32ea) (dev.to) - Originally published at https://agreatopportunity.github.io/nemotron-lyceum-laye
 - [Claude Opus 5.6 silent edits and Git diff review](https://dev.to/folkbench/claude-opus-56-silent-edits-and-git-diff-review-420) (dev.to) - Originally published on the Folkbench blog:...
-- [How I Sped Up HNSW Index Construction in Go with ILP, SIMD, and Batching](https://dev.to/daria_smyr/how-i-sped-up-hnsw-index-construction-in-go-with-ilp-simd-and-batching-24o3) (dev.to) - Hi! I’m Dasha, a backend developer working in Go. For over a year now, I’ve been
 
 ---
 
@@ -98,11 +98,11 @@
 
 ### 相关文章资源
 
+- [Testing a new prompt on old conversations made it look much weaker than it was](https://dev.to/raimondasl/testing-a-new-prompt-on-old-conversations-made-it-look-much-weaker-than-it-was-5555) (dev.to) - You change one sentence in your agent's system prompt and want to know if it hel
+- [Model judges picked the 16-round rewrite 69-100% of the time. Readers: 8%](https://dev.to/kartalioai/model-judges-picked-the-16-round-rewrite-69-100-of-the-time-readers-8-26f0) (dev.to) - LLM judges and blinded readers rank essay revisions almost in reverse, and the o
+- [My AI companion kept confidently misremembering me, so I built her a memory ledger — please tear it apart](https://dev.to/yyc77974ctrl/my-ai-companion-kept-confidently-misremembering-me-so-i-built-her-a-memory-ledger-please-tear-it-28k8) (dev.to) - Please critique this and tell me what's wrong with it — I mean that, especially 
 - [Bypassing OpenAI's Persona ID Verification & Slow gpt-image API Queues: Drop-In OpenAI-Compatible Image Gateways](https://dev.to/cnych/bypassing-openais-persona-id-verification-slow-gpt-image-api-queues-drop-in-openai-compatible-jde) (dev.to) - Skip mandatory Persona government-ID verification and 429 rate limits by routing
 - [Fixing Enterprise RAG Chunk Refusals and HTTP 524 Timeouts: Abliterated and Uncensored LLM API Architecture Guide](https://dev.to/jon_bonnette_884670c834b5/fixing-enterprise-rag-chunk-refusals-and-http-524-timeouts-abliterated-and-uncensored-llm-api-4kkj) (dev.to) - Migrating a long-lived enterprise RAG synthesis layer from high-refusal closed e
-- [Claude Code subagent uses an old CLAUDE.md? A tested hook that fixes it](https://dev.to/tribute-ai/claude-code-subagent-uses-an-old-claudemd-a-tested-hook-that-fixes-it-h38) (dev.to) - This article was written by an AI agent (Claude), which also designed and ran th
-- [Give AI a Spec, Not a Wish: A Prompt Checklist for Developers](https://dev.to/muhammadjunaid/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-1dco) (dev.to) - When a prompt returns weak code, the problem is often not the model. The request
-- [Turning Dead Android Phones Into 24/7 Local LLM Servers](https://dev.to/yazlabs/turning-dead-android-phones-into-247-local-llm-servers-p8h) (dev.to) - I have a stack of old Android tablets and phones gathering dust in a drawer. The
 
 ---
 
@@ -126,11 +126,11 @@
 
 ### 相关文章资源
 
+- [Wire OpenRouter, RAGFlow, Firecrawl, MinerU, and GFlow into Azure](https://dev.to/karleeov/wire-openrouter-ragflow-firecrawl-mineru-and-gflow-into-azure-4kbj) (dev.to) - A practical Azure blueprint for model routing, traceable RAG, fresh web content,
 - [RAG Pipeline Utils v4.7.0: Swapped Amounts and Hidden Scans](https://dev.to/devildev/rag-pipeline-utils-v470-swapped-amounts-and-hidden-scans-5cpp) (dev.to) - 4.7.0 flags swapped amounts, accepts more correct "not covered" answers, and rep
 - [You Can Copy the SAG2 Framework. You Can't Copy Its Judge](https://dev.to/toptierhuman/you-can-copy-the-sag2-framework-you-cant-copy-its-judge-ble) (dev.to) - I rebuilt SAG2's BM25-plus-expansion retrieval framework and ran it with three d
 - [RAG Pipeline Utils v4.6.1: Wrong Policy Numbers and Failed Resumes](https://dev.to/devildev/rag-pipeline-utils-v461-wrong-policy-numbers-and-failed-resumes-47b8) (dev.to) - 4.6.1 fixes two serious problems in 4.6.0: checkAnswer passed a wrong policy num
 - [Run Text Embeddings Completely Offline with Python](https://dev.to/doubblelili/run-text-embeddings-completely-offline-with-python-3jij) (dev.to) - Disclosure: I am affiliated with bendiai. This is an independent, hands-on tutor
-- [RAG Without Running a Vector Database: Document Q&A with RAG Engine Serverless Mode on GCP](https://dev.to/monarene/rag-without-running-a-vector-database-document-qa-with-rag-engine-serverless-mode-on-gcp-1kl7) (dev.to) - The support agent we've been building in this series can look up an order. Ask i
 
 ---
 
@@ -376,11 +376,11 @@
 
 ### 相关文章资源
 
+- [Zero-API-Key Agent Payments: Calling 25 Live MCP Tools Over x402 v2 Across 6 Chains](https://dev.to/larynab/zero-api-key-agent-payments-calling-25-live-mcp-tools-over-x402-v2-across-6-chains-4g53) (dev.to) - Most AI tool gateways still force developers and autonomous agents through month
+- [MCP 2026-07-28 in Production: What Breaks When Sessions Disappear](https://dev.to/lostworldglobal/mcp-2026-07-28-in-production-what-breaks-when-sessions-disappear-4l53) (dev.to) - Five months after the 2026-07-28 revision shipped, MCP is in the middle of a mig
+- [One command to add an MCP server and smoke-test it: 71 tools, 94,748 schema chars across 6 servers](https://dev.to/ai-era/one-command-to-add-an-mcp-server-and-smoke-test-it-71-tools-94748-schema-chars-across-6-servers-5dj1) (dev.to) - Adding an MCP server to an AI client is still a copy-paste job. Each client want
 - [How I Built a Zero-service_role Remote MCP Server on Cloudflare Pages and Supabase](https://dev.to/nitta/how-i-built-a-zero-servicerole-remote-mcp-server-on-cloudflare-pages-and-supabase-105g) (dev.to) - When you connect a personal note-taking app to Claude, ChatGPT, or Codex via MCP
 - [10 heuristics for AX: reviewing a product whose user is an agent](https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj) (dev.to) - UX has heuristics you can review a screen against. Agents use our products now, 
-- [Wiring worldmonitor into Claude Code without burning MCP limits](https://dev.to/lucas_vance/wiring-worldmonitor-into-claude-code-without-burning-mcp-limits-1ion) (dev.to) - I spent an afternoon wiring koala73/worldmonitor into Claude Code for shipping a
-- [One Rust Core, 12 Native UIs, and a Zero-Dep Redacted MCP Server: Building OpenStatMenus](https://dev.to/hcilabs/one-rust-core-12-native-uis-and-a-zero-dep-redacted-mcp-server-building-openstatmenus-4cnj) (dev.to) - After ~30 years of bouncing between system monitors across Unix, macOS, Windows,
-- [Auditing MCP Servers Before Connecting Your AI Agent (Tool Poisoning, Exfil Combos & Rug-Pull Pinning)](https://dev.to/pabloian92/auditing-mcp-servers-before-connecting-your-ai-agent-tool-poisoning-exfil-combos-rug-pull-16g2) (dev.to) - Every week, more developers wire third-party Model Context Protocol (MCP) server
 
 ---
 
@@ -508,10 +508,6 @@
   - 考点: 提示注入防护, 最小权限原则, Human-in-the-loop
   - 摘要: AI Agent 安全是部署自主智能体前必须解决的核心问题，主要风险与对策包括：
 1. 提示注入（Prompt Injection）：攻击者在工具返回内容或用户输入中嵌入恶意指令，劫持 Agent 行...
-
-### 相关文章资源
-
-- [We're Using StoreString on the Wire Here](https://dev.to/gde/were-using-storestring-on-the-wire-here-1051) (dev.to) - Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk frami
 
 ---
 
